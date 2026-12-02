@@ -1,7 +1,51 @@
 {
   "status": "success",
-  "totalResults": 21,
+  "totalResults": 22,
   "results": [
+    {
+      "article_id": "b6bf0bc6ebd76c6f4cd733d06fafac36",
+      "link": "https://pravdareport.com/news/business/175259-baltic-grain-export-bottleneck-latvia/",
+      "title": "Russian grain exports: Baltic ports handle 65 percent of volumes amid Black Sea restrictions",
+      "description": "The physical bottleneck in Russia's grain export chain has shifted from the Black Sea to the Baltic coast. With security threats restricting operations in the Black and Azov seas, the number of active ports for grain exports has halved from 43 to 21. This forced a structural rerouting of flow: the share of exports handled by southern ports collapsed from over 70% to 5.5%, while Baltic ports absorbed the surge, rising from 2.4% to 65.3% of total volumes. This shift creates a hard capacity constraint on the northern route. According to the Russian Grain Union, total grain exports between July and October reached 11.2 million tons. However, the Center for Economic Forecasting at Gazprombank estimates that domestic Baltic ports can handle only about 1.2 million tons per month. This gap between required throughput and available infrastructure forced exporters to activate adjacent capacity, specifically the Latvian ports of Ventspils and Liepaja. Latvia's Throughput Role and Operational Friction Latvia has entered the top five transshipment hubs for Russian grain, competing with traditional destinations like Egypt and Iran. Over the first ten months of the year, 1.12 million tons of Russian agricultural products moved through Latvian infrastructure. Yet, the route is plagued by infrastructure friction. Arkadiy Zlochevsky, President of the Russian Grain Union, cites congestion in rail logistics and infrastructure bottlenecks as critical issues affecting the smooth flow of cargo.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "business"
+      ],
+      "creator": [
+        "angela antonova"
+      ],
+      "language": "english",
+      "country": [
+        "russia"
+      ],
+      "category": [
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-02 09:36:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-02 10:10:57",
+      "image_url": "https://pravdareport.com/image/preview/article/2/5/9/175259_amp.jpeg",
+      "video_url": null,
+      "source_id": "pravda_ru",
+      "source_name": "Pravda",
+      "source_priority": 2021197,
+      "source_url": "https://english.pravda.ru",
+      "source_icon": "https://i.newsdata.io/pravda_ru.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 4.68,
+        "neutral": 93.92,
+        "positive": 1.4
+      },
+      "ai_tag": [
+        "supply chain and logistics"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
     {
       "article_id": "4c2103a07481b20137750670fa25e0cc",
       "link": "https://observer.ug/viewpoint/who-pays-the-price-for-erratic-rains/",
@@ -449,59 +493,7 @@
       "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
       "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
       "duplicate": false
-    },
-    {
-      "article_id": "f0eb7df2cd85c08a29f68f403d3a16cb",
-      "link": "https://telanganatoday.com/adilabad-farmer-shines-in-broccoli-cultivation-becomes-role-model",
-      "title": "Adilabad farmer turns to broccoli cultivation, inspires others",
-      "description": "A 31-year-old electrician-turned-farmer Shivashankar Kore has begun cultivating broccoli in Adilabad district after encouragement from horticulture officials. His initiative is inspiring farmers in nearby villages, while the crop's strong market demand offers a potential alternative to traditional vegetable cultivation",
-      "content": "ONLY AVAILABLE IN PAID PLANS",
-      "keywords": [
-        "news",
-        "adilabad rythu bazaar",
-        "mancherial",
-        "adilabad broccoli cultivation",
-        "telangana",
-        "kolhari village"
-      ],
-      "creator": [
-        "telangana today"
-      ],
-      "language": "english",
-      "country": [
-        "india"
-      ],
-      "category": [
-        "business",
-        "top",
-        "environment"
-      ],
-      "datatype": "news",
-      "pubDate": "2026-12-01 13:07:10",
-      "pubDateTZ": "UTC",
-      "fetched_at": "2026-12-01 13:33:39",
-      "image_url": "https://media.telanganatoday.com/wp-content/uploads/2026/12/adilabad-farmer-shines-in-broccoli-cultivation-becomes-role-model-d9d0dfc2.jpg",
-      "video_url": null,
-      "source_id": "telanganatoday",
-      "source_name": "Telangana Today",
-      "source_priority": 63887,
-      "source_url": "https://telanganatoday.com",
-      "source_icon": "https://i.newsdata.io/telanganatoday.png",
-      "sentiment": "positive",
-      "sentiment_stats": {
-        "negative": 0.75,
-        "neutral": 0.75,
-        "positive": 98.5
-      },
-      "ai_tag": [
-        "eco-friendly",
-        "energy"
-      ],
-      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
-      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
-      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
-      "duplicate": false
     }
   ],
-  "nextPage": "1796130430694531701"
+  "nextPage": "1796135940596527780"
 }

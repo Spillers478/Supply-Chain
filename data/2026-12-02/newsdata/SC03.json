@@ -1,7 +1,52 @@
 {
   "status": "success",
-  "totalResults": 93,
+  "totalResults": 94,
   "results": [
+    {
+      "article_id": "75324125c7db41e6dd95e2b3c7ebe17d",
+      "link": "https://www.arabtimesonline.com/news/iranian-regime-arrests-iranian-workers-after-protests-over-economic-hardship-and-low-wages/",
+      "title": "Iranian Regime Arrests Iranian Workers After Protests Over Economic Hardship and Low Wages",
+      "description": "TEHRAN, Dec 2 : Iranian security forces have arrested several workers at the Kaveh Soda Ash plant in Firuzabad, in the southern province of Fars, following a strike over low wages...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "international"
+      ],
+      "creator": [
+        "arabtimes"
+      ],
+      "language": "english",
+      "country": [
+        "kuwait"
+      ],
+      "category": [
+        "world"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-02 09:37:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-02 10:07:10",
+      "image_url": "https://www.arabtimesonline.com/arabtimes/uploads/images/2026/12/02/152561.webp",
+      "video_url": null,
+      "source_id": "arabtimesonline",
+      "source_name": "Kuwait News",
+      "source_priority": 316639,
+      "source_url": "http://www.arabtimesonline.com/news",
+      "source_icon": "https://i.newsdata.io/arabtimesonline.jpg",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 96.65,
+        "neutral": 2.5,
+        "positive": 0.85
+      },
+      "ai_tag": [
+        "politics",
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
     {
       "article_id": "6dd4d69dd072f4b445d05282c2606841",
       "link": "https://www.slashgear.com/2333227/new-hercules-power-tools-harbor-freight-december-2026/",
@@ -502,60 +547,7 @@
       "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
       "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
       "duplicate": false
-    },
-    {
-      "article_id": "0c53196fc1fe4d0d4ed0510bc05f3cb3",
-      "link": "https://portcalls.com/ppa-orders-forced-transfer-of-overstaying-import-containers/",
-      "title": "PPA orders forced transfer of overstaying import containers",
-      "description": "The Philippine Ports Authority strongly urges all consignees, importers, customs brokers, and\u2026",
-      "content": "ONLY AVAILABLE IN PAID PLANS",
-      "keywords": [
-        "port congestion",
-        "press releases",
-        "import containers",
-        "ports/terminals",
-        "ppa ao 02-2019",
-        "philippine ports authority",
-        "maritime",
-        "3pl/4pl",
-        "breaking news"
-      ],
-      "creator": [
-        "web editor"
-      ],
-      "language": "english",
-      "country": [
-        "united states of america"
-      ],
-      "category": [
-        "business",
-        "top"
-      ],
-      "datatype": "news",
-      "pubDate": "2026-12-02 06:18:39",
-      "pubDateTZ": "UTC",
-      "fetched_at": "2026-12-02 06:43:48",
-      "image_url": "https://portcalls.com/wp-content/uploads/2026/12/Containers-port-PPA-photo.jpg",
-      "video_url": null,
-      "source_id": "portcalls",
-      "source_name": "Portcalls Asia",
-      "source_priority": 99999999,
-      "source_url": "https://portcalls.com",
-      "source_icon": "https://i.newsdata.io/portcalls.png",
-      "sentiment": "neutral",
-      "sentiment_stats": {
-        "negative": 25.38,
-        "neutral": 69.54,
-        "positive": 5.08
-      },
-      "ai_tag": [
-        "supply chain and logistics"
-      ],
-      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
-      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
-      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
-      "duplicate": false
     }
   ],
-  "nextPage": "1796192319552942382"
+  "nextPage": "1796192319565762394"
 }

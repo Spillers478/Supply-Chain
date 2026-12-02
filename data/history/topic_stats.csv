@@ -1,16 +1,16 @@
 date,topic_id,topic_label,retrieved,kept_here,moved_out,discarded,unclassified,displayed,vetted,redteam_status
-2026-12-02,SC01,Shipping Chokepoints & Maritime Disruption,25,0,0,0,0,44,0,failed
-2026-12-02,SC02,Disasters Hitting Production & Logistics,24,0,0,0,0,24,0,failed
-2026-12-02,SC03,"Ports, Rail & Trucking Disruption",15,0,0,0,0,15,0,failed
-2026-12-02,SC04,"Sanctions, Export Controls & Entity Listings",25,0,0,0,0,57,0,failed
-2026-12-02,SC05,Tariffs & Trade Policy,25,0,0,0,0,57,0,failed
-2026-12-02,SC06,Critical Minerals & Rare Earths,24,0,0,0,0,24,0,failed
-2026-12-02,SC07,Semiconductors & Electronics,25,0,0,0,0,33,0,failed
-2026-12-02,SC08,Energy & Fuel Supply,25,0,0,0,0,42,0,failed
-2026-12-02,SC09,"Food, Fertilizer & Agricultural Supply",12,0,0,0,0,12,0,failed
-2026-12-02,SC10,Plant Incidents & Force Majeure,13,0,0,0,0,13,0,failed
-2026-12-02,SC11,Cyberattacks on Logistics & Manufacturing,11,0,0,0,0,11,0,failed
-2026-12-02,SC12,Defense Industrial Base,16,0,0,0,0,16,0,failed
-2026-12-02,SC13,Pharmaceutical & Medical Supply,10,0,0,0,0,10,0,failed
-2026-12-02,SC14,Supplier & Carrier Insolvency,13,0,0,0,0,13,0,failed
-2026-12-02,SC15,Industrial Labor Actions,12,0,0,0,0,12,0,failed
+2026-12-02,SC01,Shipping Chokepoints & Maritime Disruption,25,24,0,1,0,29,1,ok
+2026-12-02,SC02,Disasters Hitting Production & Logistics,24,7,3,14,0,7,1,ok
+2026-12-02,SC03,"Ports, Rail & Trucking Disruption",15,5,7,3,0,7,1,ok
+2026-12-02,SC04,"Sanctions, Export Controls & Entity Listings",25,18,2,5,0,24,1,ok
+2026-12-02,SC05,Tariffs & Trade Policy,25,21,0,4,0,23,1,ok
+2026-12-02,SC06,Critical Minerals & Rare Earths,24,10,0,14,0,12,1,ok
+2026-12-02,SC07,Semiconductors & Electronics,25,10,7,8,0,11,1,ok
+2026-12-02,SC08,Energy & Fuel Supply,25,4,5,16,0,6,1,ok
+2026-12-02,SC09,"Food, Fertilizer & Agricultural Supply",12,6,1,5,0,6,1,ok
+2026-12-02,SC10,Plant Incidents & Force Majeure,13,4,3,6,0,6,1,ok
+2026-12-02,SC11,Cyberattacks on Logistics & Manufacturing,11,1,0,10,0,1,1,ok
+2026-12-02,SC12,Defense Industrial Base,16,9,2,5,0,9,1,ok
+2026-12-02,SC13,Pharmaceutical & Medical Supply,10,0,0,10,0,0,1,ok
+2026-12-02,SC14,Supplier & Carrier Insolvency,13,7,2,4,0,7,1,ok
+2026-12-02,SC15,Industrial Labor Actions,12,2,1,9,0,4,1,ok

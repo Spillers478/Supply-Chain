@@ -1,66 +1,32 @@
 {
-  "topics": [],
-  "skipped": [],
+  "topics": [
+    "SC01",
+    "SC02",
+    "SC04",
+    "SC05",
+    "SC06",
+    "SC08",
+    "SC09",
+    "SC10",
+    "SC14",
+    "SC15"
+  ],
+  "skipped": [
+    "SC11",
+    "SC13"
+  ],
   "failed": [
     {
-      "topic": "SC01",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Chdbc32RUZ4MMu9bpA3Co'} (cause: None)"
-    },
-    {
-      "topic": "SC02",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbckXGotTgp3GJ6dome'} (cause: None)"
-    },
-    {
       "topic": "SC03",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbdU1sJ5UAYr9AFKeph'} (cause: None)"
-    },
-    {
-      "topic": "SC04",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbeBTVHgxi3zHXPgL8E'} (cause: None)"
-    },
-    {
-      "topic": "SC05",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbeuBy6f2Jb5yLbtBc5'} (cause: None)"
-    },
-    {
-      "topic": "SC06",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbfcgpjycQt8dzRwnDr'} (cause: None)"
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) (cause: None)"
     },
     {
       "topic": "SC07",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbgLUXAGJZ9Abuk1j2y'} (cause: None)"
-    },
-    {
-      "topic": "SC08",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Chdbh3xd9gYvSZGRQXFPx'} (cause: None)"
-    },
-    {
-      "topic": "SC09",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbhmSymzTfDAGeuipNd'} (cause: None)"
-    },
-    {
-      "topic": "SC10",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbiV1YR7f7QtUQUoHJW'} (cause: None)"
-    },
-    {
-      "topic": "SC11",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbjCTQ8NebYaWqJCGti'} (cause: None)"
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) (cause: None)"
     },
     {
       "topic": "SC12",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbjuyFAr8bjqMdGeHgB'} (cause: None)"
-    },
-    {
-      "topic": "SC13",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbkdSrBjeaFg41wywJ9'} (cause: None)"
-    },
-    {
-      "topic": "SC14",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011ChdbmLtxN53nsmSZhuLS6'} (cause: None)"
-    },
-    {
-      "topic": "SC15",
-      "error": "AuthenticationError: Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Chdbn4LakzReTmKCWkNMd'} (cause: None)"
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) (cause: None)"
     }
   ]
 }
