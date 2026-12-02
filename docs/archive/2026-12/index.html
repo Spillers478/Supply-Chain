@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supply Chain Risk Watch — December 2026</title>
+<style>
+  :root { --bg:#0b0e14; --panel:#131722; --border:#232838; --text:#dbe1ee; --muted:#7c8797; --accent:#4d9fff; }
+  body { background:var(--bg); color:var(--text); margin:0; padding:0 0 4rem;
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  main { max-width:860px; margin:0 auto; padding:2.5rem 1.5rem 0; }
+  h1 { font-size:1.6rem; margin:0 0 .25rem; letter-spacing:.02em; }
+  .sub a { color:var(--accent); text-decoration:none; font-size:.9rem; }
+  .sub a:hover { text-decoration: underline; }
+  ul { list-style:none; padding:0; margin:1.75rem 0 0; }
+  li { border-top:1px solid var(--border); padding:1rem 0; }
+  .d { color:var(--accent); font-weight:600; text-decoration:none; }
+  .n { color:var(--muted); font-size:.8rem; margin-left:.75rem; }
+  li p { color:var(--muted); font-size:.85rem; line-height:1.45; margin:.4rem 0 0; }
+
+  .search-wrap { position: relative; margin: 1.1rem 0 0; }
+  .search-wrap input[type=search] {
+    width: 100%; box-sizing: border-box; background: var(--panel); color: var(--text);
+    border: 1px solid var(--border); border-radius: 8px; padding: 0.65rem 0.9rem;
+    font-size: 0.9rem; font-family: inherit;
+  }
+  .search-wrap input[type=search]:focus { outline: none; border-color: var(--accent); }
+  .search-wrap input[type=search]::-webkit-search-cancel-button { cursor: pointer; }
+  .search-results {
+    position: absolute; left: 0; right: 0; top: calc(100% + 0.35rem); z-index: 20;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+    max-height: 60vh; overflow-y: auto; box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+  }
+  .sr-item { display: block; padding: 0.6rem 0.9rem; text-decoration: none;
+             border-bottom: 1px solid var(--border); }
+  .sr-item:last-child { border-bottom: none; }
+  .sr-item:hover, .sr-item:focus { background: rgba(77,159,255,0.08); }
+  .sr-title { display: block; color: var(--text); font-size: 0.85rem; font-weight: 600; }
+  .sr-meta { display: block; color: var(--muted); font-size: 0.72rem; margin-top: 0.15rem; }
+  .sr-empty { color: var(--muted); font-size: 0.82rem; padding: 0.7rem 0.9rem; margin: 0; }
+  mark.gsw-hl {
+    background: #ffe066; color: #1a1e29; border-radius: 2px; padding: 0 0.15em; font-weight: 600;
+  }
+
+</style>
+</head>
+<body>
+<main>
+  <h1>December 2026</h1>
+  <div class="sub"><a href="../index.html">All months</a> &middot; <a href="../../index.html">Latest briefing</a></div>
+  
+<div class="search-wrap">
+  <input id="gsw-search" type="search" placeholder="Search December 2026…" autocomplete="off" aria-label="Search December 2026">
+  <div id="gsw-search-results" class="search-results" hidden></div>
+</div>
+<script>
+(function() {
+  var root = '../../';
+  var scope = "2026-12";
+  var box = document.getElementById("gsw-search");
+  var out = document.getElementById("gsw-search-results");
+  var idx = null, timer = null;
+
+  function ensureIndex() {
+    if (idx) return Promise.resolve(idx);
+    return fetch(root + "search-index.json").then(function(r) { return r.json(); })
+      .then(function(d) {
+        idx = scope ? d.filter(function(a) { return a.d.indexOf(scope) === 0; }) : d;
+        return idx;
+      })
+      .catch(function() { idx = []; return idx; });
+  }
+
+  function clearResults() { out.innerHTML = ""; out.hidden = true; }
+
+  // Appends text to el as a mix of plain text nodes and <mark> nodes around
+  // every case-insensitive occurrence of q -- never innerHTML, so nothing
+  // in `text` is ever parsed as markup.
+  function highlightInto(el, text, q) {
+    el.textContent = "";
+    var lower = text.toLowerCase();
+    var ql = q.toLowerCase();
+    var start = 0, i;
+    while ((i = lower.indexOf(ql, start)) !== -1) {
+      if (i > start) el.appendChild(document.createTextNode(text.slice(start, i)));
+      var mark = document.createElement("mark");
+      mark.className = "gsw-hl";
+      mark.textContent = text.slice(i, i + q.length);
+      el.appendChild(mark);
+      start = i + q.length;
+    }
+    el.appendChild(document.createTextNode(text.slice(start)));
+  }
+
+  function renderResults(items, q) {
+    out.innerHTML = "";
+    if (!items.length) {
+      var empty = document.createElement("p");
+      empty.className = "sr-empty";
+      empty.textContent = 'No matches for "' + q + '".';
+      out.appendChild(empty);
+      out.hidden = false;
+      return;
+    }
+    items.slice(0, 40).forEach(function(a) {
+      var link = document.createElement("a");
+      link.className = "sr-item";
+      link.href = root + a.h;
+      var title = document.createElement("span");
+      title.className = "sr-title";
+      highlightInto(title, a.t, q);
+      var meta = document.createElement("span");
+      meta.className = "sr-meta";
+      var dateNode = document.createElement("span");
+      dateNode.textContent = a.d;
+      var topicNode = document.createElement("span");
+      highlightInto(topicNode, a.l, q);
+      var sourceNode = document.createElement("span");
+      highlightInto(sourceNode, a.s, q);
+      meta.appendChild(dateNode);
+      meta.appendChild(document.createTextNode(" \u00b7 "));
+      meta.appendChild(topicNode);
+      meta.appendChild(document.createTextNode(" \u00b7 "));
+      meta.appendChild(sourceNode);
+      link.appendChild(title);
+      link.appendChild(meta);
+      out.appendChild(link);
+    });
+    out.hidden = false;
+  }
+
+  box.addEventListener("input", function() {
+    clearTimeout(timer);
+    var q = box.value.trim();
+    if (q.length < 2) { clearResults(); return; }
+    timer = setTimeout(function() {
+      ensureIndex().then(function(items) {
+        var ql = q.toLowerCase();
+        var hits = items.filter(function(a) {
+          return a.t.toLowerCase().indexOf(ql) !== -1 ||
+                 a.l.toLowerCase().indexOf(ql) !== -1 ||
+                 a.s.toLowerCase().indexOf(ql) !== -1;
+        });
+        renderResults(hits, q);
+      });
+    }, 150);
+  });
+
+  document.addEventListener("click", function(e) {
+    if (!e.target.closest(".search-wrap")) clearResults();
+  });
+  box.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") { clearResults(); box.blur(); }
+  });
+})();
+</script>
+
+  <ul>
+<li><a class="d" href="2026-12-02.html">2026-12-02</a><span class="n">383 articles</span><p></p></li>
+  </ul>
+</main>
+</body>
+</html>

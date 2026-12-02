@@ -1,0 +1,133 @@
+{
+  "topics": {
+    "SC01": {
+      "retrieved": 25,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC02": {
+      "retrieved": 24,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC03": {
+      "retrieved": 15,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC04": {
+      "retrieved": 25,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC05": {
+      "retrieved": 25,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC06": {
+      "retrieved": 24,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC07": {
+      "retrieved": 25,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC08": {
+      "retrieved": 25,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC09": {
+      "retrieved": 12,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC10": {
+      "retrieved": 13,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC11": {
+      "retrieved": 11,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC12": {
+      "retrieved": 16,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC13": {
+      "retrieved": 10,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC14": {
+      "retrieved": 13,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    },
+    "SC15": {
+      "retrieved": 12,
+      "kept_here": 0,
+      "moved_out": 0,
+      "discarded": 0,
+      "unclassified": 0
+    }
+  },
+  "totals": {
+    "kept": 0,
+    "reassigned": 0,
+    "discarded": 0,
+    "unclassified": 0
+  },
+  "failed_topics": [
+    "SC01",
+    "SC02",
+    "SC03",
+    "SC04",
+    "SC05",
+    "SC06",
+    "SC07",
+    "SC08",
+    "SC09",
+    "SC10",
+    "SC11",
+    "SC12",
+    "SC13",
+    "SC14",
+    "SC15"
+  ],
+  "incomplete_topics": []
+}
