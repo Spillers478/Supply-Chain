@@ -1,0 +1,53 @@
+{
+  "groups": {
+    "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/": "a",
+    "https://splash247.com/brussels-spells-out-insurance-rules-for-blacklisted-vessels/": "b",
+    "https://www.yahoo.com/news/politics/articles/jensen-huang-testify-publicly-nvidia-050435710.html": "d",
+    "https://m.economictimes.com/tech/artificial-intelligence/nvidia-showed-pattern-of-disregard-for-national-security-endangered-us-ai-lead-us-house-select-committee-on-china/articleshow/136398975.cms": "e",
+    "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html": "d",
+    "https://www.yahoo.com/news/politics/articles/lawmakers-set-grill-nvidia-general-110321159.html": "f",
+    "https://biztoc.com/x/8a0c9acc6cb2f086": "d",
+    "https://biztoc.com/x/4682030cfa985390": "f",
+    "https://biztoc.com/x/65c74fabbb4f9024": "c",
+    "https://www.ibtimes.com.au/nvidia-shares-fall-china-chip-diversion-scrutiny-1879697": "c",
+    "https://www.business-standard.com/companies/news/us-lawmakers-to-question-nvidia-lawyer-over-china-bound-ai-chip-shipments-126120201077_1.html": "f",
+    "https://www.rawstory.com/tim-scott-2678593535/": "g",
+    "https://biztoc.com/x/cf4cfac017ebced9": "h",
+    "https://crooksandliars.com/2026/12/senate-republicans-threaten-lutnick": "g",
+    "https://www.livemint.com/companies/news/nvidia-blackwell-s-3-6-billion-deals-how-megaspeed-linked-china-s-alibaba-unit-to-ai-chips-amid-us-curbs-11796206539892.html": "i",
+    "https://biztoc.com/x/86cda966c08a58f3": "h",
+    "https://www.business-standard.com/world-news/us-lawmakers-accuse-nvidia-ceo-huang-of-willful-blindness-on-china-risks-126120200260_1.html": "c",
+    "https://biztoc.com/x/aa2f9cf830207097": "c",
+    "https://www.business-standard.com/world-news/us-commerce-secretary-faces-senate-subpoena-threat-over-nvidia-chip-exports-126120200079_1.html": "g",
+    "https://www.digitimes.com/news/a20261203VL210/nvidia-technology.html": "j",
+    "https://news.slashdot.org/story/26/12/02/0722222/us-curbs-push-tencent-alibaba-and-bytedance-from-nvidia-to-local-chips": "h",
+    "https://biztoc.com/x/40b62da8d5926e98": "h",
+    "https://www.rte.ie/news/business/2026/1202/1601400-nvidia-seeks-to-reassure-investors/": "k",
+    "https://slashdot.org/submission/17352709/us-curbs-push-tencent-alibaba-and-bytedance-from-nvidia-to-local-chips": "h",
+    "https://www.thehindubusinessline.com/news/what-is-pax-silica-us-official-jacob-helberg-to-visit-india-to-deepen-technology-ties/article71767718.ece": "l"
+  },
+  "contradictions": [
+    {
+      "group": "c",
+      "claim_type": "figures",
+      "summary": "Sources disagree on how long the closed-door congressional session with Huang lasted: 11 hours versus 12 hours.",
+      "sources": [
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/65c74fabbb4f9024",
+          "says": "The session lasted 11 hours."
+        },
+        {
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/us-lawmakers-accuse-nvidia-ceo-huang-of-willful-blindness-on-china-risks-126120200260_1.html",
+          "says": "It was an 11-hour closed-door hearing."
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/aa2f9cf830207097",
+          "says": "It was a 12-hour hearing."
+        }
+      ]
+    }
+  ]
+}
