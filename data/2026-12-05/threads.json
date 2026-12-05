@@ -28,11 +28,11 @@
     "th-a6042f7b",
     "th-69698a8d",
     "th-c0467764",
+    "th-5a0d2d61",
     "th-1e08e343",
     "th-9814fbac",
     "th-b1825dcd",
     "th-a0688631",
-    "th-5a0d2d61",
     "th-af1a1f58",
     "th-4a295a7a",
     "th-94cd1366",
@@ -57,16 +57,19 @@
    "home": [
     "th-3e533620",
     "th-9cc211c9",
-    "th-6b1dc032",
+    "th-3d69df3e",
+    "th-5563ac8a",
     "th-e1846ba6",
     "th-d7e28ba2",
     "th-ca801db8",
     "th-3c3c6b26",
+    "th-1539ea20",
     "th-b100c99d",
     "th-c2a2bb4a",
     "th-9d25922d",
     "th-9365393c",
-    "th-015b4ced"
+    "th-015b4ced",
+    "th-6b1dc032"
    ],
    "linked": []
   },
@@ -83,7 +86,6 @@
   },
   "SC06": {
    "home": [
-    "th-1539ea20",
     "th-08199c69",
     "th-15afb39c",
     "th-5023a47f",
@@ -95,7 +97,6 @@
   },
   "SC07": {
    "home": [
-    "th-5563ac8a",
     "th-ef2da38e",
     "th-3d04098b",
     "th-73cbc1e4",
@@ -109,15 +110,16 @@
   },
   "SC08": {
    "home": [
-    "th-25cd2a5f",
     "th-3a0b2946",
     "th-01658fcf",
+    "th-25cd2a5f",
     "th-a120dad4",
     "th-49ab79e1",
     "th-ecee23d1"
    ],
    "linked": [
-    "th-df23c2ab"
+    "th-df23c2ab",
+    "th-5a0d2d61"
    ]
   },
   "SC09": {
@@ -425,24 +427,24 @@
    ],
    "contradictions": [
     {
-     "group": "d",
+     "group": "a",
      "claim_type": "figures",
-     "summary": "Most outlets report three tankers hit mines, with two other vessels turning back, while RT reports that five ships hit mines.",
+     "summary": "Most outlets report the IRGC saying three tankers hit mines (with two other vessels turning back), while RT's headline says five ships hit mines.",
      "sources": [
-      {
-       "source": "Rt-english.com",
-       "url": "https://rt-english.com/news/649653-iran-hormuz-tanker-mines-trump-peace-deal/",
-       "says": "Iran says five ships hit mines in Hormuz"
-      },
       {
        "source": "gcaptain.com",
        "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
-       "says": "Three oil tankers struck naval mines since Thursday night"
+       "says": "Three oil tankers struck naval mines since Thursday night and could not continue their journey"
       },
       {
        "source": "OilPrice.com",
        "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
        "says": "Three tankers struck mines; two more reportedly turned back toward the Persian Gulf"
+      },
+      {
+       "source": "Rt-english.com",
+       "url": "https://rt-english.com/news/649653-iran-hormuz-tanker-mines-trump-peace-deal/",
+       "says": "Iran says five ships hit mines in Hormuz"
       }
      ]
     }
@@ -809,12 +811,12 @@
    "related": []
   },
   {
-   "id": "th-6b1dc032",
+   "id": "th-3d69df3e",
    "home": "SC04",
    "topics": {
-    "SC04": 2
+    "SC04": 1
    },
-   "n_articles": 2,
+   "n_articles": 1,
    "lead_url": "https://www.politico.eu/article/trade-attack-eu-usa-trump-congress/",
    "lead_title": "Europe prepared for Trump\u2019s next trade attack. It actually came from Congress.",
    "lead_source": "POLITICO.eu",
@@ -830,17 +832,6 @@
      "domain": "politico.eu",
      "category": "wire_primary",
      "origin": "politico.eu"
-    },
-    {
-     "topic": "SC04",
-     "url": "https://biztoc.com/x/3c9a45b7b14056fd",
-     "title": "Europe hits out at Washington's China tech curbs",
-     "description": "Countries key to the AI supply chain hit out at US plans to tighten restrictions on tech relations with China, underscoring the hurdles Washington faces as it tries to limit Beijing\u2019s access to cutting-edge semiconductors. Dutch Prime Minister Rob Jetten said\u2026",
-     "source": "Biztoc.com",
-     "publishedAt": "2026-12-03T11:37:46Z",
-     "domain": "biztoc.com",
-     "category": "aggregator",
-     "origin": null
     }
    ],
    "contradictions": [],
@@ -1031,6 +1022,46 @@
    "related": []
   },
   {
+   "id": "th-5563ac8a",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
+   "lead_title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
+   "lead_source": "Digitimes",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
+     "title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
+     "description": "Tighter US export controls on advanced artificial intelligence (AI) chips are complicating financing for Asian data centers and disrupting Chinese infrastructure investment, exposing Samsung Electronics and SK Hynix to uneven memory demand as US lawmakers pus\u2026",
+     "source": "Digitimes",
+     "publishedAt": "2026-12-04T16:05:00Z",
+     "domain": "digitimes.com",
+     "category": "established",
+     "origin": "digitimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 51.6,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.835,
+    "escalation": 0.295,
+    "severity": 0.7
+   },
+   "latest": "2026-12-04T16:05:00+00:00",
+   "rank": 14,
+   "top_rank": null,
+   "related": []
+  },
+  {
    "id": "th-69698a8d",
    "home": "SC01",
    "topics": {
@@ -1066,7 +1097,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-04T12:00:00+00:00",
-   "rank": 14,
+   "rank": 15,
    "top_rank": null,
    "related": []
   },
@@ -1128,7 +1159,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-04T16:33:28+00:00",
-   "rank": 15,
+   "rank": 16,
    "top_rank": null,
    "related": []
   },
@@ -1168,46 +1199,6 @@
     "severity": 0.7
    },
    "latest": "2026-12-04T12:03:43+00:00",
-   "rank": 16,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-5563ac8a",
-   "home": "SC07",
-   "topics": {
-    "SC07": 1
-   },
-   "n_articles": 1,
-   "lead_url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
-   "lead_title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
-   "lead_source": "Digitimes",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "SC07",
-     "url": "https://www.digitimes.com/news/a20261204VL234/chips-sk-hynix-samsung-nvidia-data.html",
-     "title": "Samsung, SK Hynix face new risks from US curbs on Nvidia chips",
-     "description": "Tighter US export controls on advanced artificial intelligence (AI) chips are complicating financing for Asian data centers and disrupting Chinese infrastructure investment, exposing Samsung Electronics and SK Hynix to uneven memory demand as US lawmakers pus\u2026",
-     "source": "Digitimes",
-     "publishedAt": "2026-12-04T16:05:00Z",
-     "domain": "digitimes.com",
-     "category": "established",
-     "origin": "digitimes.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 50.6,
-   "n_independent": 1,
-   "best_tier_weight": 0.7,
-   "components": {
-    "corroboration": 0.356,
-    "quality": 0.7,
-    "recency": 0.835,
-    "escalation": 0.295,
-    "severity": 0.6
-   },
-   "latest": "2026-12-04T16:05:00+00:00",
    "rank": 17,
    "top_rank": null,
    "related": []
@@ -1304,68 +1295,6 @@
    "related": []
   },
   {
-   "id": "th-25cd2a5f",
-   "home": "SC08",
-   "topics": {
-    "SC08": 3
-   },
-   "n_articles": 3,
-   "lead_url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
-   "lead_title": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
-   "lead_source": "OilPrice.com",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "SC08",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
-     "title": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
-     "description": "Oil prices declined by more than 2% early on Thursday as U.S. crude oil inventories rose for the fourth week in a row, easing concerns that intensified attacks on tankers in the Strait of Hormuz could materially disrupt Middle Eastern oil exports once again. \u2026",
-     "source": "OilPrice.com",
-     "publishedAt": "2026-12-03T14:20:21Z",
-     "domain": "oilprice.com",
-     "category": "established",
-     "origin": "oilprice.com"
-    },
-    {
-     "topic": "SC08",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html",
-     "title": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
-     "description": "Iranian attacks on tankers and other ships in the Strait of Hormuz have pushed oil prices higher in recent days as traders begin to have doubts about the forecast glut, although both benchmarks edged lower in early Thursday trade. At the time of writing, Bren\u2026",
-     "source": "OilPrice.com",
-     "publishedAt": "2026-12-03T05:50:00Z",
-     "domain": "oilprice.com",
-     "category": "established",
-     "origin": "oilprice.com"
-    },
-    {
-     "topic": "SC08",
-     "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-hold-near-95-per-barrel-as-iran-attacks-tankers-threatens-middle-east-supplies/articleshow/136397580.cms",
-     "title": "Oil prices hold near $95 per barrel as Iran attacks tankers, threatens Middle East supplies",
-     "description": "In a backdrop of escalating geopolitical tensions, Brent and US crude oil prices have experienced three consecutive days of growth. Incidents involving attacks on tankers and energy infrastructure in the Middle East are heightening concerns over supply. While\u2026",
-     "source": "The Times of India",
-     "publishedAt": "2026-12-03T02:22:24Z",
-     "domain": "indiatimes.com",
-     "category": "established",
-     "origin": "indiatimes.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 49.0,
-   "n_independent": 2,
-   "best_tier_weight": 0.7,
-   "components": {
-    "corroboration": 0.565,
-    "quality": 0.7,
-    "recency": 0.31,
-    "escalation": 0.295,
-    "severity": 0.6
-   },
-   "latest": "2026-12-03T14:20:21+00:00",
-   "rank": 20,
-   "top_rank": null,
-   "related": []
-  },
-  {
    "id": "th-1d57e0dd",
    "home": "SC11",
    "topics": {
@@ -1401,6 +1330,58 @@
     "severity": 0.8
    },
    "latest": "2026-12-03T09:08:34+00:00",
+   "rank": 20,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-5a0d2d61",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1,
+    "SC08": 1
+   },
+   "n_articles": 2,
+   "lead_url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-hold-near-95-per-barrel-as-iran-attacks-tankers-threatens-middle-east-supplies/articleshow/136397580.cms",
+   "lead_title": "Oil prices hold near $95 per barrel as Iran attacks tankers, threatens Middle East supplies",
+   "lead_source": "The Times of India",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC08",
+     "url": "https://timesofindia.indiatimes.com/business/international-business/oil-prices-hold-near-95-per-barrel-as-iran-attacks-tankers-threatens-middle-east-supplies/articleshow/136397580.cms",
+     "title": "Oil prices hold near $95 per barrel as Iran attacks tankers, threatens Middle East supplies",
+     "description": "In a backdrop of escalating geopolitical tensions, Brent and US crude oil prices have experienced three consecutive days of growth. Incidents involving attacks on tankers and energy infrastructure in the Middle East are heightening concerns over supply. While\u2026",
+     "source": "The Times of India",
+     "publishedAt": "2026-12-03T02:22:24Z",
+     "domain": "indiatimes.com",
+     "category": "established",
+     "origin": "indiatimes.com"
+    },
+    {
+     "topic": "SC01",
+     "url": "https://growmudra.com/news/details/cb7f08e109f0b2bfa5e7e2d1233fa6d6/three-us-aircraft-carriers-converge-on-the-middle-east:-market-shockwaves",
+     "title": "Three US Aircraft Carriers Converge on the Middle East: Market Shockwaves",
+     "description": "The US deploys three aircraft carriers to the Middle East. Discover what this escalating military posture means for crude oil prices and your portfolio.",
+     "source": "Growmudra",
+     "publishedAt": "",
+     "domain": "growmudra.com",
+     "category": "unclassified",
+     "origin": "growmudra.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 48.1,
+   "n_independent": 2,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.64,
+    "recency": 0.195,
+    "escalation": 0.295,
+    "severity": 0.8
+   },
+   "latest": "2026-12-03T02:22:24+00:00",
    "rank": 21,
    "top_rank": null,
    "related": []
@@ -2102,6 +2083,57 @@
    "related": []
   },
   {
+   "id": "th-25cd2a5f",
+   "home": "SC08",
+   "topics": {
+    "SC08": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
+   "lead_title": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
+   "lead_source": "OilPrice.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC08",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
+     "title": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
+     "description": "Oil prices declined by more than 2% early on Thursday as U.S. crude oil inventories rose for the fourth week in a row, easing concerns that intensified attacks on tankers in the Strait of Hormuz could materially disrupt Middle Eastern oil exports once again. \u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-03T14:20:21Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    },
+    {
+     "topic": "SC08",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html",
+     "title": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
+     "description": "Iranian attacks on tankers and other ships in the Strait of Hormuz have pushed oil prices higher in recent days as traders begin to have doubts about the forecast glut, although both benchmarks edged lower in early Thursday trade. At the time of writing, Bren\u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-03T05:50:00Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 42.3,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.31,
+    "escalation": 0.277,
+    "severity": 0.6
+   },
+   "latest": "2026-12-03T14:20:21+00:00",
+   "rank": 38,
+   "top_rank": null,
+   "related": []
+  },
+  {
    "id": "th-3c3c6b26",
    "home": "SC04",
    "topics": {
@@ -2137,7 +2169,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-03T21:00:02+00:00",
-   "rank": 38,
+   "rank": 39,
    "top_rank": null,
    "related": []
   },
@@ -2177,7 +2209,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-03T20:19:15+00:00",
-   "rank": 39,
+   "rank": 40,
    "top_rank": null,
    "related": []
   },
@@ -2217,7 +2249,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 40,
+   "rank": 41,
    "top_rank": null,
    "related": []
   },
@@ -2257,15 +2289,15 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 41,
+   "rank": 42,
    "top_rank": null,
    "related": []
   },
   {
    "id": "th-1539ea20",
-   "home": "SC06",
+   "home": "SC04",
    "topics": {
-    "SC06": 1
+    "SC04": 1
    },
    "n_articles": 1,
    "lead_url": "https://www.digitimes.com/news/a20261203PD233/equipment-supply-chain-materials-exports-component.html",
@@ -2274,7 +2306,7 @@
    "bluf_eligible": true,
    "articles": [
     {
-     "topic": "SC06",
+     "topic": "SC04",
      "url": "https://www.digitimes.com/news/a20261203PD233/equipment-supply-chain-materials-exports-component.html",
      "title": "China mineral curbs hit semiconductor equipment supply chain",
      "description": "China's restrictions on critical mineral exports are reportedly directly disrupting the semiconductor materials, components, and equipment supply chain. With Japanese component makers facing limited supplies of key raw materials including germanium, gallium, \u2026",
@@ -2297,7 +2329,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-03T23:37:22+00:00",
-   "rank": 42,
+   "rank": 43,
    "top_rank": null,
    "related": []
   },
@@ -2337,7 +2369,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-04T09:10:00+00:00",
-   "rank": 43,
+   "rank": 44,
    "top_rank": null,
    "related": []
   },
@@ -2377,7 +2409,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-03T22:00:00+00:00",
-   "rank": 44,
+   "rank": 45,
    "top_rank": null,
    "related": []
   },
@@ -2428,7 +2460,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-04T06:05:03+00:00",
-   "rank": 45,
+   "rank": 46,
    "top_rank": null,
    "related": []
   },
@@ -2468,7 +2500,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 46,
+   "rank": 47,
    "top_rank": null,
    "related": []
   },
@@ -2508,7 +2540,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-04T08:20:00+00:00",
-   "rank": 47,
+   "rank": 48,
    "top_rank": null,
    "related": []
   },
@@ -2548,7 +2580,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-04T07:33:14+00:00",
-   "rank": 48,
+   "rank": 49,
    "top_rank": null,
    "related": []
   },
@@ -2588,7 +2620,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-04T05:45:30+00:00",
-   "rank": 49,
+   "rank": 50,
    "top_rank": null,
    "related": []
   },
@@ -2628,7 +2660,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-04T03:30:00+00:00",
-   "rank": 50,
+   "rank": 51,
    "top_rank": null,
    "related": []
   },
@@ -2668,7 +2700,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 51,
+   "rank": 52,
    "top_rank": null,
    "related": []
   },
@@ -2708,7 +2740,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 52,
+   "rank": 53,
    "top_rank": null,
    "related": []
   },
@@ -2748,7 +2780,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-04T03:14:07+00:00",
-   "rank": 53,
+   "rank": 54,
    "top_rank": null,
    "related": []
   },
@@ -2788,7 +2820,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 54,
+   "rank": 55,
    "top_rank": null,
    "related": []
   },
@@ -2828,7 +2860,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 55,
+   "rank": 56,
    "top_rank": null,
    "related": []
   },
@@ -2868,7 +2900,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 56,
+   "rank": 57,
    "top_rank": null,
    "related": []
   },
@@ -2919,7 +2951,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-04T06:00:00+00:00",
-   "rank": 57,
+   "rank": 58,
    "top_rank": null,
    "related": []
   },
@@ -2959,7 +2991,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-03T19:02:11+00:00",
-   "rank": 58,
+   "rank": 59,
    "top_rank": null,
    "related": []
   },
@@ -2999,46 +3031,6 @@
     "severity": 0.7
    },
    "latest": "2026-12-03T19:22:26+00:00",
-   "rank": 59,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-5a0d2d61",
-   "home": "SC01",
-   "topics": {
-    "SC01": 1
-   },
-   "n_articles": 1,
-   "lead_url": "https://growmudra.com/news/details/cb7f08e109f0b2bfa5e7e2d1233fa6d6/three-us-aircraft-carriers-converge-on-the-middle-east:-market-shockwaves",
-   "lead_title": "Three US Aircraft Carriers Converge on the Middle East: Market Shockwaves",
-   "lead_source": "Growmudra",
-   "bluf_eligible": false,
-   "articles": [
-    {
-     "topic": "SC01",
-     "url": "https://growmudra.com/news/details/cb7f08e109f0b2bfa5e7e2d1233fa6d6/three-us-aircraft-carriers-converge-on-the-middle-east:-market-shockwaves",
-     "title": "Three US Aircraft Carriers Converge on the Middle East: Market Shockwaves",
-     "description": "The US deploys three aircraft carriers to the Middle East. Discover what this escalating military posture means for crude oil prices and your portfolio.",
-     "source": "Growmudra",
-     "publishedAt": "",
-     "domain": "growmudra.com",
-     "category": "unclassified",
-     "origin": "growmudra.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 34.2,
-   "n_independent": 1,
-   "best_tier_weight": 0.4,
-   "components": {
-    "corroboration": 0.356,
-    "quality": 0.4,
-    "recency": 0.5,
-    "escalation": 0.0,
-    "severity": 0.8
-   },
-   "latest": null,
    "rank": 60,
    "top_rank": null,
    "related": []
@@ -3920,6 +3912,46 @@
    },
    "latest": "2026-12-03T18:57:38+00:00",
    "rank": 82,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6b1dc032",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/3c9a45b7b14056fd",
+   "lead_title": "Europe hits out at Washington's China tech curbs",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/3c9a45b7b14056fd",
+     "title": "Europe hits out at Washington's China tech curbs",
+     "description": "Countries key to the AI supply chain hit out at US plans to tighten restrictions on tech relations with China, underscoring the hurdles Washington faces as it tries to limit Beijing\u2019s access to cutting-edge semiconductors. Dutch Prime Minister Rob Jetten said\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-03T11:37:46Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 14.2,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.279,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-03T11:37:46+00:00",
+   "rank": 83,
    "top_rank": null,
    "related": []
   }
