@@ -1,0 +1,53 @@
+{
+  "groups": {
+    "https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/": "a",
+    "https://splash247.com/driest-november-on-record-forces-panama-canal-to-backtrack/": "b",
+    "https://biztoc.com/x/8337d05845f5ac9c": "c",
+    "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html": "d",
+    "https://biztoc.com/x/6c14667825788614": "d",
+    "https://gcaptain.com/estonia-warns-russia-risks-losing-baltic-sea-access-in-war-time/": "e",
+    "https://slashdot.org/firehose.pl?op=view&id=186960875": "f",
+    "https://oilprice.com/Energy/Energy-General/Oil-Markets-Torn-Between-Tanker-Attacks-and-Record-US-Production.html": "g",
+    "https://biztoc.com/x/5a426db40b3ea9a6": "d",
+    "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/": "d",
+    "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-Despite-Escalating-Attacks-on-Gulf-Energy-Infrastructure.html": "h",
+    "https://timesofindia.indiatimes.com/india/paid-a-heavy-price-20-indian-seafarers-killed-in-conflicts-this-year/articleshow/136439796.cms": "i",
+    "https://www.hoover.org/research/washingtons-somaliland-calculation": "j",
+    "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz": "k",
+    "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/": "l",
+    "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/": "m",
+    "https://rt-english.com/news/649653-iran-hormuz-tanker-mines-trump-peace-deal/": "d",
+    "https://slashdot.org/firehose.pl?op=view&id=186950339": "n",
+    "https://rt-english.com/india/649644-india-hormuz-tanker-attacks/": "o",
+    "https://biztoc.com/x/f81614cc01c9c77b": "p",
+    "https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/": "q",
+    "https://www.freightwaves.com/news/seaborne-trade-to-flatline-in-2026-on-geopolitics-port-congestion-unctad-warns": "r",
+    "https://growmudra.com/news/details/cb7f08e109f0b2bfa5e7e2d1233fa6d6/three-us-aircraft-carriers-converge-on-the-middle-east:-market-shockwaves": "s",
+    "https://www.hellenicshippingnews.com/trade-endures-but-vulnerabilities-deepen/": "t",
+    "https://slashdot.org/firehose.pl?op=view&id=186956629": "u"
+  },
+  "contradictions": [
+    {
+      "group": "d",
+      "claim_type": "figures",
+      "summary": "Most outlets report three tankers hit mines, with two other vessels turning back, while RT reports that five ships hit mines.",
+      "sources": [
+        {
+          "source": "Rt-english.com",
+          "url": "https://rt-english.com/news/649653-iran-hormuz-tanker-mines-trump-peace-deal/",
+          "says": "Iran says five ships hit mines in Hormuz"
+        },
+        {
+          "source": "gcaptain.com",
+          "url": "https://gcaptain.com/irans-revolutionary-guards-say-three-oil-tankers-hit-naval-mines-in-strait-of-hormuz/",
+          "says": "Three oil tankers struck naval mines since Thursday night"
+        },
+        {
+          "source": "OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+          "says": "Three tankers struck mines; two more reportedly turned back toward the Persian Gulf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "topics": {
+    "SC01": {
+      "retrieved": 25,
+      "kept_here": 20,
+      "moved_out": 4,
+      "discarded": 1,
+      "unclassified": 0
+    },
+    "SC02": {
+      "retrieved": 18,
+      "kept_here": 1,
+      "moved_out": 0,
+      "discarded": 17,
+      "unclassified": 0
+    },
+    "SC03": {
+      "retrieved": 14,
+      "kept_here": 1,
+      "moved_out": 6,
+      "discarded": 7,
+      "unclassified": 0
+    },
+    "SC04": {
+      "retrieved": 25,
+      "kept_here": 14,
+      "moved_out": 3,
+      "discarded": 8,
+      "unclassified": 0
+    },
+    "SC05": {
+      "retrieved": 25,
+      "kept_here": 15,
+      "moved_out": 1,
+      "discarded": 9,
+      "unclassified": 0
+    },
+    "SC06": {
+      "retrieved": 24,
+      "kept_here": 9,
+      "moved_out": 5,
+      "discarded": 10,
+      "unclassified": 0
+    },
+    "SC07": {
+      "retrieved": 25,
+      "kept_here": 7,
+      "moved_out": 8,
+      "discarded": 10,
+      "unclassified": 0
+    },
+    "SC08": {
+      "retrieved": 25,
+      "kept_here": 4,
+      "moved_out": 3,
+      "discarded": 18,
+      "unclassified": 0
+    },
+    "SC09": {
+      "retrieved": 10,
+      "kept_here": 2,
+      "moved_out": 1,
+      "discarded": 7,
+      "unclassified": 0
+    },
+    "SC10": {
+      "retrieved": 11,
+      "kept_here": 1,
+      "moved_out": 2,
+      "discarded": 8,
+      "unclassified": 0
+    },
+    "SC11": {
+      "retrieved": 11,
+      "kept_here": 2,
+      "moved_out": 0,
+      "discarded": 9,
+      "unclassified": 0
+    },
+    "SC12": {
+      "retrieved": 10,
+      "kept_here": 3,
+      "moved_out": 0,
+      "discarded": 7,
+      "unclassified": 0
+    },
+    "SC13": {
+      "retrieved": 11,
+      "kept_here": 4,
+      "moved_out": 0,
+      "discarded": 7,
+      "unclassified": 0
+    },
+    "SC14": {
+      "retrieved": 10,
+      "kept_here": 7,
+      "moved_out": 0,
+      "discarded": 3,
+      "unclassified": 0
+    },
+    "SC15": {
+      "retrieved": 12,
+      "kept_here": 3,
+      "moved_out": 0,
+      "discarded": 9,
+      "unclassified": 0
+    }
+  },
+  "totals": {
+    "kept": 93,
+    "reassigned": 33,
+    "discarded": 130,
+    "unclassified": 0
+  },
+  "failed_topics": [],
+  "incomplete_topics": []
+}

@@ -1,0 +1,32 @@
+{
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "BleepingComputer"
+      },
+      "author": "Sergiu Gatlan",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "description": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "urlToImage": "https://www.bleepstatic.com/content/hl-images/2026/12/03/Port.jpg",
+      "publishedAt": "2026-12-03T09:08:34Z",
+      "content": "The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.\r\nAs the entity that manages and operates Europe's largest seapor\u2026 [+2650 chars]",
+      "region": "EUR",
+      "sector": "LOGISTICS"
+    },
+    {
+      "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+      "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+      "description": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Dark Reading"
+      },
+      "_provider": "newsdata.io",
+      "region": "GLOBAL",
+      "sector": "MULTI"
+    }
+  ]
+}
