@@ -1,0 +1,26 @@
+{
+  "topics": [
+    "SC01",
+    "SC03",
+    "SC04",
+    "SC05",
+    "SC06",
+    "SC07",
+    "SC08",
+    "SC09",
+    "SC10",
+    "SC13",
+    "SC14"
+  ],
+  "skipped": [
+    "SC02",
+    "SC11",
+    "SC15"
+  ],
+  "failed": [
+    {
+      "topic": "SC12",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) (cause: None)"
+    }
+  ]
+}

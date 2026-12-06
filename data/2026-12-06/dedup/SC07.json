@@ -1,0 +1,47 @@
+{
+  "groups": {
+    "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout": "a",
+    "https://biztoc.com/x/96d529e087808048": "a",
+    "https://slashdot.org/firehose.pl?op=view&id=186974643": "a",
+    "https://biztoc.com/x/17092e4b7250ab3b": "a",
+    "https://biztoc.com/x/cae53c76f564c4ba": "a",
+    "https://slashdot.org/firehose.pl?op=view&id=186968539": "a",
+    "https://slashdot.org/firehose.pl?op=view&id=186967623": "a",
+    "https://www.livemint.com/companies/news/no-more-wafers-tsmc-ceos-joking-remark-flags-ai-chip-supply-crunch-as-company-adds-100-billion-to-us-investments-11796439158126.html": "a",
+    "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/": "a",
+    "https://biztoc.com/x/0162a2ca6900dd51": "a",
+    "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm": "a",
+    "https://www.digitimes.com/news/a20261204VL226/equipment-ips-2027-capacity-samsung.html": "b",
+    "https://www.digitimes.com/news/a20261204PD216/rapidus-2nm-production-2027-development.html": "c",
+    "https://www.digitimes.com/news/a20261203PD229/japan-fab-rapidus-industrial-manufacturing-talent.html": "d"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Sources disagree on whether TSMC announced a new $100 billion investment, taking its US total to $365 billion, or whether its Arizona investment is unchanged at $265 billion.",
+      "sources": [
+        {
+          "source": "Slashdot.org",
+          "url": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout",
+          "says": "TSMC announced an additional $100 billion investment at the fifth-fab groundbreaking."
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/17092e4b7250ab3b",
+          "says": "Trump said TSMC is boosting its US investment pledge to $365 billion."
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/cae53c76f564c4ba",
+          "says": "TSMC says its Arizona investment is still $265 billion, not the $365 billion Trump cited."
+        },
+        {
+          "source": "Slashdot.org",
+          "url": "https://slashdot.org/firehose.pl?op=view&id=186968539",
+          "says": "TSMC says it has not increased its investment in the Arizona factory."
+        }
+      ]
+    }
+  ]
+}
