@@ -1,0 +1,51 @@
+{
+  "groups": {
+    "https://www.techpowerup.com/355523/nvidia-reportedly-halts-all-server-shipments-for-export-compliance-re-checks": "a",
+    "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/": "b",
+    "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout": "c",
+    "https://biztoc.com/x/96d529e087808048": "c",
+    "https://slashdot.org/firehose.pl?op=view&id=186974643": "c",
+    "https://biztoc.com/x/17092e4b7250ab3b": "c",
+    "https://biztoc.com/x/cae53c76f564c4ba": "c",
+    "https://slashdot.org/firehose.pl?op=view&id=186968539": "c",
+    "https://slashdot.org/firehose.pl?op=view&id=186967623": "c",
+    "https://www.livemint.com/companies/news/no-more-wafers-tsmc-ceos-joking-remark-flags-ai-chip-supply-crunch-as-company-adds-100-billion-to-us-investments-11796439158126.html": "c",
+    "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/": "c",
+    "https://www.fool.com/earnings/takeaways/2026/12/07/vinfast-3-key-takeaways-for-long-term-investors/": "d",
+    "https://www.notebookcheck.net/Flagship-phones-could-lose-24GB-RAM-option-as-SK-hynix-reportedly-halts-production.1470091.0.html": "e"
+  },
+  "contradictions": [
+    {
+      "group": "c",
+      "claim_type": "figures",
+      "summary": "Sources disagree on whether TSMC's Arizona/US investment rose. Some report an additional $100B, or a pledge raised to $365B, while TSMC itself says its Arizona investment is unchanged at $265B.",
+      "sources": [
+        {
+          "source": "Slashdot.org",
+          "url": "https://news.slashdot.org/story/26/12/05/008207/tsmc-adds-100-billion-to-arizona-chipmaking-buildout",
+          "says": "TSMC announced an additional $100 billion investment at the fifth Arizona fab groundbreaking"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/17092e4b7250ab3b",
+          "says": "Trump said TSMC is boosting its US investment pledge to $365 billion"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/cae53c76f564c4ba",
+          "says": "TSMC says its Arizona investment is still $265 billion, not the $365 billion Trump cited"
+        },
+        {
+          "source": "Slashdot.org",
+          "url": "https://slashdot.org/firehose.pl?op=view&id=186968539",
+          "says": "TSMC says it has not increased its investment in the Arizona factory"
+        },
+        {
+          "source": "SiliconANGLE News",
+          "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+          "says": "TSMC will invest another $100 billion in US operations, as detailed by CEO C.C. Wei"
+        }
+      ]
+    }
+  ]
+}
