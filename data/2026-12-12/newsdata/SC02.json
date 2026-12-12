@@ -1,0 +1,501 @@
+{
+  "status": "success",
+  "totalResults": 105,
+  "results": [
+    {
+      "article_id": "2c538f392698f20f5b1115bc4424bc6e",
+      "link": "https://www.itechpost.com/articles/238022/20261211/where-find-all-gta-6s-rare-standout-vehicles-their-locations-across-vice-beach.htm",
+      "title": "Where to Find All of 'GTA 6's Rare Standout Vehicles and Their Locations Across Vice Beach",
+      "description": "Find all 33 standout vehicles in \"GTA 6\" with this guide to rare cars, hidden locations, and collection tips across Vice Beach.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "games"
+      ],
+      "creator": [
+        "gio farley"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "lifestyle",
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 12:50:49",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 13:08:27",
+      "image_url": "https://d.itechpost.com/en/full/223777/gta-6.jpg",
+      "video_url": null,
+      "source_id": "itechpost",
+      "source_name": "Itechpost",
+      "source_priority": 162931,
+      "source_url": "https://www.itechpost.com",
+      "source_icon": "https://i.newsdata.io/itechpost.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.7,
+        "neutral": 1.88,
+        "positive": 97.42
+      },
+      "ai_tag": [
+        "automotive",
+        "home and interior design"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "c1005649c0b344bb1f447b5286887072",
+      "link": "https://dev.to/shuvo_h/linux-firewall-with-nftables-sets-maps-nat-and-production-rules-388m",
+      "title": "Linux Firewall with nftables: Sets, Maps, NAT and Production Rules",
+      "description": "Most Linux firewalls in production are not designed \u2014 they accumulated. A rule added during an incident, a Docker chain nobody remembers, an iptables script from 2016 still running on a Debian 12 host. nftables is the modern replacement for iptables, ip6tables, arptables and ebtables, and it is not just a new syntax: sets, maps, verdict maps and atomic transactions change how you should design host firewalling at scale. This post covers a production nftables setup: the architecture, a complete dual-stack ruleset, sets and dynamic blocklists, NAT, rate limiting, logging, safe reloads that cannot lock you out, and the pitfalls \u2014 Docker, firewalld, Kubernetes \u2014 that break real systems. Why nftables Replaced iptables iptables evaluated rules linearly, chain by chain, separately for IPv4 and IPv6. A blocklist of 10,000 addresses meant 10,000 rules checked per packet. nftables fixes the model: One framework, all families. inet tables handle IPv4 and IPv6 in the same rule. No more forgetting the ip6tables twin of an IPv4 rule \u2014 a classic way to leave SSH wide open over IPv6. Sets and maps are first-class. A set lookup is a hash or interval tree, not a linear scan. One rule can match 100,000 addresses. Atomic transactions. A whole ruleset loads as one transaction. Either the new ruleset applies completely or nothing changes. No half-applied firewall during a reload. A real config language. Variables, includes, named sets, counters and comments make rulesets reviewable in Git like any other code. Under the hood, nftables uses the kernel's nf_tables subsystem and the same Netfilter hooks as iptables: prerouting, input, forward, output, postrouting. Conntrack still does state tracking. What changed is the classification engine and the userspace tool, nft. Anatomy: Tables, Chains, Rules Table \u2014 a namespace in a family (ip, ip6, inet, arp, bridge). table inet filter is where most host rules belong. Chain \u2014 either a base chain attached to a Netfilter hook with a priority and a default policy, or a regular chain you jump to like a function. Rule \u2014 match expressions followed by statements: accept, drop, reject, log, counter, jump, masquerade, dnat. Priority matters when multiple base chains share a hook: lower runs first. This is how you coexist with Docker or Kubernetes instead of fighting them \u2014 you pick priorities deliberately instead of hoping insert order saves you. A Production Dual-Stack Ruleset This is a hardened host baseline: default-drop inbound and forwarded, stateful return traffic, SSH rate-limited, web ports open, drops logged with rate limiting so logs do not become a denial-of-service vector. #!/usr/sbin/nft -f # /etc/nftables.conf \u2014 validate with: nft -c -f /etc/nftables.conf flush ruleset define SSH_PORT = 22 define ADMIN_NET = { 203.0.113.0/24, 2001:db8:1::/48 } table inet filter { set blocklist { type ipv4_addr flags interval, timeout comment \"dynamic blocklist, entries expire\" } set ssh_abusers { flags dynamic, timeout timeout 1h chain input { type filter hook input priority filter; policy drop; ct state invalid drop ct state established,related accept iif \"lo\" accept # ICMP: needed for path MTU and diagnostics, rate-limited ip protocol icmp icmp type { echo-request, destination-unreachable, time-exceeded } limit rate 10/second accept ip6 nexthdr icmpv6 icmpv6 type { echo-request, nd-neighbor-solicit, nd-neighbor-advert, nd-router-advert, packet-too-big } accept ip saddr @blocklist counter drop # SSH: admin networks only, plus brute-force protection tcp dport $SSH_PORT ip saddr $ADMIN_NET accept tcp dport $SSH_PORT ct state new \\ add @ssh_abusers { ip saddr limit rate over 5/minute } \\ log prefix \"nft-ssh-abuse: \" drop tcp dport $SSH_PORT accept tcp dport { 80, 443 } counter accept # Log what the policy is about to drop, but never flood the journal limit rate 5/minute burst 10 packets log prefix \"nft-drop: \" flags all counter drop chain forward { type filter hook forward priority filter; policy drop; chain output { type filter hook output priority filter; policy accept; Details that matter in production: ct state established,related accept goes first. Most packets belong to existing flows; matching them early keeps the fast path fast. Invalid packets drop before anything else. Conntrack-invalid traffic is almost never legitimate on a server. ICMPv6 neighbour discovery must be allowed. Blocking it breaks IPv6 entirely \u2014 addresses never resolve. This is the most common \"IPv6 is flaky\" self-own. Log rate limiting is mandatory. An unrated log rule under a port scan fills disks and burns CPU. limit rate before log keeps evidence without the outage. flush ruleset at the top makes the file the source of truth. Reloading the file always produces exactly this state \u2014 but see the Docker warning below before flushing on container hosts. Sets and Maps: The Real Power Sets replace thousands of rules with one lookup: # Add/remove entries at runtime without touching rules nft add element inet filter blocklist { 198.51.100.23 timeout 24h } nft delete element inet filter blocklist { 198.51.100.23 } nft list set inet filter blocklist This is how fail2ban-style tooling, threat-intel feeds and your own automation should integrate: update the set, never rewrite the ruleset. With flags timeout, entries expire on their own \u2014 no cron job cleaning stale bans. Maps go further: a verdict map dispatches to different chains or verdicts in one lookup. map port_policy { type inet_service : verdict elements = { 22 : jump ssh_chain, 80 : accept, 443 : accept, 25 : drop } # in a chain: tcp dport vmap @port_policy Concatenated sets match tuples \u2014 for example { ip saddr . tcp dport } for per-source port allowlists, which is how you express \"this monitoring host may reach 9100, that backup host may reach 22\" without a rule per pair. NAT: Masquerade and Port Forwarding NAT lives in its own chains at prerouting (DNAT) and postrouting (SNAT/masquerade) hooks with nat priority: table ip nat { chain prerouting { type nat hook prerouting priority dstnat; policy accept; # Forward public 8443 to an internal service tcp dport 8443 dnat to 10.0.0.15:443 chain postrouting { type nat hook postrouting priority srcnat; policy accept; # LAN / container egress through the public interface ip saddr 10.0.0.0/24 oifname \"eth0\" masquerade Remember the two companions NAT always needs: net.ipv4.ip_forward=1 for routed traffic, and forward chain rules that accept the translated flow \u2014 DNAT rewrites the destination, but the filter forward hook still decides whether the packet may pass. Half of all \"port forwarding does not work\" tickets are a correct DNAT rule behind a default-drop forward policy. Use snat to instead of masquerade when the egress address is static; masquerade re-checks the interface address per connection and is meant for dynamic addresses. Safe Reloads: Never Lock Yourself Out The atomic transaction model is your safety net \u2014 if you use it: # 1. Syntax-check without applying nft -c -f /etc/nftables.conf # 2. Apply atomically nft -f /etc/nftables.conf # 3. Inspect exactly what the kernel has nft list ruleset nft -a list chain inet filter input # with rule handles for targeted deletes For remote changes, schedule an automatic rollback before you apply: # Revert in 2 minutes unless cancelled \u2014 your dead-man's switch systemd-run --on-active=120 /usr/sbin/nft -f /root/nftables-known-good.conf # test SSH in a NEW session, then cancel the rollback timer systemctl stop run-*.timer # use the exact unit name systemd-run printed Keep the known-good file and this habit for every firewall change over SSH. It turns a lockout-and-console-ticket incident into a two-minute wait. Persist on boot with the distro service: systemctl enable nftables loads /etc/nftables.conf (path varies slightly by distro). Then manage the file with Ansible or your config tool of choice \u2014 templated, reviewed, versioned. A firewall edited by hand on the host will drift, and drift in a firewall is a security finding. Observability: Counters and Tracing Add counter to rules you care about and read them with nft list ruleset; a counter that never increments means the rule never matches \u2014 dead rules are either useless or, worse, shadowed by an earlier accept. For debugging a single flow, nft monitor trace with a meta nftrace set 1 rule shows exactly which chains and rules a packet traverses. That beats guessing with tcpdump on both sides. Ship nft-drop: logs to your central logging and alert on rate changes, not individual drops \u2014 internet background scanning is constant noise; a sudden change in pattern is the signal. Production Pitfalls Docker and Kubernetes own chains too. Docker inserts its own iptables-nft rules and, historically, published container ports bypassed host INPUT rules entirely because forwarded traffic never hits input. A flush ruleset in your file can also wipe Docker's chains and break container networking until restart. On container hosts, use your own table name, do not flush the whole ruleset, and control container exposure in the forward path (Docker's DOCKER-USER chain exists for exactly this). firewalld vs raw nftables. firewalld uses nftables as its backend on modern distros, but it manages its own tables. Mixing hand-written nft files with firewalld means two managers, one kernel, and rules disappearing on reload. Pick one manager per host. iptables-nft compatibility confusion. On most current distros, iptables is actually iptables-nft translating to nf_tables. iptables -L may show an empty legacy view while nft list ruleset shows everything. Always check both when auditing a host you inherited. Default-drop output is a project, not a toggle. Egress filtering is valuable, but flipping output to drop without inventorying DNS, NTP, package mirrors, cloud metadata and monitoring breaks hosts in creative ways. Log first, enforce second. Conntrack table exhaustion. Stateful rules depend on conntrack; under scan or DDoS load, nf_conntrack_max fills and new connections drop. Size it for the host, monitor nf_conntrack_count, and consider notrack for high-volume stateless traffic like DNS or load-balancer passthrough. Forgetting IPv6. An ip table protects IPv4 only. If the host has a global IPv6 address \u2014 and cloud hosts increasingly do by default \u2014 an IPv4-only ruleset is an open door. Use inet unless you have a specific reason not to. What Hiring Managers Actually Ask \"iptables or nftables for a new fleet, and why?\" (Answer: nftables \u2014 dual-stack inet tables, sets instead of rule explosion, atomic reloads; iptables is legacy/compat now.) \"How do you block 50,000 abusive IPs efficiently?\" (Answer: one rule matching a set; update set elements dynamically with timeouts, never 50,000 rules.) \"A container port is reachable from the internet despite your INPUT drop policy. Why?\" (Answer: forwarded traffic does not traverse input; Docker DNATs in prerouting and the packet goes through forward.) \"How do you change a remote firewall without risking lockout?\" (Answer: nft -c check, atomic apply, scheduled rollback timer, verify in a new SSH session before cancelling.) \"SSH is open to the world. What layers do you add?\" (Answer: source allowlist where possible, rate limiting with a dynamic set, key-only auth, and logging/alerting on abuse \u2014 defence in depth, not one rule.) A host firewall is not a list of ports; it is a policy expressed as code \u2014 default-deny, stateful, dual-stack, observable, and reloadable without fear. nftables gives you the primitives to run it that way. The engineers who get hired for infrastructure roles are the ones who can explain not just the syntax, but what happens to the packet, what breaks at scale, and how they would change it safely at 3 AM.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "devops",
+        "networking",
+        "security",
+        "linux"
+      ],
+      "creator": [
+        "shuvo halder"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 12:18:54",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 12:30:43",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fhecj3a8ynafr205k9qzz.png",
+      "video_url": null,
+      "source_id": "devto",
+      "source_name": "Dev Community",
+      "source_priority": 3727,
+      "source_url": "https://dev.to",
+      "source_icon": "https://i.newsdata.io/devto.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 7.66,
+        "neutral": 90.4,
+        "positive": 1.94
+      },
+      "ai_tag": [
+        "telecom",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "04baf6dd50b634a7b4c08257db25fc2e",
+      "link": "https://theprint.in/india/governance/from-drdo-to-isro-naidus-tech-dream-team-puts-andhra-pradeshs-industrial-ambitions-into-orbit/3123905/",
+      "title": "From DRDO to ISRO, Naidu\u2019s tech dream team puts Andhra Pradesh\u2019s industrial ambitions into orbit",
+      "description": "Andhra Pradesh has turned to former ISRO and DRDO chiefs to build its space and defence industries, with biotech and forensic experts brought in to reshape other sectors.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "chandrababu naidu tdp",
+        "indian civil servants",
+        "amaravati",
+        "governance",
+        "technocrats"
+      ],
+      "creator": [
+        "deepika amirapu"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "domestic"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 12:17:17",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 15:33:01",
+      "image_url": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/12/AI-Background-for-Existing-Design-2026-12-11T172912.048.png",
+      "video_url": null,
+      "source_id": "theprint",
+      "source_name": "Theprint",
+      "source_priority": 14094,
+      "source_url": "https://theprint.in",
+      "source_icon": "https://i.newsdata.io/theprint.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 1.29,
+        "neutral": 3.85,
+        "positive": 94.86
+      },
+      "ai_tag": [
+        "space"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "1b859efac3e6b4299afac7db4a35b193",
+      "link": "https://gyanhigyan.com/national/what-lies-ahead-for-india-bangladesh-water-relations-as/cid19699141.htm",
+      "title": "What Lies Ahead for India-Bangladesh Water Relations as Ganga Treaty Expires?",
+      "description": "The Ganga water-sharing treaty between India and Bangladesh is set to expire, raising concerns about future water management. Experts emphasize the need for an interim arrangement to ensure continuity in water sharing while negotiations for a new framework take place. The treaty's expiration could lead to uncertainty in water distribution, particularly affecting states like West Bengal and Bihar. As both countries navigate their evolving water needs and ecological concerns, the political relationship between them will play a crucial role in shaping future agreements. This article delves into the implications of the treaty's expiration and the urgent need for a revised framework to address the challenges ahead.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "india bangladesh relations",
+        "ganges river",
+        "environmental concerns",
+        "ganga water treaty",
+        "water-sharing agreement",
+        "politics",
+        "society",
+        "national"
+      ],
+      "creator": [
+        "narendra chaudhary"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "politics",
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 12:11:49",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 12:38:05",
+      "image_url": "https://gyanhigyan.com/static/c1e/client/99589/downloaded/854c037bad6a24b619151697dd9d1727.jpg?width=1280&height=720&resizemode=4",
+      "video_url": null,
+      "source_id": "gyanhigyan",
+      "source_name": "Gyanhigyan",
+      "source_priority": 149507,
+      "source_url": "https://gyanhigyan.com",
+      "source_icon": "https://i.newsdata.io/gyanhigyan.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 87.96,
+        "neutral": 11.49,
+        "positive": 0.55
+      },
+      "ai_tag": [
+        "pollution",
+        "national security"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "9d99b1a479c907ee9ef9b5da443d59b6",
+      "link": "https://newlinesmag.com/essays/the-hostages-of-fate/",
+      "title": "The Hostages of Fate",
+      "description": "An outpouring of books published since Hamas\u2019 Oct. 7 massacre and Israel\u2019s destruction of Gaza reflects the sociologist Zygmunt Bauman\u2019s \u201cgruesome prognosis\u201d from 1971 \u2014 that protracted occupation degrades the occupier as profoundly as the occupied, corrodes democracy and locks both Israelis and diaspora Jews into a politics of walls. The post The Hostages of Fate appeared first on New Lines Magazine.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "history",
+        "essays",
+        "zionism",
+        "bundism"
+      ],
+      "creator": [
+        "new lines magazine"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "politics",
+        "science"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 11:57:11",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 12:05:32",
+      "image_url": "https://newlinesmag.com/wp-content/uploads/star-web.jpg",
+      "video_url": null,
+      "source_id": "newlinesmag",
+      "source_name": "New Lines Magazine",
+      "source_priority": 74475,
+      "source_url": "https://newlinesmag.com",
+      "source_icon": "https://i.newsdata.io/newlinesmag.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 43.41,
+        "neutral": 54.87,
+        "positive": 1.72
+      },
+      "ai_tag": [
+        "conflicts & war",
+        "research"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "9b6a76daffbe92a5bf5a74dc21ba3f9b",
+      "link": "https://www.orissapost.com/india-bangladesh-ganga-water-sharing-treaty-expires-experts-urge-interim-arrangement/",
+      "title": "India-Bangladesh Ganga water-sharing treaty expires, experts urge interim arrangement",
+      "description": "New Delhi: The 30-year Ganga water-sharing treaty between India and Bangladesh is set to expire Saturday but the downstream flow into the neighbouring country will not abruptly stop even as experts called for working out an interim arrangement. According to the experts, the lapse of the treaty means the agreed formula for sharing Ganga water [\u2026]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "home news",
+        "water sharing agreement",
+        "india-bangladesh relations",
+        "ganga water treaty",
+        "national"
+      ],
+      "creator": [
+        "post news network"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "politics",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 11:51:59",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 12:16:20",
+      "image_url": "https://www.orissapost.com/wp-content/uploads/2026/12/Ganga-Water-Treaty.jpg",
+      "video_url": null,
+      "source_id": "orissapost",
+      "source_name": "Orissa Post",
+      "source_priority": 2773013,
+      "source_url": "https://www.orissapost.com",
+      "source_icon": "https://i.newsdata.io/orissapost.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.95,
+        "neutral": 96.3,
+        "positive": 0.75
+      },
+      "ai_tag": [
+        "national security",
+        "government"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "72d6bc3b1319e5740909fb74fd65579e",
+      "link": "https://www.theweek.in/wire-updates/national/2026/12/11/india-b-desh-ganga-water-treaty-set-to-expire-experts-call-for-interim-water-sharing-pact.html",
+      "title": "India-B'desh Ganga water treaty set to expire Experts call for interim water-sharing pact",
+      "description": "New Delhi, Dec 11 (PTI) The 30-year Ganga water-sharing treaty between India and Bangladesh is set to expire on Saturday",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "pti"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "world"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 11:30:04",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 11:42:24",
+      "image_url": "https://img.theweek.in/content/dam/week/en/wire-updates/pti-preview-theweek.jpg",
+      "video_url": null,
+      "source_id": "theweek_in",
+      "source_name": "The Week",
+      "source_priority": 693334,
+      "source_url": "https://www.theweek.in",
+      "source_icon": "https://i.newsdata.io/theweek_in.jpg",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 4.48,
+        "neutral": 93.97,
+        "positive": 1.55
+      },
+      "ai_tag": [
+        "pollution",
+        "national security"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "3db992eac9a0ac2ef528037af63a8ae3",
+      "link": "https://www.latimes.com/california/story/2026-12-11/as-el-nino-intensifies-these-iconic-california-piers-are-living-on-borrowed-time",
+      "title": "As El Ni\u00f1o intensifies, these iconic California piers are living on borrowed time",
+      "description": "This winter's super El Ni\u00f1o cycle could spell doom for several of California's beloved piers confronted with extreme tides, elevated sea levels supercharged storm swells. Here's a map of vulnerable structures across the coastline.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "breaking news",
+        "el ni\u00f1o",
+        "for l.a. times subscribers"
+      ],
+      "creator": [
+        "clara harter"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 11:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 11:00:56",
+      "image_url": "https://ca-times.brightspotcdn.com/dims4/default/49ec1f7/2147483647/strip/false/crop/4390x2818+0+0/resize/1486x954!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F63%2Ffc%2Ffff654d142b08c01af2345718247%2Fgettyimages-2307610492.jpg",
+      "video_url": null,
+      "source_id": "latimes",
+      "source_name": "Los Angeles Times",
+      "source_priority": 267,
+      "source_url": "http://www.latimes.com",
+      "source_icon": "https://i.newsdata.io/latimes.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 94.59,
+        "neutral": 4.53,
+        "positive": 0.88
+      },
+      "ai_tag": [
+        "climate and weather",
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "b6843dbbd98954f2f774e6c956cc7d51",
+      "link": "https://www.travelandtourworld.com/news/article/new-jersey-transportation-projects-2027-put-airport-and-nyc-rail-travel-to-the-test/",
+      "title": "New Jersey Transportation Projects 2027 Put Airport and NYC Rail Travel to the Test",
+      "description": "New Jersey transport projects in 2027 could disrupt rail, road, bus and airport journeys. See key works and travel advice.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "port authority bus terminal",
+        "new jersey infrastructure",
+        "new jersey travel news",
+        "newark liberty international airport",
+        "america travel news",
+        "newark bay bridge",
+        "travel news updates"
+      ],
+      "creator": [
+        "ankita neogi khan"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "tourism"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 10:53:44",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 11:12:15",
+      "image_url": "https://www.travelandtourworld.com/wp-content/uploads/2026/12/Sunset-Waterfront-Bridge-Construction.jpg",
+      "video_url": null,
+      "source_id": "travelandtourworld",
+      "source_name": "Travel And Tour World",
+      "source_priority": 702160,
+      "source_url": "https://www.travelandtourworld.com",
+      "source_icon": "https://i.newsdata.io/travelandtourworld.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 15.94,
+        "neutral": 67.62,
+        "positive": 16.44
+      },
+      "ai_tag": [
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "c11c84da16d61150c8f0068c36c730f5",
+      "link": "https://www.usatoday.com/story/news/nation/2026/12/11/florida-man-crossing-ocean-inside-hamster-wheel/93149835007/",
+      "title": "Why this Florida man wants to cross an ocean in a \u2018hamster wheel\u2019",
+      "description": "Reza Baluchi was long blocked by the U.S. Coast Guard from going to sea in a human-powered craft resembling a hamster wheel. Now he's trying again.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "tag:news",
+        "ssts:news:nation",
+        "source:usa today",
+        "tag:hamsters",
+        "access:metered",
+        "tag:atlantic ocean",
+        "tag:overall negative",
+        "tag:florida",
+        "sstsn:nation",
+        "tag:travel",
+        "tag:offbeat",
+        "type:story"
+      ],
+      "creator": [
+        "chris kenning"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "crime",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-11 10:06:20",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-11 10:30:13",
+      "image_url": "https://www.usatoday.com/gcdn/presto/2021/07/26/NDNJ/4df1c712-5b0a-4bc9-9c85-c9a2e4ee08e9-DTB_FLOATING_VESSEL_2.jpg?crop=2199,1237,x0,y112&width=1600&height=800&format=pjpg&auto=webp",
+      "video_url": null,
+      "source_id": "usatoday",
+      "source_name": "Usa Today",
+      "source_priority": 418,
+      "source_url": "https://www.usatoday.com",
+      "source_icon": "https://i.newsdata.io/usatoday.jpg",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 7.83,
+        "neutral": 81.63,
+        "positive": 10.54
+      },
+      "ai_tag": [
+        "aviation",
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1796983580514174616"
+}

@@ -1,0 +1,35 @@
+{
+  "topics": [
+    "SC01",
+    "SC02",
+    "SC04",
+    "SC05",
+    "SC06",
+    "SC08",
+    "SC09",
+    "SC10",
+    "SC11",
+    "SC13"
+  ],
+  "skipped": [
+    "SC15"
+  ],
+  "failed": [
+    {
+      "topic": "SC03",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) (cause: None)"
+    },
+    {
+      "topic": "SC07",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) (cause: None)"
+    },
+    {
+      "topic": "SC12",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) (cause: None)"
+    },
+    {
+      "topic": "SC14",
+      "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0) (cause: None)"
+    }
+  ]
+}
