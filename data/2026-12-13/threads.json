@@ -24,6 +24,7 @@
     "th-cd8dbb6a",
     "th-c16795eb",
     "th-20905d94",
+    "th-2cfd167a",
     "th-2f6054f1",
     "th-faec3e3f",
     "th-82e96fc4",
@@ -45,7 +46,6 @@
     "th-9a90a7c2",
     "th-d13e3b35",
     "th-8adda5f7",
-    "th-57f7b804",
     "th-a416ae31",
     "th-4285c6ec"
    ],
@@ -74,13 +74,12 @@
   "SC05": {
    "home": [
     "th-420482ee",
-    "th-e451f9d3",
     "th-aa308264",
+    "th-e451f9d3",
     "th-aca20952",
     "th-2f4a6378",
     "th-21dfbb42",
     "th-95d4a5ef",
-    "th-1a3265f2",
     "th-adf7aed1",
     "th-b426b09e"
    ],
@@ -113,7 +112,6 @@
     "th-5cef10dc",
     "th-f9f4ca6b",
     "th-c2d93ee6",
-    "th-2cfd167a",
     "th-570fe98f",
     "th-60aabf8d",
     "th-9ae10b09",
@@ -147,8 +145,7 @@
     "th-8c243ba4",
     "th-e3ffc360",
     "th-57fed911",
-    "th-f8f7f82b",
-    "th-dfce59b7"
+    "th-f8f7f82b"
    ],
    "linked": []
   },
@@ -181,6 +178,7 @@
   },
   "SC15": {
    "home": [
+    "th-1e6759f2",
     "th-eeda0eb2",
     "th-1988fa2a",
     "th-855212b5"
@@ -595,6 +593,90 @@
    "related": []
   },
   {
+   "id": "th-aa308264",
+   "home": "SC05",
+   "topics": {
+    "SC05": 5
+   },
+   "n_articles": 5,
+   "lead_url": "https://www.business-standard.com/industry/news/critical-minerals-energy-to-anchor-proposed-india-canada-trade-pact-crf-126121200653_1.html",
+   "lead_title": "Critical minerals, energy to anchor proposed India-Canada trade pact: CRF",
+   "lead_source": "Business Standard",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://www.business-standard.com/industry/news/critical-minerals-energy-to-anchor-proposed-india-canada-trade-pact-crf-126121200653_1.html",
+     "title": "Critical minerals, energy to anchor proposed India-Canada trade pact: CRF",
+     "description": "Access to critical minerals such as lithium, nickel, cobalt and uranium, along with energy resources, is expected to be a key pillar of the proposed India-Canada trade agreement as both countries look to diversify trade partnerships and strengthen resilient supply chains, according to think tank CRF",
+     "source": "Business Standard",
+     "publishedAt": "",
+     "domain": "business-standard.com",
+     "category": "established",
+     "origin": "business-standard.com"
+    },
+    {
+     "topic": "SC05",
+     "url": "https://odishabytes.com/odishas-dinesh-patnaik-diplomat-behind-india-canada-turnaround/",
+     "title": "Odisha\u2019s Dinesh Patnaik: Diplomat Behind India-Canada Turnaround",
+     "description": "Bhubaneswar: When Prime Minister Narendra Modi addressed thousands of Indian-origin people in Toronto this week and announced that India and Canada were finalizing a major trade deal\u2014aiming to boost two-way trade to 70 billion Canadian dollars (nearly Rs 4.5 lakh crore) by 2030\u2014the quiet effort behi",
+     "source": "Odisha Bytes News",
+     "publishedAt": "",
+     "domain": "odishabytes.com",
+     "category": "unclassified",
+     "origin": "odishabytes.com"
+    },
+    {
+     "topic": "SC05",
+     "url": "https://www.theweek.in/wire-updates/business/2026/12/12/india-canada-trade-pact-to-boost-access-to-critical-minerals-energy-resources-crf.html",
+     "title": "India Canada trade pact to boost access to critical minerals energy resources CRF",
+     "description": "New Delhi, Dec 12 (PTI) Access to critical minerals such as lithium, nickel, cobalt and uranium, along with energy resources,",
+     "source": "The Week",
+     "publishedAt": "",
+     "domain": "theweek.in",
+     "category": "unclassified",
+     "origin": "theweek.in"
+    },
+    {
+     "topic": "SC05",
+     "url": "https://biztoc.com/x/ab8820aeaad77e96",
+     "title": "India's Modi Arrives in Toronto to Seek Canada Trade Deal",
+     "description": "Indian PM Narendra Modi arrived in Toronto Friday where he and Canadian PM Mark Carney are expected to announce nearly a dozen agreements, including a provisional trade deal and defense and security pacts. #india #canada #politics #news \nRead more: \n---------\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-11T22:23:23Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC05",
+     "url": "https://biztoc.com/x/a7e5066adfa86fa5",
+     "title": "India and Canada Hope to Strike a New Trade Agreement Amid Trump's Tariffs",
+     "description": "Canada and India are seeking to finalize a landmark trade agreement as Indian Prime Minister Narendra Modi arrives in Toronto on Friday, with both nations working to diversify their economic partnerships in response to U.S. tariffs imposed by President Donald\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-11T17:40:53Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 62.7,
+   "n_independent": 3,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.712,
+    "quality": 0.62,
+    "recency": 0.941,
+    "escalation": 0.393,
+    "severity": 0.5
+   },
+   "latest": "2026-12-11T22:23:23+00:00",
+   "rank": 5,
+   "top_rank": 3,
+   "related": []
+  },
+  {
    "id": "th-f93beced",
    "home": "SC01",
    "topics": {
@@ -642,8 +724,8 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T09:45:08+00:00",
-   "rank": 5,
-   "top_rank": 3,
+   "rank": 6,
+   "top_rank": 4,
    "related": [
     "th-c2d93ee6"
    ]
@@ -717,7 +799,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 6,
+   "rank": 7,
    "top_rank": null,
    "related": []
   },
@@ -768,8 +850,59 @@
     "severity": 0.5
    },
    "latest": "2026-12-11T14:10:13+00:00",
-   "rank": 7,
-   "top_rank": 4,
+   "rank": 8,
+   "top_rank": 5,
+   "related": []
+  },
+  {
+   "id": "th-9a90a7c2",
+   "home": "SC03",
+   "topics": {
+    "SC03": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
+   "lead_title": "\u2018Peak season that just won\u2019t stop\u2019 piles pressure on US intermodal system",
+   "lead_source": "The Loadstar",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC03",
+     "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
+     "title": "\u2018Peak season that just won\u2019t stop\u2019 piles pressure on US intermodal system",
+     "description": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs. The port complex of Los Angeles and Long Beach, which accounts for over 40% of US impo",
+     "source": "The Loadstar",
+     "publishedAt": "2026-12-11T15:00:04Z",
+     "domain": "theloadstar.com",
+     "category": "established",
+     "origin": "theloadstar.com"
+    },
+    {
+     "topic": "SC03",
+     "url": "https://www.insurancejournal.com/news/west/2026/12/11/895416.htm",
+     "title": "Port of Long Beach Reports Busiest November on Record as Imports Keep Coming",
+     "description": "Dockworkers at the Port of Long Beach moved nearly 900,000 container units last month, an increase of almost 10% from last year and the busiest November on record. The port is on track to move more than 10 million twenty-foot \u2026",
+     "source": "Insurance Journal",
+     "publishedAt": "2026-12-11T06:00:48Z",
+     "domain": "insurancejournal.com",
+     "category": "unclassified",
+     "origin": "insurancejournal.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 58.7,
+   "n_independent": 2,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.64,
+    "recency": 0.708,
+    "escalation": 0.495,
+    "severity": 0.6
+   },
+   "latest": "2026-12-11T15:00:04+00:00",
+   "rank": 9,
+   "top_rank": null,
    "related": []
   },
   {
@@ -808,8 +941,8 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T15:31:53+00:00",
-   "rank": 8,
-   "top_rank": 5,
+   "rank": 10,
+   "top_rank": null,
    "related": []
   },
   {
@@ -892,47 +1025,80 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T06:53:49+00:00",
-   "rank": 9,
+   "rank": 11,
    "top_rank": null,
    "related": []
   },
   {
-   "id": "th-9a90a7c2",
-   "home": "SC03",
+   "id": "th-1e6759f2",
+   "home": "SC15",
    "topics": {
-    "SC03": 1
+    "SC15": 4
    },
-   "n_articles": 1,
-   "lead_url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
-   "lead_title": "\u2018Peak season that just won\u2019t stop\u2019 piles pressure on US intermodal system",
-   "lead_source": "The Loadstar",
-   "bluf_eligible": true,
+   "n_articles": 4,
+   "lead_url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjdqWW55dlNlWGtiVUprSUZWbDRjX19fTkJWWndVLTM4NlZLSlA0WWw0WS1TV2JDOHZwOXN0N3QwVy10RHNUVXY2MXM3RnZLZjBWTk1JN1hmOTR0aDFqYkFySXExNHRjeXQxYnNjblVWbGM1QWxWQW82ZXpXUlFvTHNSOF9wMG5z?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCRCNiBH1_hWsUkiy4NiUJOhvHk_7pneBM_vkWMmjmrPB6DpAxke3nFUatv91M7Douk2vHVCBEbq42KNjYi9wnGDoHMJB4t",
+   "lead_title": "Ahead of possible Porter pilot strike, union is \u2018cautiously optimistic\u2019 - Global News",
+   "lead_source": "Google News",
+   "bluf_eligible": false,
    "articles": [
     {
-     "topic": "SC03",
-     "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
-     "title": "\u2018Peak season that just won\u2019t stop\u2019 piles pressure on US intermodal system",
-     "description": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs. The port complex of Los Angeles and Long Beach, which accounts for over 40% of US impo",
-     "source": "The Loadstar",
-     "publishedAt": "2026-12-11T15:00:04Z",
-     "domain": "theloadstar.com",
-     "category": "established",
-     "origin": "theloadstar.com"
+     "topic": "SC15",
+     "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjdqWW55dlNlWGtiVUprSUZWbDRjX19fTkJWWndVLTM4NlZLSlA0WWw0WS1TV2JDOHZwOXN0N3QwVy10RHNUVXY2MXM3RnZLZjBWTk1JN1hmOTR0aDFqYkFySXExNHRjeXQxYnNjblVWbGM1QWxWQW82ZXpXUlFvTHNSOF9wMG5z?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jCRCNiBH1_hWsUkiy4NiUJOhvHk_7pneBM_vkWMmjmrPB6DpAxke3nFUatv91M7Douk2vHVCBEbq42KNjYi9wnGDoHMJB4t",
+     "title": "Ahead of possible Porter pilot strike, union is \u2018cautiously optimistic\u2019 - Global News",
+     "description": "<ol><li>Ahead of possible Porter pilot strike, union is \u2018cautiously optimistic\u2019\u00a0\u00a0Global News\r\n</li><li>Porter Airlines pilots may strike as soon as Monday. Here\u2019s how it could affect your travel plans\u00a0\u00a0The Globe and Mail\r\n</li><li>\u2018It is unfortunate timing\u2019: \u2026",
+     "source": "Google News",
+     "publishedAt": "2026-12-11T19:03:59Z",
+     "domain": "google.com",
+     "category": "unclassified",
+     "origin": "google.com"
+    },
+    {
+     "topic": "SC15",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjdqWW55dlNlWGtiVUprSUZWbDRjX19fTkJWWndVLTM4NlZLSlA0WWw0WS1TV2JDOHZwOXN0N3QwVy10RHNUVXY2MXM3RnZLZjBWTk1JN1hmOTR0aDFqYkFySXExNHRjeXQxYnNjblVWbGM1QWxWQW82ZXpXUlFvTHNSOF9wMG5z?oc=5",
+     "title": "Ahead of possible Porter pilot strike, union is \u2018cautiously optimistic\u2019 - Global News",
+     "description": "Ahead of possible Porter pilot strike, union is \u2018cautiously optimistic\u2019 Global News Porter Airlines pilots may strike as soon as Monday. Here\u2019s how it could affect your travel plans The Globe and Mail \u2018It is unfortunate timing\u2019: Possible Porter Airlines strike could ground new London flights before ",
+     "source": "Google News",
+     "publishedAt": "",
+     "domain": "google.com",
+     "category": "unclassified",
+     "origin": "google.com"
+    },
+    {
+     "topic": "SC15",
+     "url": "https://globalnews.ca/news/12189336/porter-pilot-strike-potential-talks-continue/",
+     "title": "Ahead of possible Porter pilot strike, union is \u2018cautiously optimistic\u2019",
+     "description": "The chair of the union told Global News he\u2019s 'cautiously optimistic' that negotiations will continue, but that they have to hold the possibility of a strike as a leverage tool.",
+     "source": "Global News",
+     "publishedAt": "",
+     "domain": "globalnews.ca",
+     "category": "unclassified",
+     "origin": "globalnews.ca"
+    },
+    {
+     "topic": "SC15",
+     "url": "https://www.timescolonist.com/the-mix/porter-pilots-union-head-hopeful-strike-can-be-averted-as-holiday-travel-season-dawns-13121545",
+     "title": "Porter pilots union head hopeful strike can be averted as holiday travel season dawns",
+     "description": "The Porter Airlines pilots union says it's hopeful it can avoid a strike as the two sides work around the clock to hammer out a deal.",
+     "source": "Times Colonist",
+     "publishedAt": "",
+     "domain": "timescolonist.com",
+     "category": "unclassified",
+     "origin": "timescolonist.com"
     }
    ],
    "contradictions": [],
-   "score": 53.7,
-   "n_independent": 1,
-   "best_tier_weight": 0.7,
+   "score": 53.3,
+   "n_independent": 3,
+   "best_tier_weight": 0.4,
    "components": {
-    "corroboration": 0.356,
-    "quality": 0.7,
-    "recency": 0.708,
-    "escalation": 0.495,
-    "severity": 0.6
+    "corroboration": 0.712,
+    "quality": 0.4,
+    "recency": 0.828,
+    "escalation": 0.259,
+    "severity": 0.5
    },
-   "latest": "2026-12-11T15:00:04+00:00",
-   "rank": 10,
+   "latest": "2026-12-11T19:03:59+00:00",
+   "rank": 12,
    "top_rank": null,
    "related": []
   },
@@ -983,7 +1149,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T10:25:18+00:00",
-   "rank": 11,
+   "rank": 13,
    "top_rank": null,
    "related": []
   },
@@ -1023,7 +1189,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T16:00:11+00:00",
-   "rank": 12,
+   "rank": 14,
    "top_rank": null,
    "related": []
   },
@@ -1085,7 +1251,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T20:29:03+00:00",
-   "rank": 13,
+   "rank": 15,
    "top_rank": null,
    "related": []
   },
@@ -1136,7 +1302,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T15:21:07+00:00",
-   "rank": 14,
+   "rank": 16,
    "top_rank": null,
    "related": []
   },
@@ -1187,7 +1353,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T23:58:33+00:00",
-   "rank": 15,
+   "rank": 17,
    "top_rank": null,
    "related": []
   },
@@ -1238,7 +1404,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 16,
+   "rank": 18,
    "top_rank": null,
    "related": []
   },
@@ -1278,7 +1444,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T00:07:53+00:00",
-   "rank": 17,
+   "rank": 19,
    "top_rank": null,
    "related": []
   },
@@ -1318,7 +1484,47 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T09:43:36+00:00",
-   "rank": 18,
+   "rank": 20,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-2cfd167a",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html",
+   "lead_title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks",
+   "lead_source": "OilPrice.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html",
+     "title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks",
+     "description": "Despite intensified attacks against oil tankers in and near the Strait of Hormuz, crude oil exports from the Persian Gulf are expected to rise in December compared to November as tanker owners and Gulf exporters continue to adapt to the threats, Goldman Sachs\u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-11T10:30:00Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 49.0,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.595,
+    "escalation": 0.295,
+    "severity": 0.8
+   },
+   "latest": "2026-12-11T10:30:00+00:00",
+   "rank": 21,
    "top_rank": null,
    "related": []
   },
@@ -1358,7 +1564,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T23:26:42+00:00",
-   "rank": 19,
+   "rank": 22,
    "top_rank": null,
    "related": []
   },
@@ -1409,7 +1615,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T05:40:36+00:00",
-   "rank": 20,
+   "rank": 23,
    "top_rank": null,
    "related": []
   },
@@ -1460,7 +1666,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 21,
+   "rank": 24,
    "top_rank": null,
    "related": []
   },
@@ -1500,69 +1706,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 22,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-aa308264",
-   "home": "SC05",
-   "topics": {
-    "SC05": 3
-   },
-   "n_articles": 3,
-   "lead_url": "https://odishabytes.com/odishas-dinesh-patnaik-diplomat-behind-india-canada-turnaround/",
-   "lead_title": "Odisha\u2019s Dinesh Patnaik: Diplomat Behind India-Canada Turnaround",
-   "lead_source": "Odisha Bytes News",
-   "bluf_eligible": false,
-   "articles": [
-    {
-     "topic": "SC05",
-     "url": "https://odishabytes.com/odishas-dinesh-patnaik-diplomat-behind-india-canada-turnaround/",
-     "title": "Odisha\u2019s Dinesh Patnaik: Diplomat Behind India-Canada Turnaround",
-     "description": "Bhubaneswar: When Prime Minister Narendra Modi addressed thousands of Indian-origin people in Toronto this week and announced that India and Canada were finalizing a major trade deal\u2014aiming to boost two-way trade to 70 billion Canadian dollars (nearly Rs 4.5 lakh crore) by 2030\u2014the quiet effort behi",
-     "source": "Odisha Bytes News",
-     "publishedAt": "",
-     "domain": "odishabytes.com",
-     "category": "unclassified",
-     "origin": "odishabytes.com"
-    },
-    {
-     "topic": "SC05",
-     "url": "https://biztoc.com/x/ab8820aeaad77e96",
-     "title": "India's Modi Arrives in Toronto to Seek Canada Trade Deal",
-     "description": "Indian PM Narendra Modi arrived in Toronto Friday where he and Canadian PM Mark Carney are expected to announce nearly a dozen agreements, including a provisional trade deal and defense and security pacts. #india #canada #politics #news \nRead more: \n---------\u2026",
-     "source": "Biztoc.com",
-     "publishedAt": "2026-12-11T22:23:23Z",
-     "domain": "biztoc.com",
-     "category": "aggregator",
-     "origin": null
-    },
-    {
-     "topic": "SC05",
-     "url": "https://biztoc.com/x/a7e5066adfa86fa5",
-     "title": "India and Canada Hope to Strike a New Trade Agreement Amid Trump's Tariffs",
-     "description": "Canada and India are seeking to finalize a landmark trade agreement as Indian Prime Minister Narendra Modi arrives in Toronto on Friday, with both nations working to diversify their economic partnerships in response to U.S. tariffs imposed by President Donald\u2026",
-     "source": "Biztoc.com",
-     "publishedAt": "2026-12-11T17:40:53Z",
-     "domain": "biztoc.com",
-     "category": "aggregator",
-     "origin": null
-    }
-   ],
-   "contradictions": [],
-   "score": 47.6,
-   "n_independent": 1,
-   "best_tier_weight": 0.4,
-   "components": {
-    "corroboration": 0.356,
-    "quality": 0.4,
-    "recency": 0.941,
-    "escalation": 0.393,
-    "severity": 0.5
-   },
-   "latest": "2026-12-11T22:23:23+00:00",
-   "rank": 23,
+   "rank": 25,
    "top_rank": null,
    "related": []
   },
@@ -1613,7 +1757,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 24,
+   "rank": 26,
    "top_rank": null,
    "related": []
   },
@@ -1653,7 +1797,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T07:22:16+00:00",
-   "rank": 25,
+   "rank": 27,
    "top_rank": null,
    "related": []
   },
@@ -1693,47 +1837,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T20:26:15+00:00",
-   "rank": 26,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-2cfd167a",
-   "home": "SC08",
-   "topics": {
-    "SC08": 1
-   },
-   "n_articles": 1,
-   "lead_url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html",
-   "lead_title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks",
-   "lead_source": "OilPrice.com",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "SC08",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html",
-     "title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks",
-     "description": "Despite intensified attacks against oil tankers in and near the Strait of Hormuz, crude oil exports from the Persian Gulf are expected to rise in December compared to November as tanker owners and Gulf exporters continue to adapt to the threats, Goldman Sachs\u2026",
-     "source": "OilPrice.com",
-     "publishedAt": "2026-12-11T10:30:00Z",
-     "domain": "oilprice.com",
-     "category": "established",
-     "origin": "oilprice.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 47.0,
-   "n_independent": 1,
-   "best_tier_weight": 0.7,
-   "components": {
-    "corroboration": 0.356,
-    "quality": 0.7,
-    "recency": 0.595,
-    "escalation": 0.295,
-    "severity": 0.6
-   },
-   "latest": "2026-12-11T10:30:00+00:00",
-   "rank": 27,
+   "rank": 28,
    "top_rank": null,
    "related": []
   },
@@ -1773,7 +1877,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 28,
+   "rank": 29,
    "top_rank": null,
    "related": []
   },
@@ -1813,7 +1917,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 29,
+   "rank": 30,
    "top_rank": null,
    "related": []
   },
@@ -1853,7 +1957,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T03:06:56+00:00",
-   "rank": 30,
+   "rank": 31,
    "top_rank": null,
    "related": []
   },
@@ -1893,7 +1997,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T19:00:45+00:00",
-   "rank": 31,
+   "rank": 32,
    "top_rank": null,
    "related": []
   },
@@ -1933,7 +2037,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T13:45:01+00:00",
-   "rank": 32,
+   "rank": 33,
    "top_rank": null,
    "related": []
   },
@@ -1973,7 +2077,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T11:54:18+00:00",
-   "rank": 33,
+   "rank": 34,
    "top_rank": null,
    "related": []
   },
@@ -2013,7 +2117,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-11T17:30:00+00:00",
-   "rank": 34,
+   "rank": 35,
    "top_rank": null,
    "related": []
   },
@@ -2053,7 +2157,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T19:31:06+00:00",
-   "rank": 35,
+   "rank": 36,
    "top_rank": null,
    "related": []
   },
@@ -2093,7 +2197,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-11T16:01:37+00:00",
-   "rank": 36,
+   "rank": 37,
    "top_rank": null,
    "related": []
   },
@@ -2133,7 +2237,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 37,
+   "rank": 38,
    "top_rank": null,
    "related": []
   },
@@ -2173,7 +2277,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T04:43:00+00:00",
-   "rank": 38,
+   "rank": 39,
    "top_rank": null,
    "related": []
   },
@@ -2213,7 +2317,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T07:38:29+00:00",
-   "rank": 39,
+   "rank": 40,
    "top_rank": null,
    "related": []
   },
@@ -2253,7 +2357,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-11T23:51:16+00:00",
-   "rank": 40,
+   "rank": 41,
    "top_rank": null,
    "related": []
   },
@@ -2304,7 +2408,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-11T07:12:05+00:00",
-   "rank": 41,
+   "rank": 42,
    "top_rank": null,
    "related": []
   },
@@ -2355,7 +2459,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-11T10:00:00+00:00",
-   "rank": 42,
+   "rank": 43,
    "top_rank": null,
    "related": []
   },
@@ -2395,7 +2499,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 43,
+   "rank": 44,
    "top_rank": null,
    "related": []
   },
@@ -2457,7 +2561,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 44,
+   "rank": 45,
    "top_rank": null,
    "related": []
   },
@@ -2497,7 +2601,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 45,
+   "rank": 46,
    "top_rank": null,
    "related": []
   },
@@ -2537,7 +2641,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T19:21:07+00:00",
-   "rank": 46,
+   "rank": 47,
    "top_rank": null,
    "related": []
   },
@@ -2577,7 +2681,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 47,
+   "rank": 48,
    "top_rank": null,
    "related": []
   },
@@ -2617,7 +2721,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-11T20:50:29+00:00",
-   "rank": 48,
+   "rank": 49,
    "top_rank": null,
    "related": []
   },
@@ -2657,57 +2761,6 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T01:05:00+00:00",
-   "rank": 49,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-1a3265f2",
-   "home": "SC05",
-   "topics": {
-    "SC05": 2
-   },
-   "n_articles": 2,
-   "lead_url": "https://www.business-standard.com/industry/news/critical-minerals-energy-to-anchor-proposed-india-canada-trade-pact-crf-126121200653_1.html",
-   "lead_title": "Critical minerals, energy to anchor proposed India-Canada trade pact: CRF",
-   "lead_source": "Business Standard",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "SC05",
-     "url": "https://www.business-standard.com/industry/news/critical-minerals-energy-to-anchor-proposed-india-canada-trade-pact-crf-126121200653_1.html",
-     "title": "Critical minerals, energy to anchor proposed India-Canada trade pact: CRF",
-     "description": "Access to critical minerals such as lithium, nickel, cobalt and uranium, along with energy resources, is expected to be a key pillar of the proposed India-Canada trade agreement as both countries look to diversify trade partnerships and strengthen resilient supply chains, according to think tank CRF",
-     "source": "Business Standard",
-     "publishedAt": "",
-     "domain": "business-standard.com",
-     "category": "established",
-     "origin": "business-standard.com"
-    },
-    {
-     "topic": "SC05",
-     "url": "https://www.theweek.in/wire-updates/business/2026/12/12/india-canada-trade-pact-to-boost-access-to-critical-minerals-energy-resources-crf.html",
-     "title": "India Canada trade pact to boost access to critical minerals energy resources CRF",
-     "description": "New Delhi, Dec 12 (PTI) Access to critical minerals such as lithium, nickel, cobalt and uranium, along with energy resources,",
-     "source": "The Week",
-     "publishedAt": "",
-     "domain": "theweek.in",
-     "category": "unclassified",
-     "origin": "theweek.in"
-    }
-   ],
-   "contradictions": [],
-   "score": 42.2,
-   "n_independent": 2,
-   "best_tier_weight": 0.7,
-   "components": {
-    "corroboration": 0.565,
-    "quality": 0.64,
-    "recency": 0.5,
-    "escalation": 0.0,
-    "severity": 0.5
-   },
-   "latest": null,
    "rank": 50,
    "top_rank": null,
    "related": []
@@ -3645,46 +3698,6 @@
    "related": []
   },
   {
-   "id": "th-57f7b804",
-   "home": "SC03",
-   "topics": {
-    "SC03": 1
-   },
-   "n_articles": 1,
-   "lead_url": "https://www.insurancejournal.com/news/west/2026/12/11/895416.htm",
-   "lead_title": "Port of Long Beach Reports Busiest November on Record as Imports Keep Coming",
-   "lead_source": "Insurance Journal",
-   "bluf_eligible": false,
-   "articles": [
-    {
-     "topic": "SC03",
-     "url": "https://www.insurancejournal.com/news/west/2026/12/11/895416.htm",
-     "title": "Port of Long Beach Reports Busiest November on Record as Imports Keep Coming",
-     "description": "Dockworkers at the Port of Long Beach moved nearly 900,000 container units last month, an increase of almost 10% from last year and the busiest November on record. The port is on track to move more than 10 million twenty-foot \u2026",
-     "source": "Insurance Journal",
-     "publishedAt": "2026-12-11T06:00:48Z",
-     "domain": "insurancejournal.com",
-     "category": "unclassified",
-     "origin": "insurancejournal.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 35.8,
-   "n_independent": 1,
-   "best_tier_weight": 0.4,
-   "components": {
-    "corroboration": 0.356,
-    "quality": 0.4,
-    "recency": 0.501,
-    "escalation": 0.145,
-    "severity": 0.6
-   },
-   "latest": "2026-12-11T06:00:48+00:00",
-   "rank": 74,
-   "top_rank": null,
-   "related": []
-  },
-  {
    "id": "th-2c2a754f",
    "home": "SC04",
    "topics": {
@@ -3720,7 +3733,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T11:00:00+00:00",
-   "rank": 75,
+   "rank": 74,
    "top_rank": null,
    "related": []
   },
@@ -3760,7 +3773,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 76,
+   "rank": 75,
    "top_rank": null,
    "related": []
   },
@@ -3800,7 +3813,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 77,
+   "rank": 76,
    "top_rank": null,
    "related": []
   },
@@ -3840,7 +3853,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 78,
+   "rank": 77,
    "top_rank": null,
    "related": []
   },
@@ -3880,7 +3893,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 79,
+   "rank": 78,
    "top_rank": null,
    "related": []
   },
@@ -3920,7 +3933,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 80,
+   "rank": 79,
    "top_rank": null,
    "related": []
   },
@@ -3960,7 +3973,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 81,
+   "rank": 80,
    "top_rank": null,
    "related": []
   },
@@ -4000,7 +4013,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 82,
+   "rank": 81,
    "top_rank": null,
    "related": []
   },
@@ -4040,7 +4053,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 83,
+   "rank": 82,
    "top_rank": null,
    "related": []
   },
@@ -4080,7 +4093,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 84,
+   "rank": 83,
    "top_rank": null,
    "related": []
   },
@@ -4120,7 +4133,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T10:10:33+00:00",
-   "rank": 85,
+   "rank": 84,
    "top_rank": null,
    "related": []
   },
@@ -4160,47 +4173,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T06:08:00+00:00",
-   "rank": 86,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-dfce59b7",
-   "home": "SC11",
-   "topics": {
-    "SC11": 1
-   },
-   "n_articles": 1,
-   "lead_url": "https://www.hellenicshippingnews.com/maritime-cybersecurity-is-expanding-beyond-the-ship/",
-   "lead_title": "Maritime Cybersecurity Is Expanding Beyond the Ship",
-   "lead_source": "Hellenicshippingnews",
-   "bluf_eligible": false,
-   "articles": [
-    {
-     "topic": "SC11",
-     "url": "https://www.hellenicshippingnews.com/maritime-cybersecurity-is-expanding-beyond-the-ship/",
-     "title": "Maritime Cybersecurity Is Expanding Beyond the Ship",
-     "description": "Public discussion of maritime cyber threats circles the same four state actors. The 2026 Annual Threat Assessment names China, Russia, Iran and North Korea in the cyber domain, and assesses China and Russia as the most persistent and active. It also names non-state ransomware actors in the same sent",
-     "source": "Hellenicshippingnews",
-     "publishedAt": "",
-     "domain": "hellenicshippingnews.com",
-     "category": "aggregator",
-     "origin": null
-    }
-   ],
-   "contradictions": [],
-   "score": 23.0,
-   "n_independent": 0,
-   "best_tier_weight": 0.15,
-   "components": {
-    "corroboration": 0.0,
-    "quality": 0.15,
-    "recency": 0.5,
-    "escalation": 0.181,
-    "severity": 0.8
-   },
-   "latest": null,
-   "rank": 87,
+   "rank": 85,
    "top_rank": null,
    "related": []
   },
@@ -4240,7 +4213,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-11T08:09:14+00:00",
-   "rank": 88,
+   "rank": 86,
    "top_rank": null,
    "related": []
   },
@@ -4280,7 +4253,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T16:25:14+00:00",
-   "rank": 89,
+   "rank": 87,
    "top_rank": null,
    "related": []
   },
@@ -4320,7 +4293,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-11T09:23:51+00:00",
-   "rank": 90,
+   "rank": 88,
    "top_rank": null,
    "related": []
   },
@@ -4360,7 +4333,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-11T12:09:18+00:00",
-   "rank": 91,
+   "rank": 89,
    "top_rank": null,
    "related": []
   }
