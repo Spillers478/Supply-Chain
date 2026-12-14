@@ -1,0 +1,472 @@
+{
+  "status": "success",
+  "totalResults": 108,
+  "results": [
+    {
+      "article_id": "5d5ae19eb3b60eb076b95775e2155383",
+      "link": "https://dev.to/axel_michel_1e86c3b3aa48a/webrtc-without-the-mystery-stun-turn-signaling-and-what-production-really-costs-2icn",
+      "title": "WebRTC without the mystery: STUN, TURN, signaling and what production really costs",
+      "description": "Most WebRTC tutorials start the same way. Two browser tabs on your laptop, a video of your own face staring back at you, and a triumphant \"it works!\". Then you send the link to a friend on a phone in a caf\u00e9, and nothing happens. No error, no video. Just two people looking at a black rectangle, each convinced the other one did something wrong. Welcome to NAT traversal. It is the part the tutorial skipped, and it is where most of the actual work lives. The thesis of this guide: WebRTC itself is free and built into every browser. What you pay for, in time or money, is the stuff around it: a signaling server you write yourself, a TURN relay for the users who can't connect directly, and a media server once your calls have more than a handful of people. None of it is hard. All of it is mandatory once real users show up. TL;DR WebRTC gives every browser encrypted, low-latency audio, video and data channels, peer to peer or to a server (SFU, AI agent, streaming ingest), but it leaves signaling to you. STUN tells a browser its public address. Public STUN servers like Google's are free, have no SLA and only help connections that would have worked anyway. TURN relays media for users behind strict NATs and firewalls, often 10 to 25% of sessions. That's where the bandwidth bill lives. Production needs HTTPS, an authenticated signaling server, TURN with short-lived credentials and, from about four participants, an SFU. Relaying the same traffic costs anywhere from a few euros (self-hosted coturn) to over $1,000 a month (per-GB providers). 1. What WebRTC is (and what it is for) WebRTC is a set of browser APIs plus protocols for real-time connections between two endpoints: audio, video and arbitrary data, with low latency and mandatory encryption (DTLS and SRTP, no opt-out). No plugin, no Flash, no \"please install our desktop client to join this meeting\". Two things it is not limited to, even though the tutorials suggest otherwise: Not just video. A data channel works without any camera or microphone. Plenty of WebRTC apps never call getUserMedia at all. Not just browser to browser. An \"endpoint\" can be a server: a media server (SFU), an AI voice agent, a streaming ingest (WHIP/WHEP), a recording service. It can also be a native app or a device, using libwebrtc, Pion (Go), aiortc (Python) or similar. In many production setups, browsers never talk to each other directly. They all talk to a server over WebRTC. Peer-to-peer is the mode WebRTC is famous for, not the only one. The plumbing in this guide (ICE, STUN, TURN, signaling) is the same in every case. The three APIs you will actually touch: getUserMedia() gets camera and microphone streams. RTCPeerConnection is the connection itself: codecs, encryption, network paths, bandwidth estimation. RTCDataChannel sends arbitrary bytes over that same connection, reliable or unreliable, ordered or not. Typical use cases: 1:1 video and voice calls: telemedicine, tutoring, support, \"can you see my screen?\" Group calls and webinars, with a media server in the middle (section 6) Data without a server in the path: multiplayer game state, collaborative editing, peer-to-peer file transfer Live streaming: low-latency broadcast ingest and playback via WHIP/WHEP, a few hundred milliseconds instead of the HLS-typical several seconds Devices and remote control: IP cameras, drones, remote desktop and cloud gaming, where one end is a machine, not a person Talking to AI voice agents: the browser streams audio to a server-side agent over WebRTC because it handles jitter and packet loss far better than a WebSocket full of PCM chunks What it is not: a replacement for your API. If you just want the server to push updates to a browser, a WebSocket or Server-Sent Events is simpler by an order of magnitude. WebRTC shines when latency matters more than every single byte arriving, or when the data should not touch your server at all. 2. The cast: NAT, ICE, STUN, TURN and signaling Here is the problem in one sentence: your laptop doesn't have an address the internet can reach. Your router performs NAT (Network Address Translation). Think of an apartment building with one street address and a concierge. Outgoing letters get the building's address on them. Replies come back to the concierge, who remembers who sent what and forwards them. But a stranger can't just mail \"the guy in 4B\". The concierge has never heard of you and throws the letter away. Now put both callers in such a building. Who sends the first letter? That is what the acronym soup solves. STUN (Session Traversal Utilities for NAT) is a mirror. Your browser asks a STUN server on the public internet \"what address do you see me coming from?\" and gets back the building's address plus the port the concierge assigned. That's it. STUN servers do almost no work and move almost no data, which is why public ones exist and cost nothing. Each side then tells the other \"try me at this public address\", and for most home networks the concierges let the traffic through. This trick is called hole punching, which sounds far more criminal than it is. TURN (Traversal Using Relays around NAT) is the friend who passes notes in class. Some networks are too strict for hole punching: mobile carriers with carrier-grade NAT, corporate firewalls that block UDP, hotel Wi-Fi designed by someone who hates you. Then both sides send their traffic to a TURN server, which forwards it. The connection works, but now every byte, whether video, audio or data, flows through a server you pay bandwidth for. This applies even when the other end is your own server: a user behind a UDP-blocking firewall may still need TURN over TCP/TLS to reach it. ICE (Interactive Connectivity Establishment) is the project manager. It collects every possible way to reach you (\"candidates\"): local network address, public address via STUN, relay address via TURN. Then it tests the pairs and picks the best path that works. Direct beats relayed, UDP beats TCP. You configure ICE with a list of STUN and TURN servers and it does the rest. Signaling is the part WebRTC deliberately leaves to you. Before two endpoints can connect, they need to exchange two things through some other channel: a session description (SDP: \"I speak VP8 and Opus, here is my encryption fingerprint\") and their ICE candidates. WebRTC doesn't care how. WebSocket, HTTP polling, carrier pigeon with a QR code. Most people use a small WebSocket server. It is the one server you will always have to write or rent. So what about the public STUN server everyone puts in their config? Usually it's this one: { urls: \"stun:stun.l.google.com:19302\" } It is Google's, it is free, it works, and it comes with no promise of any kind. People who do WebRTC for a living advise against relying on free public STUN servers in a commercial product: no SLA, no support, and no guarantee it still answers next year (BlogGeek.me on STUN). Cloudflare runs one too, stun:stun.cloudflare.com:3478, which it describes as free and unlimited (Cloudflare TURN FAQ). For a prototype, either is fine. For production, list two providers or run STUN yourself. A TURN server like coturn answers STUN requests as a side job anyway. And the important bit nobody tells you in the tutorial: a public STUN server does nothing for the users who actually have a problem. STUN only helps connections that were going to succeed anyway. The caf\u00e9 phone from the intro needs TURN. 3. What you need to get started The shopping list for a first working 1:1 call: What Why Where from A browser Has WebRTC built in Every current one HTTPS getUserMedia only works in a secure context (localhost is the exception) Let's Encrypt, or your dev server A signaling server Exchanges SDP and ICE candidates 15 lines of Node.js (below) A STUN server Finds the public address Google or Cloudflare, free A TURN server Rescues the strict-network users Optional for the prototype, required for production No SDK, no account, no npm install on the client. The signaling server needs one package (ws). 4. A minimal 1:1 call The signaling server The world's dumbest signaling server: whatever one client sends, it forwards to all others. import { WebSocketServer } from \"ws\"; There is no authentication and no concept of rooms. Every visitor gets everyone's SDP. It's perfect for a demo and a gift to anyone who finds the URL in production. Hold that thought for section 7. The browser side localVideo.srcObject = stream; That is the whole dance: offer, answer, candidates. The example uses camera and microphone, but the dance is identical for data only. Skip getUserMedia and open a channel instead: // before createOffer() chat.onopen = () => chat.send(\"hello, no camera needed\"); pc.ondatachannel = (e) => { e.channel.onmessage = (m) => console.log(\"peer says:\", m.data); }; If the other end is a server instead of a browser, the server runs the same offer/answer exchange with a WebRTC library. Open it on two devices, click call on one, and with a bit of luck you see a face that isn't yours. This sketch has the classic race conditions: both sides clicking \"call\" at once, or candidates arriving before the offer. The real-world fix is the \"perfect negotiation\" pattern from the WebRTC spec, which MDN documents with a copy-pasteable example (MDN: Perfect negotiation). Use it before you spend an evening debugging a glare condition. Yes, \"glare\" is the official term for two people saying \"hello?\" at the same time. Debugging, or: where did my video go chrome://webrtc-internals (Chrome) and about:webrtc (Firefox) show every candidate, the chosen pair, bitrates and packet loss. It's the console.log you didn't know you had. To test TURN, force it with iceTransportPolicy: \"relay\" in the RTCPeerConnection config. If the call still works, your relay works. If it doesn't, you just found the bug before your users did. 5. TURN: the part that costs money How many users need a relay? There is no universal number, because it depends on who your users are and where they sit. The figure that keeps getting quoted comes from older callstats.io data, where about 22% of conferences needed some kind of TURN relay (webrtcHacks usage stats). Vendors report similar ballparks. Corporate users and mobile networks push it up, home broadband pulls it down. For planning, assume somewhere between one in ten and one in four sessions gets relayed. Without TURN, those users simply fail. Nobody reports \"ICE failed\". They report \"your app is broken\". You have two options. Option A: rent it Managed TURN is billed per gigabyte relayed. Current list prices: Provider Price Free tier Notes Cloudflare Realtime TURN $0.05/GB, counted from the server to the client 1,000 GB/month, shared with Cloudflare's SFU Anycast, nearest location Twilio Network Traversal $0.40/GB (US, Europe), $0.60 to $0.80/GB elsewhere STUN free Counts bytes sent and received Metered Monthly plans with included GB Free signup credit Note the fine print in the \"how is a GB counted\" column. It's the kind of difference that turns into a factor of two on the invoice. Option B: run coturn yourself coturn is the open-source TURN and STUN server everybody uses (BSD license, packaged in most distros, current release line 4.19). Installation is one line: apt install coturn # or docker run -d --network=host coturn/coturn A production-ish /etc/turnserver.conf: realm=turn.example.com listening-port=3478 tls-listening-port=5349 cert=/etc/letsencrypt/live/turn.example.com/fullchain.pem pkey=/etc/letsencrypt/live/turn.example.com/privkey.pem # short-lived credentials instead of fixed passwords use-auth-secret static-auth-secret=GENERATE_A_LONG_RANDOM_STRING # a small, explicit relay port range for the firewall min-port=49160 max-port=49200 # do NOT relay into private networks no-multicast-peers denied-peer-ip=10.0.0.0-10.255.255.255 denied-peer-ip=172.16.0.0-172.31.255.255 denied-peer-ip=192.168.0.0-192.168.255.255 denied-peer-ip=127.0.0.0-127.255.255.255 no-cli fingerprint Two lines in there are not optional: denied-peer-ip: a TURN server is, by definition, a relay that forwards traffic wherever a client asks. Without these rules, anyone with credentials can use your relay to poke at your internal network, cloud metadata endpoints included. Congratulations, you've built a very fancy SSRF. use-auth-secret: instead of storing users in coturn, your backend hands out credentials that expire. The scheme is the de-facto \"TURN REST API\": username is expiry-timestamp:user-id, password is the HMAC-SHA1 of that username with the shared secret, base64-encoded. import { createHmac } from \"node:crypto\"; export The browser fetches this before creating the RTCPeerConnection and puts it into iceServers. Never hard-code TURN credentials into frontend JavaScript. They'll be in somebody's free relay list by Tuesday. Firewall: open 3478 (UDP and TCP), 5349 (TCP) and the relay range (UDP). Bonus level for corporate networks: those often allow only port 443. If the TURN box has its own IP address, run TLS on 443 too. Then your relay looks like ordinary HTTPS to the firewall, which is exactly the point. 6. More than two people: mesh vs SFU If browsers connect only to each other (no server in the media path), every participant connects to every other one. With three people, each one sends their video twice. With five, four times. That's a \"mesh\", and it falls over fast: every participant needs n-1 times the upload bandwidth and encodes the video n-1 times. Your laptop fan becomes the loudest participant in the meeting. The practical ceiling is around four participants (BlogGeek.me on P2P mesh). Beyond that, you add an SFU (Selective Forwarding Unit): every participant sends one stream to the server, and the server forwards it to everyone else. No transcoding, mostly just packet routing. Your options: Self-hosted, open source: LiveKit (Go, Apache 2.0, comes with SDKs and its own TURN), mediasoup (Node.js library, you build the app around it), Janus (C, plugin-based), or the Pion Go stack if you enjoy building your own. Managed: LiveKit Cloud (plans from free, then a $50/month tier with 150,000 participant minutes included and $0.0005 per minute after that (LiveKit pricing)), Cloudflare Realtime SFU (same $0.05/GB and shared free tier as their TURN), plus the classic video APIs from Twilio, Agora, Vonage and friends. A nice side effect: an SFU sits on a public IP, so the TURN share drops. Some clients still need TURN over TCP/TLS to reach it through strict firewalls, though, which is why LiveKit ships a TURN server in the box. 7. Going to production: what is really required The tutorial needed one browser and a WebSocket. Production needs this: Piece Required? Domain plus HTTPS Yes getUserMedia refuses to work otherwise Signaling over wss:// with auth and rooms Otherwise anyone can join any call or flood your server STUN, from two sources or self-hosted Free, but don't depend on one provider's goodwill TURN with short-lived credentials, UDP + TCP + TLS Roughly 10 to 25% of sessions fail without it SFU From about 4 participants Mesh doesn't scale Monitoring via getStats() Strongly recommended \"The video was laggy\" is not a bug report Recording, transcription Only if needed This is where server CPU and storage bills start What it costs: a worked example Assume a 1:1 video app at about 1.5 Mbit/s per direction. One hour of call means about 675 MB in each direction. If that call runs over a relay, Cloudflare counts what it sends to both clients, so about 1.35 GB per relayed call hour. Now say you have 10,000 call hours a month, 20% of them relayed. That's 2,000 relayed hours, or about 2,700 GB of TURN traffic. Setup Monthly cost (rough) Cloudflare TURN (2,700 \u2212 1,000 free) \u00d7 $0.05 \u2248 $85 Twilio TURN (Europe) about 2,700 GB \u00d7 $0.40 \u2248 $1,080, more if both sides relay Self-hosted coturn on a small EU VPS a few euros: Hetzner's EU cloud servers include 20 TB of traffic, then \u20ac1 per TB (Hetzner Cloud) Signaling server Same VPS, or a few euros elsewhere STUN \u20ac0 Yes, that's a factor of over 100 between the cheapest and the most expensive way to relay the same bytes. The self-hosted line is not free, though. It costs your time: certificates, updates (coturn ships security fixes regularly), monitoring, and a second box in another region if your users aren't all in one place. TURN latency hurts when the relay is on another continent. A managed provider with many locations wins exactly there. Audio-only and data channels are a different universe: tens of kbit/s instead of megabits. Unless you go viral, you probably won't notice the TURN bill. For group calls, the bill is dominated by the SFU: either your server's bandwidth (self-hosted LiveKit or mediasoup on a VPS with plenty of included traffic) or participant minutes and gigabytes at a managed provider. Use the provider's calculator with your real call sizes. Group video math has a way of surprising people. 8. Checklist Instead of Do Example Only Google's public STUN Two STUN sources, or your own coturn stun.l.google.com + stun.cloudflare.com \"STUN is enough\" TURN over UDP, TCP and TLS turns:turn.example.com:443 Static TURN password in the frontend Short-lived HMAC credentials from your backend use-auth-secret + /api/ice-servers Open relay Block private ranges Anyone-can-join signaling Auth plus rooms on the WebSocket Token check on connect Mesh for the team meeting SFU from about 4 people LiveKit, mediasoup, Cloudflare SFU Hoping TURN works Test with forced relay iceTransportPolicy: \"relay\" \"It's laggy\" Read the stats chrome://webrtc-internals, getStats() The takeaway WebRTC is one of the best deals the web platform offers: encrypted, low-latency audio, video and data, built into every browser, for free. Whether your endpoints are two browsers, a browser and a media server, or a camera and a phone, the catch is the same: the connection works only if the network lets it. Where it doesn't, you need a relay, and the relay has a bill. So budget for it from day one. A signaling server you own, STUN from somewhere sensible, TURN that you either run carefully or rent at a price you've actually calculated, and an SFU once the call gets crowded. Do that, and the black rectangle from the intro turns into a face. Ideally not yours. You've seen enough of it during testing. Prices are list prices from the providers' pricing pages as of December 2026 and change without notice. The cost example is a back-of-the-envelope estimate with a flat 1.5 Mbit/s per direction, not a measured bill. Links MDN: WebRTC API and the perfect negotiation pattern coturn on GitHub Cloudflare Realtime TURN FAQ and pricing Twilio Network Traversal Service pricing BlogGeek.me: why WebRTC P2P mesh doesn't scale LiveKit and mediasoup (open-source SFUs) How do you handle TURN: self-hosted coturn, a managed relay, or hoping your users never sit behind a corporate firewall? I'd like to hear in the comments. Originally published, with the full source list, on webandapp.fr.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "javascript",
+        "webdev",
+        "webrtc"
+      ],
+      "creator": [
+        "axel michel"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 12:00:03",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 12:00:30",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fd7ta5rkrgsff0kff68ej.png",
+      "video_url": null,
+      "source_id": "devto",
+      "source_name": "Dev Community",
+      "source_priority": 3727,
+      "source_url": "https://dev.to",
+      "source_icon": "https://i.newsdata.io/devto.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.63,
+        "neutral": 94.51,
+        "positive": 3.86
+      },
+      "ai_tag": [
+        "social media and internet"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "353e20e8f39efd4a4d65e5e26804ce37",
+      "link": "https://www.geo.tv/latest/694929-death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause",
+      "title": "Death toll from Serbian blasts rises to 13, govt seeks cause",
+      "description": "A drone view shows smoke and fire rising from damaged buildings at the site of an explosion in an area housing a chemical industrial compound in Baric, Belgrade, Serbia, December 12, 2026.\u2014 Reuters Explosions kill 13, injure 1,700, shatter homes. Residents comb through rubble in Belgrade...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "reuters"
+      ],
+      "language": "english",
+      "country": [
+        "pakistan"
+      ],
+      "category": [
+        "crime",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 11:13:40",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 12:39:07",
+      "image_url": "https://www.geo.tv/assets/uploads/updates/2026-12-13/694929_043227_updates.jpg",
+      "video_url": null,
+      "source_id": "geo",
+      "source_name": "Geo Tv",
+      "source_priority": 114092,
+      "source_url": "https://www.geo.tv",
+      "source_icon": "https://i.newsdata.io/geo.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.77,
+        "neutral": 1.68,
+        "positive": 0.55
+      },
+      "ai_tag": [
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "fe21c6070aa7c88a8d085fe4f8426d27",
+      "link": "https://cyprus-mail.com/2026/12/13/death-toll-from-serbian-blasts-rises-to-13",
+      "title": "Death toll from Serbian blasts rises to 13",
+      "description": "By Fedja Grulovic and Aleksandar Vasovic Residents from a suburb of Serbia\u2019s capital Belgrade picked through the rubble of ruined homes on Sunday while authorities investigated what triggered blasts at an explosives factory that killed 13 people and injured more than 1,700. With the cause still unknown, acting President Aleksandar Cupic urged people to avoid [\u2026]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "europe"
+      ],
+      "creator": [
+        "reuters news service"
+      ],
+      "language": "english",
+      "country": [
+        "cyprus"
+      ],
+      "category": [
+        "crime",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 10:52:36",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 11:08:23",
+      "image_url": "https://cyprus-mail.com/wp-content/uploads/2026/12/serbia2.jpg",
+      "video_url": null,
+      "source_id": "cyprus_mail",
+      "source_name": "Cyprus Mail",
+      "source_priority": 193676,
+      "source_url": "https://cyprus-mail.com",
+      "source_icon": "https://i.newsdata.io/cyprus_mail.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 98.18,
+        "neutral": 1.2,
+        "positive": 0.62
+      },
+      "ai_tag": [
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "2bb5f82882f0cb19691245c71c2f3f95",
+      "link": "https://www.devdiscourse.com/article/international/4020528-death-toll-from-serbian-blasts-rises-to-13-government-seeks-cause",
+      "title": "Death toll from Serbian blasts rises to 13, government seeks cause",
+      "description": "Residents from a suburb of Serbias capital Belgrade picked through the rubble of ruined homes on Sunday while authorities investigated what triggered blasts at an explosives factory that killed 13 people and injured more than 1700 With the cause still unknown acting President Aleksandar Cupic urged people to avoid speculation and convened a meeting of the National Security Council for later on Sunday with senior government army security and intelligence figures",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "reuters"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "crime",
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 10:38:29",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 10:41:55",
+      "image_url": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/imagegallery/25_06_2019_19_11_55_1876187.jpg&amp;width=920",
+      "video_url": null,
+      "source_id": "devdiscourse",
+      "source_name": "Devdiscourse",
+      "source_priority": 566021,
+      "source_url": "https://www.devdiscourse.com",
+      "source_icon": "https://i.newsdata.io/devdiscourse.jpg",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.6,
+        "neutral": 1.79,
+        "positive": 0.61
+      },
+      "ai_tag": [
+        "accidents",
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "9aa7225c9ba09b9930622e30349539bd",
+      "link": "https://www.thesun.ie/news/18053270/serbia-factory-explosion-suspicious-sabotage/",
+      "title": "Serbia factory blasts \u2018highly suspicious\u2019, ex-PM warns after 11 killed & 1,800 injured as locals return home to rubble",
+      "description": "SERBIAN politicians have branded a deadly blast that killed eleven and injured nearly 1,800 \"highly suspicious\". The huge explosion blew up a defence plant in Bari\u010d, Serbia, sending a terrifying fireball into the sky in the early hours of Saturday morning. The explosion at the plant making explosives for Serbia\u2019s arms industry - which has...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "ed miliband",
+        "serbia"
+      ],
+      "creator": [
+        "bethan moss"
+      ],
+      "language": "english",
+      "country": [
+        "ireland"
+      ],
+      "category": [
+        "crime",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 10:02:27",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 10:04:25",
+      "image_url": "https://www.thesun.ie/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fnewspress-collage-1wj5fka41-1797156066639.jpg?quality%3D90%26strip%3Dall%261797156218%261797156218",
+      "video_url": null,
+      "source_id": "thesun_ie",
+      "source_name": "The Irish Sun",
+      "source_priority": 45285,
+      "source_url": "https://www.thesun.ie",
+      "source_icon": "https://i.newsdata.io/thesun_ie.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.64,
+        "neutral": 1.8,
+        "positive": 0.56
+      },
+      "ai_tag": [
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "cf29527b2561d510884ec067cddd7e09",
+      "link": "https://www.thesun.co.uk/news/41375882/serbia-factory-explosion-suspicious-sabotage/",
+      "title": "Serbia factory blasts \u2018highly suspicious\u2019, ex-PM warns as death toll rises to 13 & distraught locals find homes in ruins",
+      "description": "SERBIAN politicians have branded a deadly defence factory blast \"highly suspicious\" as the death toll from the explosion that injured nearly 1,800 rises to 13. The huge blast blew up a defence plant in Bari\u010d, Serbia, sending a terrifying fireball into the sky in the early hours of Saturday morning. The explosion at the plant...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "ed miliband",
+        "serbia",
+        "section: news:world news"
+      ],
+      "creator": [
+        "bethan moss"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "crime",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 10:02:27",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 10:30:42",
+      "image_url": "https://www.thesun.co.uk/wp-content%2Fuploads%2F2026%2F12%2Fnewspress-collage-1wj5fka41-1797156066639.jpg?quality%3D90%26strip%3Dall%261797156085%261797156085",
+      "video_url": null,
+      "source_id": "thesun",
+      "source_name": "The Sun",
+      "source_priority": 1813,
+      "source_url": "https://www.thesun.co.uk",
+      "source_icon": "https://i.newsdata.io/thesun.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.96,
+        "neutral": 1.48,
+        "positive": 0.56
+      },
+      "ai_tag": [
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "4ca6b8e515fefa7b8b07af94d117c9c9",
+      "link": "https://www.swissinfo.ch/eng/foreign-affairs/swiss-president-offers-support-to-serbia-after-deadly-explosives-factory-blast/92533886",
+      "title": "Swiss president offers support to Serbia after deadly explosives factory blast",
+      "description": "Swiss President Guy Parmelin has expressed his \u201cdeep distress\u201d at the devastating blasts at an explosives factory near the Serbian capital, Belgrade, that killed 11 people and injured more than 1,700 on Saturday. He offered Serbia Switzerland\u2019s support. \"We would like to offer our sincere condolences to the families of the victims. We wish those injured a speedy recovery,\u201d Parmelin wrote on the social media platform X on Saturday. Switzerland stands shoulder to shoulder with the people of Serbia during this difficult time and is ready to provide assistance to Serbia should it be requested, Parmelin added. A series of early-morning blasts tore through an explosives factory 25 kilometres soutwest of the Serbian capital Belgrade on Saturday, killing at least 11 people and injuring about 1,700 others. The explosions at the Prva Iskra plant devastated the surrounding village of Baric, sending a flood of casualties to hospitals in and around Belgrade. The cause of the accident remains ...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "foreign affairs"
+      ],
+      "creator": [
+        "keystone-sda"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "politics",
+        "crime",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 09:34:55",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 10:04:26",
+      "image_url": "https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/b703275d54f42c24b40e2d615ae641663dcff0b8-92532072.jpg?ver=243b5fdb",
+      "video_url": null,
+      "source_id": "swissinfo",
+      "source_name": "Swi Swissinfo",
+      "source_priority": 43516,
+      "source_url": "https://www.swissinfo.ch",
+      "source_icon": "https://i.newsdata.io/swissinfo.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 19.31,
+        "neutral": 69.52,
+        "positive": 11.17
+      },
+      "ai_tag": [
+        "accidents",
+        "conflicts & war"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "1f3c9415efd030ed02109f45be4b5752",
+      "link": "https://www.khaama.com/blasts-at-serbia-explosives-plant-kill-11-and-injure-more-than-1700/",
+      "title": "Blasts at Serbia explosives plant kill 11 and injure more than 1,700",
+      "description": "Blasts at an explosives plant in Serbia killed 11 people early on Saturday and injured more than 1,700, officials said. The explosions badly damaged large parts of a residential area near the plant. The first blast hit the Prva Iskra plant in Baric, a town southwest of the capital Belgrade, and several smaller blasts followed. [\u2026] The post Blasts at Serbia explosives plant kill 11 and injure more than 1,700 appeared first on Khaama Press.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "defence industry",
+        "belgrade",
+        "serbia",
+        "world",
+        "aleksandar cupic",
+        "europe",
+        "baric",
+        "explosion",
+        "bratislav gasic",
+        "prva iskra"
+      ],
+      "creator": [
+        "fidel rahmati"
+      ],
+      "language": "english",
+      "country": [
+        "afghanistan"
+      ],
+      "category": [
+        "crime",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 09:00:11",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 09:09:40",
+      "image_url": "https://www.khaama.com/wp-content/uploads/2026/12/Serbia-explosion.webp",
+      "video_url": null,
+      "source_id": "khaama",
+      "source_name": "Khaama Press",
+      "source_priority": 282463,
+      "source_url": "https://www.khaama.com",
+      "source_icon": "https://i.newsdata.io/khaama.jpg",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.55,
+        "neutral": 1.64,
+        "positive": 0.81
+      },
+      "ai_tag": [
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "60e0be628a3d91f341394672b359b93a",
+      "link": "https://cedarnews.net/newstasks/1276786/m3-5-earthquake-strikes-near-port-lions-alaska/",
+      "title": "M3.5 earthquake strikes near Port Lions, Alaska",
+      "description": "\u0646\u064f\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u0645\u0642\u0627\u0644 \u0623\u0648\u0644\u0627\u064b \u0639\u0628\u0631 Cedarnews.net. \u0644\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0646\u0627 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0646\u0627. A magnitude 3.5 earthquake was recorded near Port Lions, Alaska at 2026-12-12 23:47 AKST, according to U.S. Geological Survey (USGS). The earthquake was measured at a depth of about 47.7 km. The \u062a\u0645 \u0646\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u062e\u0628\u0631 \u0639\u0628\u0631 \u0645\u0648\u0642\u0639 Cedarnews \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a. \u0644\u0644\u0627\u0637\u0644\u0627\u0639 \u0639\u0644\u0649 \u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0627\u0644\u0639\u0627\u062c\u0644\u0629 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0627 \u0645\u0648\u0642\u0639\u0646\u0627 \u0627\u0644\u0631\u0633\u0645\u064a.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "english"
+      ],
+      "creator": [
+        "cedar news editorial team"
+      ],
+      "language": "english",
+      "country": [
+        "lebanon"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 08:51:07",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 09:11:29",
+      "image_url": "https://cedarnews.net/wp-content/uploads/2026/12/cedar-event-map-773b804440fbc22ad888563c97b1bf1041dcbcc1b7632b3cce059308af3aacd3.png",
+      "video_url": null,
+      "source_id": "cedarnews_net",
+      "source_name": "Cedar News",
+      "source_priority": 506805,
+      "source_url": "https://cedarnews.net",
+      "source_icon": "https://i.newsdata.io/cedarnews_net.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 3.87,
+        "neutral": 94.79,
+        "positive": 1.34
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "6972416877c188f2d52af19135163098",
+      "link": "https://www.channelstv.com/2026/12/13/serbia-holds-national-mourning-after-factory-blasts-kill-11-injure-nearly-1800/",
+      "title": "Serbia Holds National Mourning After Factory Blasts Kill 11, Injure Nearly 1800",
+      "description": "The cause of the initial blast was not yet known and the prosecutor's office for organised crime has taken over the investigation. The post Serbia Holds National Mourning After Factory Blasts Kill 11, Injure Nearly 1800 appeared first on Channels Television.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "headlines",
+        "serbia"
+      ],
+      "creator": [
+        "tom jones usen"
+      ],
+      "language": "english",
+      "country": [
+        "nigeria"
+      ],
+      "category": [
+        "crime",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-13 08:36:56",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-13 09:05:08",
+      "image_url": "https://www.channelstv.com/wp-content/uploads/2026/12/serbia-factory-blasts-1.jpg",
+      "video_url": null,
+      "source_id": "channelstv",
+      "source_name": "Channels Television",
+      "source_priority": 64936,
+      "source_url": "https://www.channelstv.com",
+      "source_icon": "https://i.newsdata.io/channelstv.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 90.5,
+        "neutral": 7.46,
+        "positive": 2.04
+      },
+      "ai_tag": [
+        "accidents",
+        "crime"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1797151016814171788"
+}
