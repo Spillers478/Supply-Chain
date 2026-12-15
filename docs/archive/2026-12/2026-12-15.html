@@ -1,0 +1,2416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supply Chain Risk Watch — 2026-12-15</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #131722;
+    --border: #232838;
+    --text: #dbe1ee;
+    --muted: #7c8797;
+    --accent: #4d9fff;
+    --tripwire: #ff5a5a;
+    /* Fallback height for the sticky topic-nav bar, used by section.topic's
+       scroll-margin-top below so a nav-link jump doesn't land a section's
+       heading/narrative underneath the sticky bar. Overwritten with the
+       bar's real measured height by the inline script right before
+       </body> -- see there for why a fixed guess isn't enough on its own
+       (the bar wraps to a different number of rows at different widths). */
+    --nav-h: 160px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0 0 4rem;
+  }
+  header {
+    padding: 2.5rem 1.5rem 1.5rem;
+    border-bottom: 1px solid var(--border);
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  header h1 {
+    margin: 0 0 0.25rem;
+    font-size: 1.6rem;
+    letter-spacing: 0.02em;
+  }
+  header p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.9rem;
+  }
+  header p a { color: var(--accent); text-decoration: none; }
+  header p a:hover { text-decoration: underline; }
+  main {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+  section.bluf {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.25rem 1.5rem;
+    margin: 1.75rem 0;
+  }
+  section.bluf h2 {
+    margin: 0 0 0.6rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  section.bluf p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+  section.topic {
+    border-top: 1px solid var(--border);
+    padding: 1.75rem 0;
+    /* Without this, jumping here via a nav-link (or a search-widget/jump-
+       list result) lands the heading and narrative box right underneath
+       the sticky topic-nav bar, hidden from view -- the visible scroll
+       position ends up mid-article-list instead. See --nav-h above. */
+    scroll-margin-top: calc(var(--nav-h) + 0.75rem);
+  }
+  section.topic h2 {
+    font-size: 1.05rem;
+    margin: 0 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .narrative {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text);
+    background: var(--panel);
+    border-left: 2px solid var(--accent);
+    padding: 0.6rem 0.9rem;
+    margin: 0 0 1.1rem;
+    border-radius: 0 4px 4px 0;
+  }
+  .count {
+    margin-left: auto;
+    color: var(--muted);
+    font-weight: 400;
+    font-size: 0.85rem;
+  }
+  .badge {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.15rem 0.5rem;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+  .badge-tripwire { background: rgba(255,90,90,0.15); color: var(--tripwire); }
+  /* Each story (one lead article, optionally more sources + a
+     contradiction box tucked inside) is the spacing unit now, not the
+     bare .item -- see render_cluster(). Un-clustered topics (no dedup
+     data) still get one story-cluster per article, so this replaces
+     .item's old margin-bottom one-for-one rather than adding to it. */
+  .story-cluster { margin-bottom: 1.1rem; }
+  .item { margin-bottom: 0; }
+  .item-title {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .item-title:hover { color: var(--accent); }
+  .item-meta {
+    color: var(--muted);
+    font-size: 0.75rem;
+    margin: 0.2rem 0 0.35rem;
+  }
+  .item-desc {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin: 0;
+    line-height: 1.4;
+  }
+  .item-extra {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin: 0.45rem 0 0;
+    padding-top: 0.45rem;
+    border-top: 1px dashed var(--border);
+    line-height: 1.45;
+  }
+  .moved-tag {
+    color: var(--muted);
+    font-size: 0.65rem;
+    font-style: italic;
+    margin-right: 0.35rem;
+  }
+  .empty { color: var(--muted); font-size: 0.85rem; font-style: italic; }
+  .topic-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 0.6rem 1.5rem;
+    max-width: 860px;
+    margin: 0 auto;
+  }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .nav-toggle { display: none; }
+  .nav-link {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.55rem;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+  .nav-link:hover { color: var(--text); border-color: var(--accent); }
+  .nav-link.nav-tripwire { border-color: rgba(255,90,90,0.35); color: var(--tripwire); }
+  .nav-count { color: var(--muted); font-size: 0.7rem; }
+  details.more, details.other-sources { margin-top: 0.5rem; }
+  details.more summary, details.other-sources summary {
+    cursor: pointer;
+    color: var(--accent);
+    font-size: 0.85rem;
+    padding: 0.4rem 0;
+    list-style: none;
+  }
+  details.more summary::-webkit-details-marker, details.other-sources summary::-webkit-details-marker { display: none; }
+  details.more summary:before, details.other-sources summary:before { content: "+ "; }
+  details.more[open] summary:before, details.other-sources[open] summary:before { content: "− "; }
+  details.more[open] summary, details.other-sources[open] summary { margin-bottom: 0.5rem; }
+  /* "+N other sources" reads as a lighter-weight aside than the main
+     "show more stories" toggle, so it's dimmer and doesn't compete with it. */
+  details.other-sources summary { color: var(--muted); font-size: 0.78rem; }
+  details.other-sources summary:hover { color: var(--text); }
+  .contradiction-box {
+    margin: 0.6rem 0 0;
+    padding: 0.6rem 0.85rem;
+    border: 1px solid rgba(255,90,90,0.35);
+    border-left: 3px solid var(--tripwire);
+    border-radius: 0 4px 4px 0;
+    background: rgba(255,90,90,0.06);
+  }
+  .contradiction-label {
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--tripwire);
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+  }
+  .contradiction-summary {
+    font-size: 0.82rem;
+    color: var(--text);
+    margin: 0 0 0.4rem;
+    line-height: 1.4;
+  }
+  .contradiction-sources {
+    margin: 0;
+    padding-left: 1.1rem;
+    font-size: 0.78rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .contradiction-sources a { color: var(--accent); text-decoration: none; }
+  .contradiction-sources a:hover { text-decoration: underline; }
+  details.sources { margin-top: 0.75rem; }
+  details.sources > summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    color: var(--accent);
+    font-size: 0.85rem;
+    padding: 0.65rem 0.9rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--panel);
+  }
+  details.sources > summary::-webkit-details-marker { display: none; }
+  details.sources > summary::after { content: "\25BE"; transition: transform 0.15s ease; }
+  details.sources[open] > summary::after { transform: rotate(180deg); }
+  details.sources[open] > summary { margin-bottom: 0.75rem; }
+  .sources-count { color: var(--muted); font-size: 0.75rem; margin-left: auto; }
+
+  /* ---- Phones: summaries first, chrome out of the way ---- */
+  @media (max-width: 700px) {
+    header { padding: 1.5rem 1rem 1rem; }
+    header h1 { font-size: 1.35rem; }
+    main { padding: 0 1rem; }
+    section.bluf { padding: 1rem; margin: 1.25rem 0; }
+    section.topic { padding: 1.25rem 0; }
+    .method-list { columns: 1; }
+    section.topic h2 { flex-wrap: wrap; row-gap: 0.25rem; }
+    section.topic h2 .count { white-space: nowrap; }
+    .topic-nav {
+      padding: 0.35rem 1rem;
+      transition: transform 0.2s ease;
+    }
+    .topic-nav.nav-hidden { transform: translateY(-100%); }
+    .nav-toggle {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      width: 100%;
+      min-height: 40px;
+      background: var(--panel);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0 0.8rem;
+      font: inherit;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .nav-toggle-count { color: var(--muted); font-size: 0.75rem; }
+    .nav-caret { margin-left: auto; transition: transform 0.15s ease; }
+    .topic-nav.open .nav-caret { transform: rotate(180deg); }
+    /* The chip list drops over the page instead of pushing it down, so the
+       sticky bar itself stays one slim row. */
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      max-height: 65vh;
+      overflow-y: auto;
+      padding: 0.75rem 1rem 1rem;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.5);
+    }
+    .topic-nav.open .nav-links { display: flex; }
+    .nav-link { font-size: 0.85rem; padding: 0.4rem 0.75rem; }
+    #gsw-top-btn { right: 0.75rem; bottom: 0.75rem; }
+  }
+  #gsw-top-btn {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    z-index: 30;
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.55rem 1rem;
+    font-size: 0.8rem;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+    opacity: 0;
+    transform: translateY(0.5rem);
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+  #gsw-top-btn.visible { opacity: 1; transform: translateY(0); pointer-events: auto; }
+  #gsw-top-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+  .page-search-wrap { position: relative; margin: 1.1rem 0 0; }
+  .page-search-wrap input[type=search] {
+    width: 100%; box-sizing: border-box; background: var(--panel); color: var(--text);
+    border: 1px solid var(--border); border-radius: 8px; padding: 0.65rem 0.9rem;
+    font-size: 0.9rem; font-family: inherit;
+  }
+  .page-search-wrap input[type=search]:focus { outline: none; border-color: var(--accent); }
+  .page-search-wrap input[type=search]::-webkit-search-cancel-button { cursor: pointer; }
+  .page-search-count {
+    display: block; margin-top: 0.35rem; color: var(--muted); font-size: 0.75rem; min-height: 1em;
+  }
+  .page-search-results {
+    position: absolute; left: 0; right: 0; top: 100%; z-index: 20; margin-top: 0.35rem;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+    max-height: 50vh; overflow-y: auto; box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+  }
+  .psr-item {
+    display: block; width: 100%; text-align: left; background: none; border: none;
+    border-bottom: 1px solid var(--border); color: inherit; font: inherit; cursor: pointer;
+    padding: 0.55rem 0.85rem;
+  }
+  .psr-item:last-child { border-bottom: none; }
+  .psr-item:hover, .psr-item:focus { background: rgba(77,159,255,0.08); outline: none; }
+  .psr-label {
+    display: block; color: var(--accent); font-size: 0.68rem; text-transform: uppercase;
+    letter-spacing: 0.03em; margin-bottom: 0.2rem;
+  }
+  .psr-snippet { display: block; color: var(--text); font-size: 0.82rem; line-height: 1.4; }
+  .psr-empty { color: var(--muted); font-size: 0.82rem; padding: 0.6rem 0.85rem; margin: 0; }
+  .psr-more { color: var(--muted); font-size: 0.75rem; padding: 0.5rem 0.85rem; margin: 0; }
+  mark.gsw-hl {
+    background: #ffe066; color: #1a1e29; border-radius: 2px; padding: 0 0.15em; font-weight: 600;
+  }
+  .gsw-jump-flash { outline: 2px solid #ffe066; outline-offset: 3px; border-radius: 4px; }
+
+
+  section.top-dev, section.changes {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 6px;
+    padding: 1.1rem 1.5rem; margin: 1.25rem 0;
+  }
+  section.top-dev { border-left: 3px solid var(--accent); }
+  section.top-dev h2, section.changes h2 {
+    margin: 0 0 0.7rem; font-size: 0.75rem; letter-spacing: 0.08em;
+    color: var(--accent); text-transform: uppercase;
+  }
+  section.top-dev ol { margin: 0; padding-left: 1.2rem; }
+  section.top-dev li { margin-bottom: 0.95rem; }
+  section.top-dev li:last-child { margin-bottom: 0; }
+  .td-head { line-height: 1.5; }
+  .chg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem 1.5rem; }
+  .chg-group h3 { margin: 0 0 0.35rem; font-size: 0.75rem; color: var(--muted); font-weight: 600; }
+  .chg-group ul { margin: 0; padding-left: 1.1rem; font-size: 0.85rem; line-height: 1.45; }
+  .chg-group li { margin-bottom: 0.3rem; }
+  .chg-group a { color: var(--text); text-decoration: none; font-size: 0.85rem; font-weight: 500; }
+  .chg-group a:hover { color: var(--accent); }
+  .chg-shifts { margin: 0; font-size: 0.85rem; line-height: 1.6; }
+  .chg-note { margin: 0.9rem 0 0; font-size: 0.72rem; color: var(--muted); line-height: 1.45; }
+  .thread-flags { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin: 0 0 0.3rem; }
+  .td-head .flag, .td-head .flag-also { margin-right: 0.35rem; }
+  .flag {
+    font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 600;
+    padding: 0.1rem 0.42rem; border-radius: 3px; border: 1px solid var(--border); color: var(--muted);
+  }
+  .flag-new { color: var(--accent); border-color: rgba(77,159,255,0.45); }
+  .flag-grow { color: #ffb454; border-color: rgba(255,180,84,0.45); }
+  .flag-also { font-size: 0.68rem; color: var(--muted); font-style: italic; }
+  .trend { font-size: 0.7rem; margin-left: 0.2rem; cursor: help; }
+  .trend-up { color: #ffb454; }
+  .trend-down { color: var(--muted); }
+  .count-linked { color: var(--muted); font-size: 0.72rem; margin-left: 0.3rem; }
+  .refs { margin-top: 0.4rem; padding-top: 0.7rem; border-top: 1px dashed var(--border); }
+  .refs-label { font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.5rem; }
+  .story-ref { margin-bottom: 0.75rem; }
+  .story-ref .item-title { font-size: 0.88rem; font-weight: 500; }
+  .ref-link { color: var(--accent); text-decoration: none; }
+  .ref-link:hover { text-decoration: underline; }
+  .empty-detail { color: var(--muted); font-style: normal; }
+  details.method { margin: 2.5rem 0 0; border-top: 1px solid var(--border); padding-top: 1rem; }
+  details.method summary { cursor: pointer; color: var(--muted); font-size: 0.8rem; }
+  details.method p, details.method li { font-size: 0.8rem; color: var(--muted); line-height: 1.5; }
+  .method-list { columns: 2; margin: 0.3rem 0 0; padding-left: 1.1rem; }
+
+  section.portwatch, section.exposure {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 6px;
+    padding: 1.1rem 1.5rem; margin: 1.25rem 0;
+  }
+  section.portwatch h2, section.exposure h2 {
+    margin: 0 0 0.7rem; font-size: 0.75rem; letter-spacing: 0.08em; color: var(--accent); text-transform: uppercase;
+  }
+  .pw-scroll { overflow-x: auto; }
+  .pw-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  .pw-table th, .pw-table td { padding: 0.35rem 0.5rem; border-bottom: 1px solid var(--border); text-align: left; white-space: nowrap; }
+  .pw-table thead th { font-size: 0.68rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; vertical-align: bottom; }
+  .pw-table thead th span { text-transform: none; font-weight: 400; letter-spacing: 0; }
+  .pw-table tbody th { font-weight: 500; }
+  .pw-num { text-align: right !important; font-variant-numeric: tabular-nums; }
+  .pw-na { color: var(--muted); }
+  .pw-down { color: #ff8a7a; }
+  .pw-up { color: #7fd19b; }
+  .pw-spark { color: var(--accent); }
+  .pw-sharp_drop th { color: #ff8a7a; }
+  .pw-flag { font-size: 0.62rem; text-transform: uppercase; letter-spacing: 0.04em; margin-left: 0.35rem; }
+  .pw-note { margin: 0.7rem 0 0; font-size: 0.72rem; color: var(--muted); line-height: 1.45; }
+  .exp-row { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; margin-bottom: 0.45rem; }
+  .exp-label { font-size: 0.7rem; color: var(--muted); width: 5.5rem; }
+  .chip { font-size: 0.75rem; border: 1px solid var(--border); border-radius: 12px; padding: 0.15rem 0.55rem; }
+  .chip b { color: var(--accent); font-weight: 600; margin-left: 0.15rem; }
+  .tagline { color: var(--muted); font-size: 0.82rem; margin: 0 0 0.35rem !important; }
+
+</style>
+</head>
+<body>
+<header>
+  <h1>Supply Chain Risk Watch</h1>
+  <p class="tagline">Daily open-source brief on disruptions to global supply chains</p>
+  <p>2026-12-15 &middot; <a href="index.html">This month</a> &middot; <a href="../index.html">All months</a> &middot; <a href="../../index.html">Latest</a></p>
+  
+<div class="page-search-wrap">
+  <input id="gsw-page-search" type="search" placeholder="Search this page…" autocomplete="off" aria-label="Search this page">
+  <span id="gsw-page-search-count" class="page-search-count"></span>
+  <div id="gsw-page-search-results" class="page-search-results" hidden></div>
+</div>
+<script>
+(function() {
+  var input = document.getElementById("gsw-page-search");
+  var counter = document.getElementById("gsw-page-search-count");
+  var results = document.getElementById("gsw-page-search-results");
+  var timer = null;
+  var SELECTOR = ".item-title, .item-desc, .item-extra, .narrative";
+  var SNIPPET_BEFORE = 40, SNIPPET_AFTER = 70;
+
+  function targets() {
+    return Array.prototype.slice.call(document.querySelectorAll(SELECTOR));
+  }
+
+  function clearResults() { results.innerHTML = ""; results.hidden = true; }
+
+  function reset() {
+    targets().forEach(function(el) {
+      if (el.dataset.gswOrig !== undefined) el.textContent = el.dataset.gswOrig;
+    });
+    if (counter) counter.textContent = "";
+    clearResults();
+  }
+
+  function highlightOne(el, q) {
+    if (el.dataset.gswOrig === undefined) el.dataset.gswOrig = el.textContent;
+    var text = el.dataset.gswOrig;
+    var lower = text.toLowerCase();
+    var qlower = q.toLowerCase();
+    var idx = lower.indexOf(qlower);
+    if (idx === -1) {
+      el.textContent = text;
+      return 0;
+    }
+    el.textContent = "";
+    var start = 0, count = 0, i;
+    while ((i = lower.indexOf(qlower, start)) !== -1) {
+      if (i > start) el.appendChild(document.createTextNode(text.slice(start, i)));
+      var mark = document.createElement("mark");
+      mark.className = "gsw-hl";
+      mark.textContent = text.slice(i, i + q.length);
+      el.appendChild(mark);
+      start = i + q.length;
+      count++;
+    }
+    if (start < text.length) el.appendChild(document.createTextNode(text.slice(start)));
+    return count;
+  }
+
+  function sectionLabel(el) {
+    var sec = el.closest("section.topic, section.bluf");
+    if (!sec) return "";
+    var h2 = sec.querySelector("h2");
+    if (!h2) return "";
+    var clone = h2.cloneNode(true);
+    var junk = clone.querySelectorAll(".badge, .count");
+    for (var i = 0; i < junk.length; i++) junk[i].remove();
+    return clone.textContent.trim();
+  }
+
+  // First-match snippet (not every occurrence) for the jump-list row --
+  // enough surrounding context to place the hit without quoting the whole
+  // paragraph.
+  function snippetFor(text, q) {
+    var lower = text.toLowerCase();
+    var idx = lower.indexOf(q.toLowerCase());
+    if (idx === -1) return null;
+    var start = Math.max(0, idx - SNIPPET_BEFORE);
+    var end = Math.min(text.length, idx + q.length + SNIPPET_AFTER);
+    return {
+      before: (start > 0 ? "\u2026" : "") + text.slice(start, idx),
+      match: text.slice(idx, idx + q.length),
+      after: text.slice(idx + q.length, end) + (end < text.length ? "\u2026" : "")
+    };
+  }
+
+  function jumpTo(el) {
+    el.scrollIntoView({behavior: "smooth", block: "center"});
+    el.classList.add("gsw-jump-flash");
+    setTimeout(function() { el.classList.remove("gsw-jump-flash"); }, 1200);
+  }
+
+  function renderList(items, q) {
+    results.innerHTML = "";
+    if (!items.length) {
+      var empty = document.createElement("p");
+      empty.className = "psr-empty";
+      empty.textContent = 'No matches for "' + q + '".';
+      results.appendChild(empty);
+      results.hidden = false;
+      return;
+    }
+    var CAP = 60;
+    items.slice(0, CAP).forEach(function(item) {
+      var row = document.createElement("button");
+      row.type = "button";
+      row.className = "psr-item";
+      var label = document.createElement("span");
+      label.className = "psr-label";
+      label.textContent = item.label + (item.n > 1 ? " \u00b7 " + item.n + "\u00d7 on this line" : "");
+      var snip = document.createElement("span");
+      snip.className = "psr-snippet";
+      snip.appendChild(document.createTextNode(item.snip.before));
+      var mark = document.createElement("mark");
+      mark.className = "gsw-hl";
+      mark.textContent = item.snip.match;
+      snip.appendChild(mark);
+      snip.appendChild(document.createTextNode(item.snip.after));
+      row.appendChild(label);
+      row.appendChild(snip);
+      row.addEventListener("click", function() { jumpTo(item.el); });
+      results.appendChild(row);
+    });
+    if (items.length > CAP) {
+      var more = document.createElement("p");
+      more.className = "psr-more";
+      more.textContent = "+" + (items.length - CAP) + " more match location" + (items.length - CAP !== 1 ? "s" : "") + " below";
+      results.appendChild(more);
+    }
+    results.hidden = false;
+  }
+
+  function highlight(q) {
+    var total = 0, first = null, items = [];
+    targets().forEach(function(el) {
+      var n = highlightOne(el, q);
+      total += n;
+      if (n) {
+        if (!first) first = el;
+        var details = el.closest("details.more");
+        if (details && !details.open) details.open = true;
+        var snip = snippetFor(el.dataset.gswOrig, q);
+        if (snip) items.push({el: el, label: sectionLabel(el) || "This page", snip: snip, n: n});
+      }
+    });
+    if (counter) {
+      counter.textContent = total
+        ? (total + " match" + (total !== 1 ? "es" : "") + " on this page \u2014 pick one below to jump to it")
+        : 'No matches for "' + q + '".';
+    }
+    renderList(items, q);
+    if (first) first.scrollIntoView({behavior: "smooth", block: "center"});
+  }
+
+  input.addEventListener("input", function() {
+    clearTimeout(timer);
+    var q = input.value.trim();
+    timer = setTimeout(function() {
+      if (q.length < 2) { reset(); return; }
+      highlight(q);
+    }, 150);
+  });
+  input.addEventListener("keydown", function(e) {
+    if (e.key === "Escape") { input.value = ""; reset(); input.blur(); }
+  });
+  document.addEventListener("click", function(e) {
+    if (!e.target.closest(".page-search-wrap")) clearResults();
+  });
+  input.addEventListener("focus", function() {
+    if (results.children.length) results.hidden = false;
+  });
+})();
+</script>
+
+</header>
+<nav class="topic-nav" id="topic-nav"><button type="button" class="nav-toggle" aria-expanded="false" aria-controls="topic-nav-links">Topics <span class="nav-toggle-count">15</span><span class="nav-caret" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="topic-nav-links"><a class="nav-link" href="#SC01">Shipping Chokepoints &amp; Maritime Disruption <span class="nav-count">10</span></a><a class="nav-link" href="#SC02">Disasters Hitting Production &amp; Logistics <span class="nav-count">0</span></a><a class="nav-link nav-tripwire" href="#SC11">Cyberattacks on Logistics &amp; Manufacturing <span class="nav-count">3</span></a><a class="nav-link" href="#SC03">Ports, Rail &amp; Trucking Disruption <span class="nav-count">2</span></a><a class="nav-link" href="#SC04">Sanctions, Export Controls &amp; Entity Listings <span class="nav-count">7</span></a><a class="nav-link" href="#SC05">Tariffs &amp; Trade Policy <span class="nav-count">15</span></a><a class="nav-link" href="#SC06">Critical Minerals &amp; Rare Earths <span class="nav-count">5</span></a><a class="nav-link" href="#SC07">Semiconductors &amp; Electronics <span class="nav-count">6</span></a><a class="nav-link" href="#SC08">Energy &amp; Fuel Supply <span class="nav-count">7</span></a><a class="nav-link" href="#SC09">Food, Fertilizer &amp; Agricultural Supply <span class="nav-count">2</span></a><a class="nav-link" href="#SC10">Plant Incidents &amp; Force Majeure <span class="nav-count">8</span></a><a class="nav-link" href="#SC12">Defense Industrial Base <span class="nav-count">3</span></a><a class="nav-link" href="#SC13">Pharmaceutical &amp; Medical Supply <span class="nav-count">3</span></a><a class="nav-link" href="#SC14">Supplier &amp; Carrier Insolvency <span class="nav-count">4</span></a><a class="nav-link" href="#SC15">Industrial Labor Actions <span class="nav-count">1</span></a></div></nav>
+<main>
+
+  <section class="bluf">
+    <h2>BLUF</h2>
+    <p>Iran&#x27;s Revolutionary Guards say two tankers were engulfed in flames after hitting naval mines in the Strait of Hormuz, while the headline, carried by six outlets, says five tankers were hit; one report adds that Iran has reportedly widened attacks on shipping beyond Hormuz. QatarEnergy cut Petronet LNG&#x27;s 2027 contract volume by a third, citing damage to Qatari production, and Italy&#x27;s Edison expects two-thirds of its contracted cargoes. Edison has received none since March, and Petronet was nearly 75 cargoes short by early November. Trump says the US and India are &quot;very close&quot; to a trade deal, but talks remain unfinished. In Serbia, a factory explosion killed 11 and injured nearly 1,800; the cause is unknown and organised-crime prosecutors have taken over the investigation. A garment factory fire in Madhyamgram, India, reportedly killed one worker, with a short circuit suspected and safety violations being probed. Also notable, Woolworths&#x27; cyberattack is reportedly still disrupting its supply chain days before Christmas, prompting emergency measures by several Australian state governments. In addition, the US will reportedly require licenses for exports of certain quantum computing equipment and advanced chip technologies to all countries.</p>
+  </section>
+
+  <section class="top-dev">
+    <h2>Top developments</h2>
+    <ol>
+      <li>
+        <div class="td-head">
+          <a class="item-title" href="https://www.channelnewsasia.com/world/iran-five-tankers-hit-strait-hormuz-6713441" target="_blank" rel="noopener">Iran says five tankers hit naval mines in Strait of Hormuz</a></div>
+        <p class="item-desc">Iran&#x27;s Revolutionary Guards said two tankers &quot;were engulfed in flames and explosions after colliding with naval mines.&quot;</p>
+        <div class="item-meta" title="Iran expands attacks beyond Hormuz; Gulf oil lifeline under threat: Report; US Wants More Oil Tankers Through Strait Of Hormuz">6 independent sources &middot; Shipping Chokepoints &amp; Maritime Disruption &middot; +2 related threads &middot; <a class="ref-link" href="#th-1f2dc72b">full story</a></div>
+      </li>
+      <li>
+        <div class="td-head">
+          <a class="item-title" href="https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html" target="_blank" rel="noopener">QatarEnergy Cuts India&#x27;s Biggest LNG Contract by a Third for 2027</a></div>
+        <p class="item-desc">Petronet LNG, India&#x27;s largest gas importer, said in a stock exchange filing on Monday that QatarEnergy had cut its 2027 contract volume by a third, citing damage to Qatar&#x27;s production facilities.…</p>
+        <div class="item-meta">6 independent sources &middot; Energy &amp; Fuel Supply &middot; <a class="ref-link" href="#th-02a4ab58">full story</a></div>
+      </li>
+      <li>
+        <div class="td-head">
+          <a class="item-title" href="https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20" target="_blank" rel="noopener">Trump says US and India are ‘very close’ to a trade deal</a></div>
+        <p class="item-desc">Donald Trump says the US and India are close to a trade deal, but negotiations remain unfinished as both sides work through outstanding issues.</p>
+        <div class="item-meta" title="Trump-Xi Miami Summit: high stakes for trade truces, rare earths, and AI supply chains; Vietnam to cut tariffs on US industrial goods to zero, US trade chief says; India, Canada seal trade deal, US is now lone G7 holdout; India and Canada strike landmark trade deal after years of tensions; Nvidia and trade issues overshadow Trump&#x27;s upcoming dinner with Xi; Piyush Goyal accompanies PM Modi to US amid possibility of trade deal announcement at G20 sidelines: Report">5 independent sources &middot; Tariffs &amp; Trade Policy &middot; +6 related threads &middot; <a class="ref-link" href="#th-23e9646f">full story</a></div>
+      </li>
+      <li>
+        <div class="td-head">
+          <a class="item-title" href="https://www.thejournal.ie/explosion-factory-serbia-mourning-7257005-Dec2026/" target="_blank" rel="noopener">Serbia begins three days&#x27; national mourning as factory explosion kills 11, injures nearly 1,800</a></div>
+        <p class="item-desc">The cause of the initial blast was not yet known and the prosecutor’s office for organised crime has taken over the investigation.</p>
+        <div class="item-meta">2 independent sources &middot; Plant Incidents &amp; Force Majeure &middot; <a class="ref-link" href="#th-8edcb9e1">full story</a></div>
+      </li>
+      <li>
+        <div class="td-head">
+          <a class="item-title" href="https://timesofindia.indiatimes.com/city/kolkata/worker-charred-to-death-in-garment-factory-fire/articleshow/136707637.cms" target="_blank" rel="noopener">Worker charred to death in garment factory fire</a></div>
+        <p class="item-desc">Garment factory fire in Madhyamgram kills 36-year-old worker; short circuit suspected. 12 fire engines battled blaze as safety violations probed.</p>
+        <div class="item-meta" title="Bangladesh: End Retaliation Against Garment Worker Organizing">1 independent source &middot; Plant Incidents &amp; Force Majeure &middot; +1 related thread &middot; <a class="ref-link" href="#th-a3951ad4">full story</a></div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="exposure" title="Count of today's stories, not a measure of how large any disruption is">
+    <h2>Where today's stories hit</h2>
+    <div class="exp-row"><span class="exp-label">By sector</span><span class="chip">Cross-sector <b>14</b></span><span class="chip">Energy <b>12</b></span><span class="chip">Logistics <b>11</b></span><span class="chip">Semis &amp; electronics <b>11</b></span><span class="chip">Food &amp; ag <b>6</b></span><span class="chip">Minerals &amp; metals <b>6</b></span><span class="chip">Pharma &amp; medical <b>6</b></span><span class="chip">Defense <b>4</b></span><span class="chip">Automotive <b>3</b></span><span class="chip">Chemicals <b>3</b></span></div><div class="exp-row"><span class="exp-label">By region</span><span class="chip">South Asia <b>17</b></span><span class="chip">Europe <b>14</b></span><span class="chip">Global <b>12</b></span><span class="chip">Middle East &amp; N. Africa <b>10</b></span><span class="chip">East Asia <b>8</b></span><span class="chip">North America <b>6</b></span><span class="chip">Latin America <b>4</b></span><span class="chip">Oceania <b>2</b></span><span class="chip">Sub-Saharan Africa <b>2</b></span><span class="chip">Southeast Asia <b>1</b></span></div>
+  </section>
+
+
+  <section class="topic" id="SC01">
+    <h2>Shipping Chokepoints &amp; Maritime Disruption <span class="count">10 stories</span></h2>
+    <p class="narrative">Iran&#x27;s Revolutionary Guards said two tankers &quot;were engulfed in flames and explosions after colliding with naval mines&quot; in the Strait of Hormuz. The headline, carried by six outlets, says five tankers were hit. Separately, one report says Iran has expanded attacks on commercial shipping beyond Hormuz, threatening a workaround that has kept Gulf oil exports moving. Another reports two Indian sailors missing and three injured after a UAE-flagged dhow came under fire near Khasab, Oman. Bloomberg reports US officials asked shipowners and traders to send more tankers through Hormuz. Elsewhere, Russia says it struck three cargo ships near Odesa, Türkiye is pushing a Black Sea security proposal, and Suez container transits are reported nearly back to pre-Houthi-attack levels.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">10 stories</span></summary>
+      
+    <div class="story-cluster" id="th-1f2dc72b" data-score="76.1">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.channelnewsasia.com/world/iran-five-tankers-hit-strait-hormuz-6713441" target="_blank" rel="noopener">Iran says five tankers hit naval mines in Strait of Hormuz</a>
+      <div class="item-meta">CNA &middot; 2026-12-13T16:17:21Z</div>
+      <p class="item-desc">Iran&#x27;s Revolutionary Guards said two tankers &quot;were engulfed in flames and explosions after colliding with naval mines.&quot;</p>
+      <p class="item-extra">DUBAI: Five tankers have struck naval mines and caught fire in theStrait of Hormuzsince the early hours of Sunday (Dec 13), Iran&#x27;s Revolutionary Guards navy said in two separate statements, adding th…</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+8 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/" target="_blank" rel="noopener">Iran Says Five Tankers Hit Naval Mines In Strait Of Hormuz</a>
+      <div class="item-meta">gcaptain.com &middot; 2026-12-13T16:07:20Z</div>
+      <p class="item-desc">DUBAI, Dec 13 (Reuters) - Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran&#x27;s Revolutionary Guards navy said in two separate statements, adding that the incidents occurred despite US military ai…</p>
+      <p class="item-extra">DUBAI, Dec 13 (Reuters) – Five tankers have struck naval mines and caught fire in the Strait of Hormuz since the early hours of Sunday, Iran’s Revolutionary Guards navy said in two separate statement…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html" target="_blank" rel="noopener">Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz</a>
+      <div class="item-meta">CNBC &middot; 2026-12-13T13:40:54Z</div>
+      <p class="item-desc">Iran&#x27;s Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.</p>
+      <p class="item-extra">A drone view shows a fuel vessel docked at the Baniyas oil terminal in Baniyas, Syria, Oct. 12, 2026. 
+Three oil tankers struck naval mines and caught fire in the Strait of Hormuz, Iran&#x27;s Islamic Re…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.business-standard.com/world-news/us-iran-trade-claims-over-five-vessels-hitting-naval-mines-in-hormuz-126121400039_1.html" target="_blank" rel="noopener">US, Iran trade claims over five vessels hitting naval mines in Hormuz</a>
+      <div class="item-meta">Business Standard &middot; 2026-12-14T02:22:17Z</div>
+      <p class="item-desc">In a fact-check posted on X, US CENTCOM pushed back against the Iranian assertions, stressing that no vessels have been struck by mines inside recognised traffic lanes</p>
+      <p class="item-extra">US Central Command (CENTCOM) has rejected a claim by Iran&#x27;s Islamic Revolutionary Guard Corps (IRGC) that five commercial vessels struck naval mines in the Strait of Hormuz on Sunday, calling the all…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.israelnationalnews.com/news/438561" target="_blank" rel="noopener">US military rejects Iranian claim of Hormuz mine strikes</a>
+      <div class="item-meta">Israelnationalnews.com &middot; 2026-12-13T19:49:37Z</div>
+      <p class="item-desc">US Central Command says Strait of Hormuz’s main shipping routes remain clear after Iran’s IRGC claims five commercial vessels struck naval mines.</p>
+      <p class="item-extra">The US Central Command (CENTCOM) on Sunday rejected a claim by Iran’s Islamic Revolutionary Guard Corps that five commercial vessels struck naval mines while passing through international shipping la…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/world/middle-east/5-tankers-hit-naval-mines-catch-fire-in-strait-of-hormuz-claim-irans-irgc/articleshow/136708130.cms" target="_blank" rel="noopener">5 tankers hit naval mines, catch fire in Strait of Hormuz, claim Iran&#x27;s IRGC</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-13T18:25:33Z</div>
+      <p class="item-desc">Iran’s IRGC navy says five tankers have struck naval mines and caught fire in the Strait of Hormuz since Sunday, despite US aircraft escorting some ships. Tehran says the vessels used unauthorised routes and warned of action against ships ignoring maritime in…</p>
+      <p class="item-extra">Five tankers have beenstruck naval mines and caught fire in the Strait of Hormuz since early Sunday, claimed Iran&#x27;s Islamic Revolutionary Guard Corps (IRGC) navy.In two separate statements, the IRGC …</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://slashdot.org/firehose.pl?op=view&amp;id=187057790" target="_blank" rel="noopener">Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC</a>
+      <div class="item-meta">Slashdot.org &middot; 2026-12-13T16:12:31Z</div>
+      <p class="item-desc">Iran claims three oil tankers hit mines and caught fire in the Strait of HormuzCNBC Iran war live: More tankers hit mines; Houthi drone downed near RiyadhAl Jazeera Live - IRGC says five tankers hit mines as Iran’s energy crisis deepensIran International Iran…</p>
+      <p class="item-extra">A committee is a life form with six or more legs and no brain.
+-- Lazarus Long, &quot;Time Enough For Love&quot;</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/6f50193ef077d325" target="_blank" rel="noopener">Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-13T13:45:13Z</div>
+      <p class="item-desc">Three oil tankers struck naval mines and caught fire in the Strait of Hormuz, Iran&#x27;s Islamic Revolutionary Guard Corps Navy said Sunday, adding that the U.S. military lost another drone.
+The IRGC Navy said in a statement published by Iran&#x27;s Sepah News agency …</p>
+      
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/121b3adcd8cc2dd8" target="_blank" rel="noopener">IRGC: Three tankers caught fire after hitting mines in Hormuz</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-13T10:08:35Z</div>
+      <p class="item-desc">Iran&#x27;s Islamic Revolutionary Guard Corps (IRGC) Navy reported on Sunday that three oil tankers exploded and caught fire after colliding with naval mines in the Strait of Hormuz. In a statement carried...</p>
+      
+    </article>
+    </details>
+      
+      <div class="contradiction-box">
+        <div class="contradiction-label">Sources disagree &middot; Outcome</div>
+        <p class="contradiction-summary">Iran&#x27;s IRGC says tankers struck naval mines and caught fire in the Strait of Hormuz, while US CENTCOM says no vessels were struck by mines in recognised traffic lanes and the main routes are clear.</p>
+        <ul class="contradiction-sources"><li><a href="https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/" target="_blank" rel="noopener">gcaptain.com</a>: IRGC navy says five tankers struck naval mines and caught fire in Hormuz since early Sunday</li>
+<li><a href="https://www.israelnationalnews.com/news/438561" target="_blank" rel="noopener">Israelnationalnews.com</a>: US Central Command rejects the claim and says Hormuz&#x27;s main shipping routes remain clear</li></ul>
+      </div>
+    </div>
+
+    <div class="story-cluster" id="th-8f8771b2" data-score="51.1">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/" target="_blank" rel="noopener">Russia Says It Struck Three Cargo Ships Near Ukraine’s Odesa</a>
+      <div class="item-meta">gcaptain.com &middot; 2026-12-13T16:28:15Z</div>
+      <p class="item-desc">Dec 13 (Reuters) - Russia&#x27;s Defence Ministry said on Sunday that its forces had struck three cargo ships around the Black Sea port of Odesa, as well as Ukrainian energy and industrial facilities, in overnight drone attacks.</p>
+      <p class="item-extra">Dec 13 (Reuters) – Russia’s Defence Ministry said on Sunday that its forces had struck three cargo ships around the Black Sea port of Odesa, as well as Ukrainian energy and industrial facilities, in …</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-7c0acbd8" data-score="47.7">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://gcaptain.com/a-shark-in-the-panama-canal-shows-the-threat-of-salty-waters-to-the-trade-hub/" target="_blank" rel="noopener">A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub</a>
+      <div class="item-meta">gCaptain &middot; 2026-12-14T16:43:21Z</div>
+      <p class="item-desc">It was still dark when Jose Quintero started pulling in his catch at an artificial lake that forms part of the Panama Canal, when all of a sudden something big started yanking hard on his gill net.</p>
+      
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-45fab165" data-score="46.1">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.outlookindia.com/international/oman-ship-attack-uae-flagged-dhow-msv-emirates-5-indian-sailors-missing-khasab" target="_blank" rel="noopener">Oman Ship Attack: Two Indian Sailors Missing After UAE-Flagged Dhow MSV Emirates 5 Comes Under Fire</a>
+      <div class="item-meta">Outlook &middot; </div>
+      <p class="item-desc">Two Indian sailors remain missing and three were injured after a UAE-flagged dhow carrying 11 Indian crew members reportedly came under attack near Khasab, Oman</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-efb2575c" data-score="44.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/world/middle-east/iran-expands-attacks-beyond-hormuz-gulf-oil-lifeline-under-threat-report/articleshow/136696384.cms" target="_blank" rel="noopener">Iran expands attacks beyond Hormuz; Gulf oil lifeline under threat: Report</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-13T08:10:58Z</div>
+      <p class="item-desc">Iran has expanded its attacks on commercial shipping beyond the Strait of Hormuz, threatening a workaround that has helped keep Gulf oil exports moving</p>
+      
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-c925dcba" data-score="42.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/" target="_blank" rel="noopener">Global trade chases AI demand with Suez transits nearing normal</a>
+      <div class="item-meta">The Japan Times &middot; 2026-12-14T04:05:00Z</div>
+      <p class="item-desc">Container shipping traffic in the Suez Canal has nearly returned to levels seen before Houthi attacks in late 2023.</p>
+      <p class="item-extra">Global merchandise trade, which started 2026 with a weak outlook, is ending the year smashing records and straining freight networks that typically throttle back during the holiday season.
+The World…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-5a5529d2" data-score="41.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.hurriyetdailynews.com/fidan-urges-russia-ukraine-to-back-turkiyes-black-sea-proposal-230497" target="_blank" rel="noopener">Fidan urges Russia, Ukraine to back Türkiye’s Black Sea proposal</a>
+      <div class="item-meta">Hurriyet Daily News &middot; 2026-12-13T11:48:00Z</div>
+      <p class="item-desc">Türkiye hopes Russia and Ukraine will agree to its proposal aimed at ensuring security in the Black Sea, Foreign Minister Hakan Fidan said Dec. 12, as attacks on maritime targets raise concerns over regional security and commercial shipping.</p>
+      <p class="item-extra">ANKARA
+Türkiye hopes Russia and Ukraine will agree to its proposal aimed at ensuring security in the Black Sea, Foreign Minister Hakan Fidan said Dec. 12, as attacks on maritime targets raise concer…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-7649f24d" data-score="36.0">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/" target="_blank" rel="noopener">US Wants More Oil Tankers Through Strait Of Hormuz</a>
+      <div class="item-meta">gcaptain.com &middot; 2026-12-13T01:32:28Z</div>
+      <p class="item-desc">By Ari Natter and Kailey Leinz Dec 12, 2026, 2:06 PM (Bloomberg) –US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting...</p>
+      <p class="item-extra">By Ari Natter and Kailey Leinz
+Dec 12, 2026, 2:06 PM (Bloomberg) –US officials asked shipowners and commodity traders to send more tankers through the Strait of Hormuz during a meeting in London abo…</p>
+    </article>
+      
+      
+    </div>
+    <details class="more">
+      <summary>Show 2 more stories</summary>
+      
+    <div class="story-cluster" id="th-90256068" data-score="34.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://weekendpost.co.bw/the-freight-bill-arrives-long-after-the-ship-has-passed/" target="_blank" rel="noopener">The freight bill arrives long after the ship has passed</a>
+      <div class="item-meta">Weekend Post <span class="moved-tag">reassigned from Food, Fertilizer &amp; Agricultural Supply</span>&middot; </div>
+      <p class="item-desc">By December, oil exports from the Gulf had largely recovered. At the market stalls and farms described in a new humanitarian report, the relief was harder to see. Shipping through the Strait of Hormuz remained far below prewar levels. Refined fuel and cooking gas shipments were still running at about half their previous volume. Phosphate fertilizer cost more than it had before the war. The result was a lagging shock: higher costs already lodged in... The post The freight bill arrives long after the ship has passed appeared first on Weekend Post.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-eb7e995b" data-score="29.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/98beec1e67963ec0" target="_blank" rel="noopener">UK: Tanker on fire after projectile strike near Oman</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-14T03:27:26Z</div>
+      <p class="item-desc">The United Kingdom Maritime Trade Operations (UKMTO) stated that a tanker caught fire in the Strait of Hormuz after being hit by an &quot;unknown projectile&quot; 11 nautical miles northeast of Limah, Oman.The ...</p>
+      
+    </article>
+      
+      
+    </div>
+    </details>
+    </details>
+  </section>
+
+  <section class="topic" id="SC02">
+    <h2>Disasters Hitting Production &amp; Logistics <span class="count">0 stories</span></h2>
+    
+    <p class="empty">No signal today. <span class="empty-detail">13 articles retrieved; 10 filtered out as not relevant; 3 moved to a better-fitting topic.</span></p>
+  </section>
+
+  <section class="topic" id="SC11">
+    <h2>Cyberattacks on Logistics &amp; Manufacturing <span class="badge badge-tripwire">tripwire</span><span class="count">3 stories</span></h2>
+    <p class="narrative">Woolworths&#x27; cyberattack is reportedly continuing to disrupt its supply chain days before Christmas, and several Australian state governments have activated emergency measures. Pick n Pay also reportedly suffered a cyberattack. An Asia-Pacific roundup says cyberattacks have halted production at LG Energy Solution, among other disruptions.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">3 stories</span></summary>
+      
+    <div class="story-cluster" id="th-442246b7" data-score="45.3">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.dailymail.com/news/article-16365991/woolworths-cyberattack-christmas-supply-shortages-emergency-measures.html" target="_blank" rel="noopener">Emergency measures activated as the Woolworths cyber-attack continues to cause chaos for supply chains days out from Christmas</a>
+      <div class="item-meta">Dailymail.com &middot; 2026-12-13T13:13:32Z</div>
+      <p class="item-desc">Several state governments have stepped in after Woolworths admitted its supply chain was suffering in the lead-up to Christmas.</p>
+      <p class="item-extra">State governments have enacted emergency measures as experts warn the Christmas grocery rush will coincide with supply disruptions.
+The NSW and Queensland governments have lifted curfews on supply d…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-b6c485b5" data-score="41.1">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://techcabal.com/2026/12/14/%F0%9F%91%A8%F0%9F%8F%BF%F0%9F%9A%80techcabal-daily-the-good-the-bold-and-the-builders/" target="_blank" rel="noopener">👨🏿‍🚀TechCabal Daily – The good, the bold, and the Builders</a>
+      <div class="item-meta">Techcabal &middot; </div>
+      <p class="item-desc">Morocco&#x27;s Attijariwafa Bank to enter Ghana || Pick n Pay suffers cyberattack || Bamboo discloses account breach || Absa and TerraPay expand cross-border payments</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-b50bb380" data-score="34.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/8d1cf673832ec890" target="_blank" rel="noopener">From disrupted checkouts to canceled IPOs, why Asia-Pacific is bearing the brunt of AI-driven cyberattacks</a>
+      <div class="item-meta">Biztoc.com <span class="moved-tag">reassigned from Plant Incidents &amp; Force Majeure</span>&middot; 2026-12-13T22:16:38Z</div>
+      <p class="item-desc">Companies across Asia-Pacific are battling a wave of cyberattacks that have hit factories, killed an IPO, and taken services offline. Cyberattacks, or attempts to stop cyberattacks, have halted production at battery maker LG Energy Solution, scrapped Japan’s …</p>
+      
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC03">
+    <h2>Ports, Rail &amp; Trucking Disruption <span class="count">2 stories</span></h2>
+    <p class="narrative">The Panama Canal Authority has prequalified the terminal arms of the three largest container carriers to bid on two transshipment terminals worth $2.6 billion, which shuts out US bidders, per FreightWaves. FreightWaves also reports tender rejections back at two-year highs, with dry van and reefer spot rates accelerating into year-end.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">2 stories</span></summary>
+      
+    <div class="story-cluster" id="th-32182e0c" data-score="44.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan" target="_blank" rel="noopener">US shut out of Panama Canal’s $2.6B container terminals plan</a>
+      <div class="item-meta">FreightWaves <span class="moved-tag">reassigned from Shipping Chokepoints &amp; Maritime Disruption</span>&middot; 2026-12-14T14:43:23Z</div>
+      <p class="item-desc">The Panama Canal Authority has prequalified the terminal arms of the three largest container carrier to bid on two container transshipment terminals worth $2.6 billion. The post US shut out of Panama Canal’s $2.6B container terminals plan appeared first on FreightWaves .</p>
+      
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-bd7a772a" data-score="38.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.freightwaves.com/news/spot-rates-exploding-what-shippers-need-to-know" target="_blank" rel="noopener">Spot Rates Exploding: What Shippers Need to Know</a>
+      <div class="item-meta">Freightwaves &middot; </div>
+      <p class="item-desc">Tender rejections are bouncing back to two-year highs, signalling a major shift in freight market conditions. Get the full market update on spot rates, tender volumes, and capacity trends impacting supply chains right now. Show: FW Today Spot rates for dry van and reefer freight are accelerating heading into the final weeks of the year, […] The post Spot Rates Exploding: What Shippers Need to Know appeared first on FreightWaves.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC04">
+    <h2>Sanctions, Export Controls &amp; Entity Listings <span class="count">7 stories</span></h2>
+    <p class="narrative">The EU trade chief plans a US trip to lobby against a congressional bid to extend US China chip restrictions to European companies. Separately, the US will reportedly require licenses for exports of certain quantum computing equipment and advanced semiconductor technologies to all countries. Coverage also says US scrutiny has extended to third-country data centers and remote GPU access, and that export controls are widening compliance duties beyond immediate customers. An opinion column discusses a US probe into Megaspeed over alleged diversion of Nvidia chips to China. Li Auto says it will double down on in-house chip R&amp;D amid the US curbs.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">7 stories</span></summary>
+      
+    <div class="story-cluster" id="th-044a5e79" data-score="58.7">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.politico.eu/article/eu-trade-chief-plans-us-trip-to-lobby-against-chip-export-curbs/" target="_blank" rel="noopener">EU trade chief plans US trip to lobby against chip export curbs</a>
+      <div class="item-meta">Politico Europe &middot; </div>
+      <p class="item-desc">Brussels is making a last-ditch push to stop a congressional bid to extend Washington’s China chip restrictions to European companies.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+2 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/world/us/no-backing-down-on-chip-curbs-us-trade-chief-says-wont-bow-to-chinas-threats/articleshow/136712817.cms" target="_blank" rel="noopener">No backing down on chip curbs: US trade chief says won&#x27;t bow to China&#x27;s threats</a>
+      <div class="item-meta">The Times of India <span class="moved-tag">reassigned from Semiconductors &amp; Electronics</span>&middot; 2026-12-14T00:54:18Z</div>
+      <p class="item-desc">The United States says it will not back down from tightening restrictions on advanced semiconductor exports to China despite the risk of retaliation from</p>
+      
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AdYY5jCHZFi8Hqu_irU9kYVfYlzNh0iHmq4GAve8oRHTXl1YMjktDdtbvPuDLgzEB2RiUqfV2LsVv3l5H094kXCuNyy_C1baWpKd" target="_blank" rel="noopener">Trump trade chief denies administration went soft on chips to maintain China truce - Politico</a>
+      <div class="item-meta">Google News &middot; 2026-12-13T17:43:00Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;Trump trade chief denies administration went soft on chips to maintain China truce  Politico
+&lt;/li&gt;&lt;li&gt;Greer waves off concern about China retaliation with export controls  The Hill
+&lt;/li&gt;&lt;li&gt;US Won’t Bow to China Threats Over Chip Curbs, Trade Chief …</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-ebc880a7" data-score="47.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.manilatimes.net/2026/12/15/opinion/columns/sex-scandal-in-the-battle-for-microchips/2489854" target="_blank" rel="noopener">Sex scandal in the battle for microchips</a>
+      <div class="item-meta">The Manila Times <span class="moved-tag">reassigned from Critical Minerals &amp; Rare Earths</span>&middot; </div>
+      <p class="item-desc">THE US’ giant Nvidia company is the backbone of America’s juggernaut microchip industry. With the advent of a highly interconnected world increasingly powered by artificial intelligence (AI), today’s advanced microchips are becoming what petroleum was in the 20th century. Whoever controls such strategic assets gains enormous geopolitical and economic influence across continents. On Dec. 10, 2026, Nvidia CEO Jensen Huang faced congressional inquiry when he admitted to having had an extramarital affair with Alice Huang, a former executive of the Singapore-based Megaspeed, whom some US officials suspected of having links to Chinese intelligence. US authorities are investigating Megaspeed over allegations that it diverted Nvidia Blackwell AI chips to China. During the Biden administration, Washington imposed restrictions on exporting advanced US-designed microchips to China for strategic and national security reasons. Yet no less than US President Donald Trump pressured the Nvidia board of directors to reinstate Jensen Huang back as CEO since America’s advantage to China in terms of access to advanced microchips and AI technology could be hampered by his absence in Nvidia. The board relented, and despite protests by US Democratic party senators, Jensen Huang reassumed the helm of Nvidia. This brings to mind the US recruitment of Nazi German scientists during the Cold War to achieve technological supremacy over the Soviet Union despite their war crimes. In December 2026, the Center for Technology and Statecraft estimated that 38 percent of China’s installed AI computing capacity had been illegally smuggled from the US. Despite China’s efforts toward technology self-reliance, its advanced AI computing continues to be partly dependent on the American-designed microchips and the global semiconductor supply chain. It is important to understand that China’s People’s Liberation Army steals American-developed AI hardware and software for its military modernization and cognitive warfare. China also requires advanced AI capabilities to improve the coordination and operational effectiveness of its navy, army, maritime militia and space force. How is the Nvidia sex scandal and battle for microchips relevant to Philippine national security? The competition for advanced microchips cannot be separated from the strategic geographic importance of the Philippines in this raging battle between superpowers. Nvidia is primarily a semiconductor design firm, while manufacturing depends on companies such as the Taiwan Semiconductor Manufacturing Co. (TSMC) and Samsung for chip fabrication, alongside other supply-chain partners for assembly and advanced packaging. Taiwan produces 90 percent of the world’s leading-edge microchips, essential to advanced technology devices, renewable energy facilities, and even missile weapons systems. Taiwan and the Philippines share common security interests as pillars of the &quot;First Island Chain,&quot; which lies between China’s coastal waters and the wider Pacific Ocean. For China, the control of the South China Sea is interconnected with its access to the Western Pacific, maritime military operations and potential contingencies involving Taiwan. For the United States, ensuring freedom of navigation in the South China Sea and protecting Taiwan&#x27;s semiconductor supply chain are essential to its national security. The Nvidia sex scandal is merely the surface of this intensifying competition for advanced microchips between the United States and China. To some extent, people like Jensen would always be collateral damage. Underneath it is the strategic importance of the Philippines and Asean as emerging battlegrounds for accessing these technologies. Both superpowers are leveraging technological investments, export regulations, data centers and commercial ties to pressure Asean members. The Philippines, however, has strategic value because of its proximity to Taiwan and its potential hosting of the US-led Pax Silica initiative. In April 2026, the Philippines signed in with the US’ plan to establish a semiconductor processing and production hub in 1,618 hectares of New Clark City, Pampanga. This points to the Philippines as an emerging alternative to Taiwan in the advanced microchip production in the world. The technological competition between the two superpowers has dragged the Philippines into the equation due to its own built-in capacities, human capital and strategic location. On one hand, the Philippines could take advantage of this competition by upgrading its own semiconductor industry, strengthening its AI-enabled surveillance and military capabilities, and generating economic opportunities through jobs and investment. Meanwhile, China’s counter-response to the Philippines might even pose greater threats to our national security. And the microchip war would further intensify in the competition for critical minerals and next-generation military capabilities. Our national leaders must look at the competition for microchips as an opportunity to transform the nation into a middle-income power by 2040. But we need first to make Filipinos appreciate what lies at stake in this geopolitical chess game. Yet their focus is being diverted by petty politics, corruption, bureaucratic red tape and continued underdevelopment. Unfortunately, we can’t wait for a leadership change in 2028.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-39d60c9b" data-score="47.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.hurriyetdailynews.com/us-tightens-export-controls-on-quantum-and-chip-technology-230479" target="_blank" rel="noopener">US tightens export controls on quantum and chip technology</a>
+      <div class="item-meta">Hurriyet Daily News &middot; 2026-12-13T07:17:02Z</div>
+      <p class="item-desc">The United States will require licenses for exports of certain quantum computing equipment and advanced semiconductor technologies to all countries, citing concerns over their potential military use.</p>
+      <p class="item-extra">WASHINGTON
+(AFP Photo)
+The United States will require licenses for exports of certain quantum computing equipment and advanced semiconductor technologies to all countries, citing concerns over thei…</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://it.slashdot.org/story/26/12/13/2239233/amid-encryption-fears-america-announces-new-export-restrictions-on-quantum-related-tech" target="_blank" rel="noopener">Amid Encryption Fears, America Announces New Export Restrictions on Quantum-Related Tech</a>
+      <div class="item-meta">Slashdot.org &middot; 2026-12-13T22:42:00Z</div>
+      <p class="item-desc">America is implementing &quot;a worldwide export licensing requirement on certain critical quantum and semiconductor commodities,&quot; reports Reuters, citing a Federal Register notice posted Friday.
+
+Reuters calls it a sign that the U.S. government feels &quot;increasing …</p>
+      <p class="item-extra">The Fine Print: The following comments are owned by whoever posted them. We are not responsible for them in any way.</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-4a0376b5" data-score="40.1">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.digitimes.com/news/a20261214PD204/china-chips-development-equipment-gpu-manufacturing.html" target="_blank" rel="noopener">Eight years of US chip curbs push China toward self-reliance as quantum computing emerges as next frontier</a>
+      <div class="item-meta">Digitimes <span class="moved-tag">reassigned from Semiconductors &amp; Electronics</span>&middot; 2026-12-14T01:33:39Z</div>
+      <p class="item-desc">After more than eight years of restrictions targeting China&#x27;s semiconductor and AI development, the US has recently extended its regulatory scrutiny to third-country data centers and remote GPU access.</p>
+      <p class="item-extra">Keep me signed in
+Some subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-f3593479" data-score="37.7">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.scmr.com/article/nvidia-trade-compliance-export-controls" target="_blank" rel="noopener">Nvidia and the trade compliance dilemma</a>
+      <div class="item-meta">Supply Chain Management Review &middot; </div>
+      <p class="item-desc">Rosemary Coates examines how evolving U.S. export controls on advanced AI chips are expanding trade compliance responsibilities and forcing supply chain professionals to look beyond their immediate customers.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-be682f0d" data-score="33.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.cubaheadlines.com/articles/348107" target="_blank" rel="noopener">New Regulations on Cash Remittances in Cuba: What Changes Come into Effect Today?</a>
+      <div class="item-meta">Cubaheadlines &middot; </div>
+      <p class="item-desc">As of Monday, December 14, Cuba has implemented two significant resolutions from the Central Bank of Cuba (BCC), allowing cash rem...</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-9a5ed5e8" data-score="22.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/f618e4761268e84b" target="_blank" rel="noopener">China’s Li Auto doubles down on in-house chip R&amp;D as US curbs exports</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-14T00:05:08Z</div>
+      <p class="item-desc">Chinese electric vehicle (EV) maker Li Auto has vowed to double down on investing in in-house self-driving chips, aiming for greater supply chain independence for its global expansion amid tightening US export controls.
+After officially launching its self-des…</p>
+      
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC05">
+    <h2>Tariffs &amp; Trade Policy <span class="count">15 stories <span class="count-linked">+1 linked</span></span></h2>
+    <p class="narrative">Trump says the US and India are &quot;very close&quot; to a trade deal, though talks are unfinished (5 outlets). India and Canada announced a trade deal that leaves the US as the only G7 country without one with India. The US trade chief said Vietnam will cut tariffs on US industrial goods to zero. India cleared 1 million litres of Scotch whisky after a temporary tariff truce with the UK. A National Association of Manufacturers survey found 76.6% cite rising raw material costs as a top challenge, nearly all report higher freight rates (over half say up more than 10%), and the Iran war continues to raise input costs and cause sourcing difficulties. A Trump-Xi dinner in Florida is also set to address the tariff truce.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">16 stories</span></summary>
+      
+    <div class="story-cluster" id="th-23e9646f" data-score="64.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-india-nearing-trade-agreement-ahead-of-g20" target="_blank" rel="noopener">Trump says US and India are ‘very close’ to a trade deal</a>
+      <div class="item-meta">Bloomberg &middot; 2026-12-14T00:59:13Z</div>
+      <p class="item-desc">Donald Trump says the US and India are close to a trade deal, but negotiations remain unfinished as both sides work through outstanding issues.</p>
+      <p class="item-extra">President Donald Trump said the US and India are closer to a trade agreement, signaling progress in negotiations that have stretched on for more than a year.
+The president shared a rosy view of talk…</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+9 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://economictimes.indiatimes.com/news/short-videos/india-us-trade-deal-trump-drops-fresh-hint-says-agreement-is-getting-very-close/videoshow/136714702.cms" target="_blank" rel="noopener">India-US trade deal: Trump drops fresh hint, says agreement is &#x27;getting very close&#x27;</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-14T03:29:01Z</div>
+      <p class="item-desc">&lt;p&gt;US President Donald Trump has signalled progress in the much-awaited US-India trade deal, saying the two countries are &#x27;getting very close&#x27; to an agreement. Responding to questions from reporters about other trade deals beyond Vietnam and India, Trump said…</p>
+      
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.business-standard.com/world-news/us-india-getting-close-on-trade-deal-trump-as-pm-modi-arrives-for-g20-126121400063_1.html" target="_blank" rel="noopener">US, India getting close on trade deal: Trump as PM Modi arrives for G20</a>
+      <div class="item-meta">Business Standard &middot; 2026-12-14T02:03:11Z</div>
+      <p class="item-desc">US President Donald Trump has said the US was getting very close with India on the trade deal, as Prime Minister Narendra Modi arrived here to participate in the G20 Leaders&#x27; Meeting.
+&quot;We are getting very close with India,&quot; Trump told reporters here in respon…</p>
+      <p class="item-extra">Prime Minister Narendra Modi is participating in the G20 Leaders&#x27; Summit here on Monday, which will focus on affordable finance, access to technology and food and energy security amid growing expecta…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/business/india-business/trump-says-us-india-getting-very-close-to-trade-deal-ahead-of-bilateral-with-pm-modi-in-miami/articleshow/136713292.cms" target="_blank" rel="noopener">Trump says US, India ‘getting very close’ to trade deal ahead of bilateral with PM Modi in Miami</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-14T01:47:24Z</div>
+      <p class="item-desc">NEW DELHI: US President Donald Trump on Monday said Washington and New Delhi were \&quot;getting very close\&quot; to a trade deal, as Prime Minister Narendra Modi</p>
+      
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/india/pm-modi-heads-to-us-for-g20-summit-from-trade-deal-to-donald-trump-meeting-whats-on-agenda/articleshow/136707594.cms" target="_blank" rel="noopener">PM Modi heads to US for G20 Summit: From trade deal to Donald Trump meeting - what&#x27;s on agenda</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-13T18:01:55Z</div>
+      <p class="item-desc">Modi will attend Miami&#x27;s G20 summit and meet President Donald Trump amid ongoing US-India trade negotiations. The governments may announce completion of trade talks, though negotiations could continue after the summit. Summit leaders will address economic gro…</p>
+      <p class="item-extra">Share your thoughts in the comments
+InsightfulAgreeDisagreeSkepticalConcerningPromisingWorth ReadingBig Development
+Be respectful · TOI community guidelines</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiiwJBVV95cUxQYkd6c2JUUmNrQ3pWbnNuLU45TFpKMURFZU1GSWNBcHRWWDF0ZEVZNzl1YnR0c0ZMWnRYbVlyeldjNEVTVW84Q2xTWl81NVpVRXQxM3Y0MGVWRDFQNWI5a0doYkNCa09mRnJGOE9XWU9rcEJQVk10OTNOWHlVS2NVWGdiLVEwbjZoSWpibDA0aFRQckx3QjlpYWFMTTlsVEVvLV82aURrN2dYWENzRUExYV85dEkzNWI0OVZxRmJ3aHZQQ2NpLWhsNFV1S08wVGp1eTY3eXYtS21NSnVOLU1lakFNa1RWdzRkRFdIblZOczFGTkdDczhRX3pBVExwYmF1Qk5fYmxVVTFwUzQ?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AdYY5jB19Xduf6ocRPmvzEIH31rCRj4lKNwnCnqJh0o07gGdFPP9eChkccuXAfApjoDIxIz2iYh9UECE6p83GmEIH_cITUZxRIL0" target="_blank" rel="noopener">US, India &#x27;getting very close&#x27; to trade deal, Trump says ahead of bilateral with PM Modi - The Times of India</a>
+      <div class="item-meta">Google News &middot; 2026-12-14T01:44:00Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;US, India &#x27;getting very close&#x27; to trade deal, Trump says ahead of bilateral with PM Modi  The Times of India
+&lt;/li&gt;&lt;li&gt;Canada Trade Pact In Bag, PM Modi Heads To Trump&#x27;s G20 Meet Amid India-US Deal Buzz  NDTV
+&lt;/li&gt;&lt;li&gt;PM Modi arrives in Miami for G20…</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMihwFBVV95cUxOdGY2ZHFuY0NTNFlQY1B6QklZMU9IQk9NRDZuSWo0NWVJUnNwSW5IUDZJSEtvdWZ6MGR5QmQ5NWRDaDdkVXo4U2VDQmZONjRibVVkUTZXZmgySTh6MkR5Sm1rRjNxbldPZ3lfT2lMT1pMTDVDZFFrbk5FaWNNYWdreWNON3I5VjTSAYwBQVVfeXFMUHpWTGlvSVE1WDNSX1pWNEstOEJnaUxGby1LSHJ4UVhYTFB1a3VxVW9vY2c4YmhKLUZDaG1IYmlVUjBGQzRDVmxwRTM4R2NQUkQ1MlRuTWVSMFBvdFBIX0gwZVFQTDIwYnVnM1M3NHcwaGdiV1l4THQ3bVlGaFlhM3BoSV9CTk91dzF6N3U?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AdYY5jDx3-fIqyTXdtGzKZMky9-8YssI3qr_Pdvz3Yvdx-u4x7q4a7gS71hH62SHHL3CWIlS2sJTNEX05fEB5KHL5pxZfZmF9X_k" target="_blank" rel="noopener">Senior US officials believe there is ‘good chance’ of trade deal with India - The Hill</a>
+      <div class="item-meta">Google News &middot; 2026-12-14T01:21:00Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;Senior US officials believe there is ‘good chance’ of trade deal with India  The Hill
+&lt;/li&gt;&lt;li&gt;Trump says India-U.S. deal is &#x27;very close&#x27; after Modi&#x27;s Canada, EU trade wins  CNBC
+&lt;/li&gt;&lt;li&gt;Trump says U.S. and India are very close to a trade deal at G…</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMivAFBVV95cUxNNV9ySERpcXIteWNMaFpjcGFHM0N6aGRxUXptZTFKdTVTV25pcEMwVDFqRU5oY0FwNUJ1VjJhOThwNXlxZ1hiVzBtYV9heUI3UGN3Yl9pMTN4WDMwbzBSQi1hVUkzR1BQWE5rdXV3MGFTeDFPMUhoOEswSy1aNENCLXZuUmNHOFhlMlhkZXkxZnBLTUJiY09sN3BmaHRQQ21EZ1pUTC1zdHJLUWROS0hkcHh4dkZwZE1mSjdNU9IBwwFBVV95cUxQcmZGYjZpMFNfaGpHRmlvaVNteE5aZlpZZ1A2c050TVBRbThPRlNPSDdGcXdVMTZvNk5wWGFsM1lRenN6M29MbmJEWWhhNlVZR3JESzNRbHE5eXFLSFhFVTFmTFVtb0JIYm84SGNuM1gzZFNOOThxaHhLX1ZNTFVNeFVHajBXUHAyOTNnM2RZQTZQQzlhbVhQRHBNcUd4X0VTRld0VWE5TjZ3S0I4QkUzYUhtY2Rpb0xGcS1JRDJybC1pdDA?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AdYY5jB4Rj-S__F4_sQJZByhbvdPUCyXoqyuogEu6KXj-gtLc96_BB4IScg42ShgPVrOmJWknl2s2GE9K9dg4bPpZmh8EZwVLRQ3" target="_blank" rel="noopener">Getting very close with India: Donald Trump on trade deal - The Hindu</a>
+      <div class="item-meta">Google News &middot; 2026-12-14T01:13:58Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;Getting very close with India: Donald Trump on trade deal  The Hindu
+&lt;/li&gt;&lt;li&gt;What Trump Said On India Trade Deal Ahead Of Meet With PM Modi At G20  NDTV
+&lt;/li&gt;&lt;li&gt;Modi four-nation tour LIVE: PM begins G20 engagements, holds meetings with global coun…</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.indiatvnews.com/news/world/india-us-trade-deal-live-updates-india-signs-historic-bilateral-trade-deal-in-presence-of-modi-trump-1061861" target="_blank" rel="noopener">India-US Trade Deal LIVE: PM Modi arrives at Trump&#x27;s Doral resort ahead of G20 summit</a>
+      <div class="item-meta">India Tv <span class="moved-tag">reassigned from Critical Minerals &amp; Rare Earths</span>&middot; </div>
+      <p class="item-desc">India and the United States are set to sign a Bilateral Trade Deal in presence of PM Narendra Modi and US President Donald Trump in Miami. The proposed signing is expected to take place at 3:30 PM (local time) in Miami, as Prime Minister Narendra Modi and US President Donald Trump are expected to meet at 2 am (IST) on Tuesday at the Trump National Doral golf resort in Miami.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/d4650d13959df2d7" target="_blank" rel="noopener">Trump: US getting very close to India trade deal</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-14T00:05:21Z</div>
+      <p class="item-desc">United States President Donald Trump said the US is &quot;getting very close&quot; to a trade deal with India, telling reporters as he arrived in Miami for the Group of 20 (G20) summit that the gathering will b...</p>
+      
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-a1e8c500" data-score="55.3">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.supplychaindive.com/news/manufacturers-q4-outlook-improves-but-cost-pressures-remain/876803/" target="_blank" rel="noopener">Manufacturers’ Q4 outlook improves, but cost pressures remain</a>
+      <div class="item-meta">Supply Chain Dive <span class="moved-tag">reassigned from Ports, Rail &amp; Trucking Disruption</span>&middot; </div>
+      <p class="item-desc">Dive Brief: Although manufacturers continued to be optimistic about the overall business climate in the fourth quarter of 2026, growth expectations compared to Q3 were mixed and cost pressures remain widespread, according to the National Association of Manufacturers’ latest outlook survey. For the third consecutive quarter, about 76.6% of surveyed respondents said that rising raw material costs were their top business challenge, followed by rising insurance and healthcare costs at 69.7% and trade policy uncertainty at 65.7%. Almost three quarters of respondents said they were directly or indirectly affected by additional tariffs on United States-Mexico-Canada Agreement-compliant goods. Almost all of those manufacturers said the impacts were negative. Dive Insight: The survey comes amidst a resurgence in American manufacturing this year, driven in significant part by artificial intelligence and industrial policies such as the CHIPS and Science Act, according to the consulting firm Jefferies. Still, Jefferies noted significant headwinds, including higher costs linked to the Iran war, power bottlenecks and labor shortages. Despite these challenges, manufacturers responding to NAM’s outlook survey were optimistic overall. Manufacturing sentiment remained at a more than four-year high, with 82.3% of respondents feeling somewhat positive or very positive about their company’s outlook. Respondents predicted 4.3% growth in sales, 2.1% growth in full-time employment and 2.4% growth in capital investments over the next 12 months. However, they cited concerns similar to those raised in the Jefferies report, previous NAM quarterly surveys and the Institute for Supply Management’s latest Purchasing Managers’ Index report. For example, of those negatively impacted by tariffs, 52.1% reported reduced competitiveness in global markets, and 35.9% cited reduced or delayed investments in U.S. operations. Just over half reported tariff costs exceeding $1 million, while nearly a third reported costs exceeding $10 million. “These findings reinforce the need for targeted trade policies that support domestic manufacturing investment, including NAM’s U.S. Manufacturing Investment Accelerator Program, which would give manufacturers access to the equipment they need to expand,” NAM said in a statement. Other major findings from the survey: About 77% said addressing trade policy uncertainty should be the top priority of the next Congress. Controlling healthcare costs and improving the regulatory environment were also high on the list. By contrast, only about 24% chose ensuring a policy environment that promotes artificial intelligence. The Iran war continues to raise input costs, cause sourcing difficulties and disrupt supply chains. One-third of respondents said these challenges have gotten worse since the third quarter, and more than half said they haven’t improved. Nearly all manufacturers responding to the survey said they are facing higher freight rates, with more than half saying rates have increased by more than 10%. Sixty-one percent of respondents said they used a staffing agency or third-party recruiter in the past 12 months to fill open positions. Many of these were for core production workers such as operators, assemblers and packagers. However, slightly more than half of respondents used staffing agencies and third-party recruiters to hire for skilled production roles like technicians, welders and machinists.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-eb244e3c" data-score="52.5">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.thehindubusinessline.com/news/india-clears-1-million-litres-of-scotch-whisky-shipments-after-tariff-truce-with-uk/article71812599.ece" target="_blank" rel="noopener">India clears 1 million litres of Scotch whisky shipments after tariff truce with UK</a>
+      <div class="item-meta">BusinessLine &middot; 2026-12-14T00:26:50Z</div>
+      <p class="item-desc">India releases 1 million litres of Scotch whisky after a temporary tariff deal with the UK, as both sides seek a permanent resolution to the trade dispute.</p>
+      <p class="item-extra">Scotch whisky shipments of
+around 1 million litres have been released in the last two days
+by India following a temporary solution to a trade dispute,
+British Prime Minister Andy Burnham said on S…</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+2 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://nextbigwhat.com/india-releases-1-million-litres-of-scotch-whisky-amid-tariff-resolution/" target="_blank" rel="noopener">India releases 1 million litres of Scotch whisky amid tariff resolution</a>
+      <div class="item-meta">Nextbigwhat.com &middot; 2026-12-14T03:57:19Z</div>
+      <p class="item-desc">India has released 1 million litres of Scotch whisky after agreeing to lower tariffs amid a trade dispute with the UK.
+The post India releases 1 million litres of Scotch whisky amid tariff resolution appeared first on NextBigWhat.</p>
+      
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMizwFBVV95cUxNc0VtLVF0aDlMTGdHenU3cUtBczRRUmpYOE9hbm5KQzlnUXVBUm5vUnNYVkN0N2dodnBHRDBGZ2I4N21GXzU3dVdGVFN5OXhXYlZjQlNZYmctZktZZS14Ujk1RjJSR1Q4NkF4ajRJMF85SmYzQzk5ZWVNMWp5elpGQkFoSjUwTVM1b0Z1T3piM2o5b0JGLS1RR3RZWDJ5VzBSRUlMQkJnNkpOZVp4N3NpV0JYWklYU3VMc1FGYzBXekJBX0JVQTJyaF80MHZnNlE?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AdYY5jAhQBdi6dDNdecWxgzn4k6ORWa0Y88s93Z9HO24Sxa7A5qnm8Rb3sjCuHJwRDFI9y1kMg6OTUj_5uPOFQ0OJykmmeFkP6QF" target="_blank" rel="noopener">UK says around 1 million litres of Scotch whisky released after India tariff dispute - Reuters</a>
+      <div class="item-meta">Google News &middot; 2026-12-13T17:34:47Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;UK says around 1 million litres of Scotch whisky released after India tariff dispute  Reuters
+&lt;/li&gt;&lt;li&gt;$6 Royal Stag whisky outsells every Scotch. It&#x27;s now caught in India-UK tariff dispute  ETHospitalityWorld
+&lt;/li&gt;&lt;li&gt;India and Britain Are in a Sta…</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-141deb20" data-score="51.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.channelnewsasia.com/world/vietnam-cut-tariffs-us-industrial-goods-zero-6713496" target="_blank" rel="noopener">Vietnam to cut tariffs on US industrial goods to zero, US trade chief says</a>
+      <div class="item-meta">CNA &middot; 2026-12-13T17:11:31Z</div>
+      <p class="item-desc">US Trade Representative Jamieson Greer provided the first details about the trade agreement, saying it would create a &quot;great new market for the United States&quot;.</p>
+      <p class="item-extra">DORAL, Florida: Vietnam will cut tariffs on all US industrial goods to zero and remove duties on almost all agricultural goods as part of a trade agreement to be signed by the two countries at the G2…</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi9AFBVV95cUxPbTFYeFZwMklwc09nTUlsMU5OWUJwRnNZZ1N3SFE2QTI2U0o4T2RCMGdzN0F6dkVnSkE5U0FDejhvLVhmcTYzVzZWY3M2a01JOW5YM01PckNuYWlReUs0eXd5WU9Cb1hTRFdaSVpKRm9wekVGdmtmeGtOY09wRDIzdmJKLVpMNHVQLV9tUDZSZXFLTk1SQy1fWFJVaVJaLXdlQWJ4NzhTT0lWNk9JdkpvMUtsME5DTmFaY1JMak9kUmRSLVR3WGNjemNzaFdJUzlHX3NyenNlXzJoN0pyOUZiVVgteUtiUG5BNG1XWnZyc0RwaW9a0gH6AUFVX3lxTE9OZkhPR3RXWkNZOE1HYW9haTd1bV9rNm9qOVFoODdhNTRIemdtTlRQQmFqdnkwbFhWcnF6UVJGUE4wSHU1WkNQVzdBRC1YRGUyVTJpRHQ0MzROUFU1SUNLdFRGRXhEc3F2ZG1idmRsUDVPMkVrX0NXaVVMcTMxSm91T2tkUHktSnlSRmE5RDREOUxITlc1dFNxUUM4SGQxeVJuWUQzLUZGdXlxVWlxTVVyeDNtN1dFUTQ3dDV2SG5qZzRvWV84bGRqT0c4N1hVTy1LQml3OEZxQWRPOHhCX0N6VVZTQktKX25nQV80T1JRNDh2a0J1VUZObVE?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AXlot9wIv" target="_blank" rel="noopener">Has Trump gained leverage in India trade talks after Vietnam&#x27;s zero tariffs offer? - India Today</a>
+      <div class="item-meta">Google News &middot; 2026-12-13T23:29:23Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;Has Trump gained leverage in India trade talks after Vietnam&#x27;s zero tariffs offer?  India Today
+&lt;/li&gt;&lt;li&gt;&#x27;I&#x27;m not involved&#x27;: Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light  Yahoo Finance
+&lt;/li&gt;&lt;li&gt;…</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-98b3cdfb" data-score="51.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/business/india-business/india-canada-seal-trade-deal-us-is-now-lone-g7-holdout/articleshow/136710328.cms" target="_blank" rel="noopener">India, Canada seal trade deal, US is now lone G7 holdout</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-13T21:59:27Z</div>
+      <p class="item-desc">NEW DELHI: India Sunday announced a trade deal with Canada, expanding its FTA footprint to North America and leaving the US as the only G7 country with</p>
+      
+    </article>
+      
+    <details class="other-sources">
+      <summary>+5 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/business/india-business/india-gets-duty-relief-via-tariff-quotas-for-steel/articleshow/136710243.cms" target="_blank" rel="noopener">India gets duty relief via tariff quotas for steel</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-13T21:38:53Z</div>
+      <p class="item-desc">NEW DELHI: Indian steelmakers can hope to grab a bigger share of the Canadian market, with the CEPA announced early Sunday providing for the elimination</p>
+      
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.business-standard.com/economy/news/india-to-get-better-access-to-canadian-potash-under-trade-pact-goyal-126121300087_1.html" target="_blank" rel="noopener">India to get better access to Canadian potash under trade pact: Goyal</a>
+      <div class="item-meta">Business Standard <span class="moved-tag">reassigned from Disasters Hitting Production &amp; Logistics</span>&middot; 2026-12-13T02:19:16Z</div>
+      <p class="item-desc">India&#x27;s access to potash, a key fertiliser, from Canada will improve significantly under the trade pact, with Commerce and Industry Minister Piyush Goyal saying the agreement will help establish Canada as a trusted and reliable source of the key agricultural …</p>
+      
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AdYY5jA56JagCGxT_QIeL69vrxrz10Ujba86_Bm9gs_6UeuHn7rFNoJqmltisgKDMwN_IPWja-Iw4LMKXcRO0H3yWpxqtEUJphhn" target="_blank" rel="noopener">Canada and India reach trade deal to eliminate almost all tariffs - The Washington Post</a>
+      <div class="item-meta">Google News &middot; 2026-12-13T21:25:21Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;Canada and India reach trade deal to eliminate almost all tariffs  The Washington Post
+&lt;/li&gt;&lt;li&gt;Canada, India clinch trade deal with farm tariff concessions, investment pledges  Reuters
+&lt;/li&gt;&lt;li&gt;Canada and India will cut or eliminate most bilateral …</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjRvZE0tV2dPZUE0Nm0wZWlaX2ZfZEoyQ2xCNEJFWUg0Q1hEU3dKUHBiMG9NN3lNdVowaWc4UHEwWXMzMGpyY3RXUkJHMkF1VDhwNWxMZUd5UTlNcE9EYmlLSHlBYjg1NTdhaGZKcXd1MVViekV4TllxSDBMbjRSdnlyYWZlM0tyNXlESHd4VTdyVHRRYzJyME5CQmhnVHJrMEdvZUt0TzVEZFFIbUo5Rm55bWM?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AdYY5jAs2N3ggySmkcnhniursn4RO-8MEQwuGhxwR17gTv09P3Gec_TKaaNoKStkEKUzeKaw24z20ubWrxrKj4LaWnQoo2X5DaNi" target="_blank" rel="noopener">Trade deal and Toronto rally seen as a double-barrelled win for Modi in India - The Globe and Mail</a>
+      <div class="item-meta">Google News &middot; 2026-12-13T20:27:05Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;Trade deal and Toronto rally seen as a double-barrelled win for Modi in India  The Globe and Mail
+&lt;/li&gt;&lt;li&gt;Carney says Canada has concluded free trade negotiations with India as PM Modi visits  CBC
+&lt;/li&gt;&lt;li&gt;Canada, India sign agreement to streamline…</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/176760ef6a4794f0" target="_blank" rel="noopener">India and Canada finalize trade deal</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-13T22:32:09Z</div>
+      <p class="item-desc">In a dramatic diplomatic reset, India and Canada concluded talks on a comprehensive trade deal Saturday to diversify economic ties and reduce their reliance on the US amid escalating trade tensions with Washington.
+Canadian Prime Minister Mark Carney said the…</p>
+      
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-a5729fb9" data-score="48.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions" target="_blank" rel="noopener">India and Canada strike landmark trade deal after years of tensions</a>
+      <div class="item-meta">Al Jazeera English &middot; 2026-12-13T16:55:58Z</div>
+      <p class="item-desc">India and Canada have finalised a landmark deal, aiming to double bilateral trade by 2030.</p>
+      
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-5ca84515" data-score="44.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://theloadstar.com/oceanx-watch-pifs-global-ports-florida-truce-saas-is-cooked/" target="_blank" rel="noopener">OceanX: Watch PIF’s Global Ports &amp; Logistics; Florida truce; SaaS is cooked</a>
+      <div class="item-meta">The Loadstar &middot; 2026-12-14T12:00:00Z</div>
+      <p class="item-desc">Greetings from Germany! I am on a little road trip in the south of the country, catching up with some industry people and others. At first glance, it seems automotive remains tough but quite some data centre-related US-bound airfreight grabs the attention. On the global stage, it seems there will be a Tuesday dinner in Florida where the US President Trump is hosting Chinese President Xi and the truce on the tariff ... The post OceanX: Watch PIF’s Global Ports &amp; Logistics; Florida truce; SaaS is cooked appeared first on The Loadstar .</p>
+      
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-2a652588" data-score="39.5">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.yahoo.com/news/politics/articles/trump-xi-prepare-meet-again-050620786.html" target="_blank" rel="noopener">Nvidia and trade issues overshadow Trump&#x27;s upcoming dinner with Xi</a>
+      <div class="item-meta">Yahoo Entertainment <span class="moved-tag">reassigned from Critical Minerals &amp; Rare Earths</span>&middot; 2026-12-13T05:06:20Z</div>
+      <p class="item-desc">DORAL, Fla. (AP) — Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months — a frequency both leaders point to as evidence of their commitment to finding a measure of stability in the complicated U.S.…</p>
+      <p class="item-extra">DORAL, Fla. (AP) Presidents Donald Trump and Xi Jinping are set to hold their fourth face-to-face meeting in less than seven months a frequency both leaders point to as evidence of their commitment t…</p>
+    </article>
+      
+      
+    </div>
+    <details class="more">
+      <summary>Show 7 more stories</summary>
+      
+    <div class="story-cluster" id="th-6d14a705" data-score="37.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://newsable.asianetnews.com/business/india-us-trade-deal-could-boost-rupee-and-economic-growth-outlook-articleshow-e4w1o8n" target="_blank" rel="noopener">India-US Trade Deal Could Boost Rupee and Economic Growth Outlook</a>
+      <div class="item-meta">Asianet Newsable <span class="moved-tag">reassigned from Ports, Rail &amp; Trucking Disruption</span>&middot; </div>
+      <p class="item-desc">A potential India-US trade pact could serve as a structural boost for the Indian rupee and the nation&#x27;s economic outlook, aiding stability and capital inflows amidst intensifying global supply chain shifts and deglobalization.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.lokmattimes.com/business/india-us-trade-deal-to-complete-jigsaw-puzzle-of-global-market-access-and-boost-rupee-kotak-neo-a001-w01/" target="_blank" rel="noopener">India-US trade deal to complete jigsaw puzzle of global market access and boost rupee: Kotak Neo</a>
+      <div class="item-meta">Lokmat Times <span class="moved-tag">reassigned from Ports, Rail &amp; Trucking Disruption</span>&middot; </div>
+      <p class="item-desc">India-US trade deal to complete jigsaw puzzle of global market access and boost rupee: Kotak Neo - An anticipated bilateral trade agreement between India and the United States will act as a decisive structural catalyst for ... - Latest News. Find Breaking Headlines, Current and Latest business news at Lokmattimes.com</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-56571469" data-score="36.0">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.business-standard.com/budget/news/medtech-mncs-seek-lower-import-duties-ahead-of-union-budget-2027-28-126121300761_1.html" target="_blank" rel="noopener">Medtech MNCs seek lower import duties ahead of Union Budget 2027-28</a>
+      <div class="item-meta">Business Standard &middot; 2026-12-13T18:19:09Z</div>
+      <p class="item-desc">Domestic manufacturers argue that lowering duties on finished imported devices could hurt local manufacturing</p>
+      <p class="item-extra">The medical device industry is divided over import duties ahead of the Union Budget 2027-28, with multinational companies seeking lower tariffs and domestic manufacturers warning that such a move cou…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-bfaa32a2" data-score="35.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/business/india-business/piyush-goyal-accompanies-pm-modi-to-us-amid-possibility-of-trade-deal-announcement-at-g20-sidelines-report/articleshow/136706846.cms" target="_blank" rel="noopener">Piyush Goyal accompanies PM Modi to US amid possibility of trade deal announcement at G20 sidelines: Report</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-13T17:32:41Z</div>
+      <p class="item-desc">Piyush Goyal is accompanying Narendra Modi to Miami, where India and the United States could announce progress on trade. Negotiations launched in March 2025 and have focused on completing the first phase of an agreement. Modi will address G20 sessions on grow…</p>
+      <p class="item-extra">Commerce and industry minister Piyush Goyal is accompanying Prime Minister Narendra Modi on his three-day visit to the US, with the two countries possibly announcing substantial completion of their l…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-a151012d" data-score="33.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://thenightly.com.au/politics/world/the-new-york-times-economic-tension-between-us-and-its-allies-hangs-over-g20-c-23298295" target="_blank" rel="noopener">THE NEW YORK TIMES: Economic tension between US and its allies hangs over G20</a>
+      <div class="item-meta">The Nightly <span class="moved-tag">reassigned from Critical Minerals &amp; Rare Earths</span>&middot; </div>
+      <p class="item-desc">The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-4cb8d1c4" data-score="31.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.outlookindia.com/international/why-china-summoned-gm-over-us-auto-bill-explained" target="_blank" rel="noopener">Why Has China Summoned GM And Other Automakers Over A US Bill?</a>
+      <div class="item-meta">Outlook <span class="moved-tag">reassigned from Disasters Hitting Production &amp; Logistics</span>&middot; </div>
+      <p class="item-desc">China has summoned GM and other US automakers over a US bill targeting Chinese vehicles, with connected-car technology and security concerns at its centre</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-5357ff4f" data-score="30.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiygFBVV95cUxNTDlXWVNSUy1QMGZJN1VVSW44bzNvekpRUF9SMUFOTjZIWWZsY2hfTE9seUZHbEJaVVZtMXdUNTlvYU11WGtlcHpuSEZkQUotUjgyWVF4UDV5MXJYM2Nfd0VNaGhmeU5zMnkxRkpCZWNYbUR0X2Y0bVVITU13Z1Q0bk51N3BZaENud0JrQXR1S3JIMmdfUmtjcnV5d0xfeUhkazhjaE1icUdxMWtPLUJvZGxYTEh2d0F2ZF9lYkdtLTRHR1NaV3VYbzJn?oc%3D5&amp;gl=FR&amp;hl=en-US&amp;cm=2&amp;pc=n&amp;src=1&amp;escs=AdYY5jAMA_6Mhwj4tn9jRuBDW5s-mPoOc4N0wVG9uA5zlNp6kw7KKNCjJpgkJhZbLrzjQwKQ5AxgKqkbDogm5FHnUzC9IdzVWL6W" target="_blank" rel="noopener">‘Outstanding’ issues on auto, steel, aluminum lower expectations for Canada-U.S. trade deal at G20 - CTV News</a>
+      <div class="item-meta">Google News &middot; 2026-12-13T18:52:51Z</div>
+      <p class="item-desc">&lt;ol&gt;&lt;li&gt;‘Outstanding’ issues on auto, steel, aluminum lower expectations for Canada-U.S. trade deal at G20  CTV News
+&lt;/li&gt;&lt;li&gt;Carney arrives in Miami today for Trump’s G20 summit to push for AI safety  CTV News
+&lt;/li&gt;&lt;li&gt;Canada, U.S. unlikely to sign trade d…</p>
+      <p class="item-extra">We use cookies
+and data, including IP addresses, to
+&lt;ul&gt;&lt;li&gt;Deliver and maintain Google services&lt;/li&gt;&lt;li&gt;Track outages and protect against spam, fraud, and abuse&lt;/li&gt;&lt;li&gt;Measure audience engagement…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-e1260fdb" data-score="18.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/82b138580ec17a28" target="_blank" rel="noopener">UBS stays bullish on Costco as tariff refunds cut members&#x27; prices</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-13T17:53:59Z</div>
+      <p class="item-desc">Every retailer says it wants to give customers a better deal. Costco is one of the few that has a written promise about how fast.
+The warehouse giant says it strives to be “the first to lower prices and the last to raise them,” CEO Ron Vachris told analysts o…</p>
+      
+    </article>
+      
+      
+    </div>
+    </details>
+    <div class="refs"><div class="refs-label">Also reported here &mdash; full story elsewhere</div>
+    <div class="story-ref">
+      <a class="item-title" href="https://etedge-insights.com/featured-insights/geopolitics-and-strategy/india-canada-cepa-how-the-trade-pact-could-reshape-market-access-investment-and-industry/" target="_blank" rel="noopener">India-Canada CEPA: How the trade pact could reshape market access, investment and industry</a>
+      <div class="item-meta">Et Edge Insights - The New Paradigm Of Business In &middot; part of a larger story under
+        <a class="ref-link" href="#th-61bb5ff8">Critical Minerals &amp; Rare Earths</a>: India-Canada CEPA opens avenues for wider cooperation in critical minerals</div>
+    </div></div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC06">
+    <h2>Critical Minerals &amp; Rare Earths <span class="count">5 stories</span></h2>
+    <p class="narrative">Ahead of the Trump-Xi dinner in Miami, officials are reportedly downplaying expectations of major policy outcomes on trade truces, rare earths and AI supply chains. A US firms&#x27; survey reports that access to Chinese rare earths has improved modestly but licensing reviews remain a bottleneck a year after Beijing promised easing. The India-Canada trade pact could help India secure critical mineral supplies and stakes in Canadian assets. Chinese fertilizer makers are reportedly converting phosphogypsum into sulphuric acid, cutting their purchases and squeezing copper smelters&#x27; revenue. OceanaGold announced a rare earth elements recovery agreement at Haile.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">5 stories</span></summary>
+      
+    <div class="story-cluster" id="th-021610f2" data-score="52.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.digitimes.com/news/a20261214VL205/donald-trump-xi-jinping-beijing-policy.html" target="_blank" rel="noopener">Trump-Xi Miami Summit: high stakes for trade truces, rare earths, and AI supply chains</a>
+      <div class="item-meta">Digitimes &middot; 2026-12-14T03:59:59Z</div>
+      <p class="item-desc">Ahead of the small bilateral dinner between US President Donald Trump and Chinese President Xi Jinping on Tuesday at Trump National Doral Miami – their fourth face-to-face meeting of 2026 – officials on both sides are downplaying expectations of major policy …</p>
+      <p class="item-extra">Keep me signed in
+Some subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the…</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/68fb061002722aae" target="_blank" rel="noopener">Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-13T22:47:39Z</div>
+      <p class="item-desc">Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.</p>
+      
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-61bb5ff8" data-score="44.3">
+      <div class="thread-flags"><span class="flag-also">also under: Tariffs &amp; Trade Policy</span></div>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.business-standard.com/economy/news/india-canada-cepa-opens-avenues-for-wider-cooperation-in-critical-minerals-126121300642_1.html" target="_blank" rel="noopener">India-Canada CEPA opens avenues for wider cooperation in critical minerals</a>
+      <div class="item-meta">Business Standard &middot; 2026-12-13T13:05:19Z</div>
+      <p class="item-desc">Beyond securing raw material supplies, the trade pact could help India acquire stakes in Canadian mineral assets, access exploration financing and build processing capabilities</p>
+      
+    </article>
+      
+    <details class="other-sources">
+      <summary>+2 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.business-standard.com/industry/news/india-canada-cepa-to-boost-minerals-tech-access-exports-industry-126121300375_1.html" target="_blank" rel="noopener">India-Canada CEPA to boost minerals, tech access, exports: Industry</a>
+      <div class="item-meta">Business Standard &middot; 2026-12-13T09:19:21Z</div>
+      <p class="item-desc">Indian industry exporters and experts on Sunday welcomed the conclusion of negotiations for the India-Canada Comprehensive Economic Partnership Agreement, saying the pact goes beyond market access for goods and services to strengthen access to raw materials, …</p>
+      
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://etedge-insights.com/featured-insights/geopolitics-and-strategy/india-canada-cepa-how-the-trade-pact-could-reshape-market-access-investment-and-industry/" target="_blank" rel="noopener">India-Canada CEPA: How the trade pact could reshape market access, investment and industry</a>
+      <div class="item-meta">Et Edge Insights - The New Paradigm Of Business In <span class="moved-tag">reassigned from Pharmaceutical &amp; Medical Supply</span>&middot; </div>
+      <p class="item-desc">With negotiations concluded, the proposed agreement outlines wider tariff concessions, new opportunities for services and professionals, and safeguards for sensitive domestic sectors. Negotiations on the India-Canada Comprehensive Economic Partnership Agreement (CEPA) concluded on 12 December 2026, setting the stage for a broader economic relationship between the two countries. According to a data sheet released by […] The post India-Canada CEPA: How the trade pact could reshape market access, investment and industry first appeared on ET Edge Insights.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-b908550b" data-score="39.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://aap.com.au/aapreleases/cision20261214ae19546/" target="_blank" rel="noopener">OceanaGold Announces Rare Earth Elements Recovery Agreement and Strong November Production at Haile | AAP</a>
+      <div class="item-meta">Australian Associated Press <span class="moved-tag">reassigned from Defense Industrial Base</span>&middot; </div>
+      <p class="item-desc"></p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.prnewswire.com/apac/news-releases/oceanagold-announces-rare-earth-elements-recovery-agreement-and-strong-november-production-at-haile-302966345.html" target="_blank" rel="noopener">OceanaGold Announces Rare Earth Elements Recovery Agreement and Strong November Production at Haile</a>
+      <div class="item-meta">Pr Newswire Apac <span class="moved-tag">reassigned from Defense Industrial Base</span>&middot; </div>
+      <p class="item-desc">VANCOUVER, BC, Dec. 14, 2026 /PRNewswire/ -- OceanaGold Corporation (TSX: OGC) (NYSE: OGC) (&quot;OceanaGold&quot; or the &quot;Company&quot;) is pleased to announce that its Haile Gold Mine (&quot;Haile&quot;) in South Carolina has entered into an agreement (the &quot;Agreement&quot;) with Mission Critical Materials (&quot;MCM&quot;), a...</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-944922a0" data-score="31.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.naturalnews.com/2026-12-14-china-fertilizer-move-into-sulphuric-acid-production.html" target="_blank" rel="noopener">China’s Fertilizer Firms Move Into Sulphuric Acid Production, Squeezing Copper Smelters’ Revenue</a>
+      <div class="item-meta">Naturalnews <span class="moved-tag">reassigned from Food, Fertilizer &amp; Agricultural Supply</span>&middot; </div>
+      <p class="item-desc">(NaturalNews) Chinese fertilizer manufacturers are converting phosphogypsum waste into sulphuric acid, reducing their purchases of the chemical and undercutting a b...</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-817ae3f6" data-score="25.3">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/4b007e23b0355411" target="_blank" rel="noopener">China rare-earth access improves, licensing still a bottleneck: US firms</a>
+      <div class="item-meta">Biztoc.com <span class="moved-tag">reassigned from Sanctions, Export Controls &amp; Entity Listings</span>&middot; 2026-12-14T02:56:18Z</div>
+      <p class="item-desc">NEW YORK -- American access to Chinese rare earths and critical minerals has improved modestly, but delays in licensing reviews persist a year after Beijing promised to ease export restrictions on the materials crucial for advanced manufacturing.
+Survey relea…</p>
+      
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC07">
+    <h2>Semiconductors &amp; Electronics <span class="count">6 stories</span></h2>
+    <p class="narrative">A global memory-chip shortage is prompting India&#x27;s MeitY to let makers replace RAM and flash memory in certified CCTV cameras, while keeping restrictions on processors and cryptographic hardware. A weekly roundup reports Seagate HDDs sold out a year ahead, CXMT ramping HBM3E, and TSMC&#x27;s founder saying Arizona chips cost twice Taiwan&#x27;s. Micron is reporting amid an ongoing memory supply crunch, and KLA expects wafer-equipment spending above $200 billion in 2027, with supply constraints looming. NXP is guaranteeing 40% of financing for the VSMC Singapore fab, which is set to begin mass production in 2027.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">6 stories</span></summary>
+      
+    <div class="story-cluster" id="th-74e7f0a4" data-score="40.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.financialexpress.com/life/technology-chip-shortage-prompts-meity-to-ease-hardware-rules-for-certified-cctv-cameras-4409744/" target="_blank" rel="noopener">Chip shortage prompts MeitY to ease hardware rules for certified CCTV cameras</a>
+      <div class="item-meta">Financial Express , Read To Lead &middot; </div>
+      <p class="item-desc">The Ministry of Electronics and IT allows replacement of RAM and Flash memory in certified CCTV cameras amidst global shortages, while maintaining security restrictions on processors and cryptographic hardware.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-7ea28ce8" data-score="39.1">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.digitimes.com/news/a20261214VL201/nxp-fab-financing-joint-venture-production.html" target="_blank" rel="noopener">NXP guarantees 40% of Singapore fab financing</a>
+      <div class="item-meta">Digitimes &middot; 2026-12-14T01:50:00Z</div>
+      <p class="item-desc">NXP Semiconductors has agreed to guarantee 40% of VisionPower Semiconductor Manufacturing Company&#x27;s (VSMC) payment obligations under financing for the Singapore joint venture as the facility prepares to begin mass production in 2027.</p>
+      <p class="item-extra">Keep me signed in
+Some subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-ff78bbf5" data-score="39.0">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.digitimes.com/news/a20261214VL200/weekly-news-roundup-nvidia-samsung-tsmc-competition.html" target="_blank" rel="noopener">Weekly news roundup: Weekly news roundup: Arizona chips cost twice Taiwan&#x27;s, CXMT ramps HBM3E, Seagate HDDs sold out a year ahead</a>
+      <div class="item-meta">Digitimes <span class="moved-tag">reassigned from Sanctions, Export Controls &amp; Entity Listings</span>&middot; 2026-12-14T01:19:36Z</div>
+      <p class="item-desc">This week’s coverage focused on intensifying semiconductor competition, supply constraints, and efforts to build resilient technology ecosystems. Nvidia described compliance concerns and blocked Supermicro deals, while TSMC’s founder quantified Arizona’s high…</p>
+      
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-715178be" data-score="38.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.digitimes.com/news/a20261212VL200/electronics-investment-manufacturing-hardware-materials.html" target="_blank" rel="noopener">India roundup: India&#x27;s semiconductor and electronics supply chains expand amid investment hurdles</a>
+      <div class="item-meta">Digitimes <span class="moved-tag">reassigned from Critical Minerals &amp; Rare Earths</span>&middot; 2026-12-13T23:27:34Z</div>
+      <p class="item-desc">India is pursuing domestic semiconductor materials, chip testing, rare earth magnets and AI hardware manufacturing, though import dependence, project uncertainties and regulatory challenges continue to complicate its supply chain ambitions.</p>
+      
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-908af212" data-score="14.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/59227808b52d6674" target="_blank" rel="noopener">Micron could bump Nvidia as the S&amp;P 500’s top profit grower this year. Its next big test is this week</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-13T15:49:59Z</div>
+      <p class="item-desc">Micron reports quarterly results on Thursday amid an ongoing memory-chip supply crunch.</p>
+      
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-bc4bb54d" data-score="13.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/a7f468ebd6eed168" target="_blank" rel="noopener">KLA Sees Chip Equipment Spending Topping $200 Billion in 2027, but Supply Constraints Loom</a>
+      <div class="item-meta">Biztoc.com &middot; 2026-12-13T10:55:25Z</div>
+      <p class="item-desc">Key Points
+- Interested in KLA Corporation? Here are five stocks we like better.
+- KLA expects semiconductor wafer-equipment spending to exceed $200 billion in 2027, with its own sales guidance implying about 25% growth in 2026 and sequential growth through 2…</p>
+      <p class="item-extra">Key Points- Interested in KLA Corporation? Here are five stocks we like better.- KLA expects semiconductor wafer-equipment spending to exceed $200 billion in 2027, with its own sales guidance implyin…</p>
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC08">
+    <h2>Energy &amp; Fuel Supply <span class="count">7 stories</span></h2>
+    <p class="narrative">QatarEnergy cut Petronet LNG&#x27;s 2027 contract volume by a third, citing damage to Qatar&#x27;s production facilities. Italy&#x27;s Edison expects two-thirds of its contracted 2027 cargoes. Edison has received no contracted cargo since March, when Iranian attacks on Ras Laffan halted Qatari LNG output, and Petronet was nearly 75 cargoes short by early November. Rabobank expects gas prices to peak this winter, with European storage below 60% and Asia competing for LNG, and easing later in 2027 as global LNG supply rises by 46 mtpa. Iraq says it will stay in OPEC while seeking a higher quota after Hormuz disruption cut its crude shipments, and Brent trades near $85 after a week of declines. Reports also cite attacks on two Colombian Arauca pipelines, a Russian strike leaving about 26,000 in Kherson without heating, and gas cut to a major Iranian mall.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">7 stories</span></summary>
+      
+    <div class="story-cluster" id="th-02a4ab58" data-score="64.9">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html" target="_blank" rel="noopener">QatarEnergy Cuts India&#x27;s Biggest LNG Contract by a Third for 2027</a>
+      <div class="item-meta">Oil Price &middot; </div>
+      <p class="item-desc">Petronet LNG, India&#x27;s largest gas importer, said in a stock exchange filing on Monday that QatarEnergy had cut its 2027 contract volume by a third, citing damage to Qatar&#x27;s production facilities. Italy&#x27;s Edison also expects to receive two-thirds of its contracted cargoes next year, two people familiar with the talks told Reuters. Edison has received no contracted cargo since March, when Iranian attacks on Ras Laffan halted Qatar&#x27;s LNG production, and Petronet was nearly 75 cargoes short by early November. QatarEnergy has told some Asian and European…</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+5 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.thehindubusinessline.com/companies/qatar-energy-to-reduce-petronets-2027-lng-supply-by-one-third/article71815121.ece" target="_blank" rel="noopener">Qatar Energy to reduce Petronet’s 2027 LNG supply by one-third</a>
+      <div class="item-meta">The Hindu - Business Line <span class="moved-tag">reassigned from Plant Incidents &amp; Force Majeure</span>&middot; </div>
+      <p class="item-desc">Force Majeure persists due to Strait of Hormuz disruption; company seeks restoration of full volumes</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.livemint.com/news/india/qatarenergy-slash-lng-supplies-petronet-long-term-agreement-strait-of-hormuz-west-asia-war-11797257136843.html" target="_blank" rel="noopener">QatarEnergy to slash LNG supplies to Petronet by a third in 2027</a>
+      <div class="item-meta">Mint <span class="moved-tag">reassigned from Shipping Chokepoints &amp; Maritime Disruption</span>&middot; </div>
+      <p class="item-desc">Petronet has a long-term agreement to receive 7.5 million tonnes of liquefied natural gas (LNG) annually from QatarEnergy. Following the reduction by a third, the company would receive only 5 million tonnes of LNG in 2027.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.zawya.com/en/business/qatar-tells-some-asian-european-buyers-that-lng-flows-will-increase-in-2027-sources-say-2941720" target="_blank" rel="noopener">Qatar tells some Asian, European buyers that LNG flows will increase in 2027, sources say</a>
+      <div class="item-meta">Zawya &middot; </div>
+      <p class="item-desc">Edison expects QatarEnergy to deliver two-thirds of the cargoes due under its long-term contract at some point next year</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.thehindu.com/business/Industry/qatarenergy-to-cut-lng-supplies-to-petronet-by-a-third-in-2027/article71814231.ece" target="_blank" rel="noopener">QatarEnergy to cut LNG supplies to Petronet by a third in 2027</a>
+      <div class="item-meta">The Hindu <span class="moved-tag">reassigned from Plant Incidents &amp; Force Majeure</span>&middot; </div>
+      <p class="item-desc">QatarEnergy to cut Petronet LNG supplies by a third in 2027 due to West Asia hostilities, amid force majeure and ongoing supply shortfalls.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.aa.com.tr/en/economy/qatarenergy-to-cut-lng-supplies-to-india-s-petronet-by-a-third-in-2027/4158476" target="_blank" rel="noopener">QatarEnergy to cut LNG supplies to India’s Petronet by a third in 2027</a>
+      <div class="item-meta">Anadolu Agency <span class="moved-tag">reassigned from Plant Incidents &amp; Force Majeure</span>&middot; </div>
+      <p class="item-desc">Damage to production facilities expected to reduce annual deliveries by 2.5M tons as Middle East conflict disrupts energy supplies</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-1398425d" data-score="45.3">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/business/international-business/iraq-rules-out-quitting-opec-seeks-higher-oil-output-amid-war-hit-exports/articleshow/136707966.cms" target="_blank" rel="noopener">Iraq rules out quitting OPEC, seeks higher oil output amid war-hit exports</a>
+      <div class="item-meta">The Times of India <span class="moved-tag">reassigned from Shipping Chokepoints &amp; Maritime Disruption</span>&middot; 2026-12-13T18:18:32Z</div>
+      <p class="item-desc">Iraq says it will remain in OPEC while negotiating a higher quota to offset war-related export losses. Iran’s blockade disrupted Strait of Hormuz shipping, sharply reducing Iraqi crude shipments. Before the conflict, Iraq produced about four million barrels d…</p>
+      <p class="item-extra">Iraq has ruled out leaving the Organisation of the Petroleum Exporting Countries (OPEC), even as it seeks a higher production quota to offset the economic impact of the Middle East war, with disrupti…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-70411faf" data-score="43.5">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/business/international-business/crude-oil-price-today-brent-trades-near-85-per-barrel-whats-the-outlook/articleshow/136713257.cms" target="_blank" rel="noopener">Crude oil price today: Brent trades near $85 per barrel; what&#x27;s the outlook</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-14T01:46:58Z</div>
+      <p class="item-desc">Despite Monday’s modest uptick, oil remained under pressure as rising stockpiles and ample global supply clouded the market. Brent and WTI lost over 7% during the week, reaching August lows. Supply disruptions cut November output, but ING expects flows to rec…</p>
+      <p class="item-extra">Crude oil prices edged higher on Monday, with Brent trading at $85.27 per barrel, up $0.50 or 0.59%, while US benchmark West Texas Intermediate (WTI) rose $0.37 or 0.48% to $77.57 per barrel.However,…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-983b7b98" data-score="39.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.riotimesonline.com/colombia-oil-pipelines-attacked-arauca-cenit-emergency-plan/" target="_blank" rel="noopener">Colombia Oil Pipelines Hit in Arauca Attacks</a>
+      <div class="item-meta">The Rio Times &middot; </div>
+      <p class="item-desc">Cenit, the pipeline arm of Ecopetrol, activated its emergency plan after attacks on two Arauca pipelines; Cenit names no group and flows are unclear. The post Colombia Oil Pipelines Hit in Arauca Attacks appeared first on The Rio Times.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-8cb3f0cd" data-score="38.7">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.ukrinform.net/rubric-ato/4194832-russian-strike-on-kherson-chp-plant-leaves-around-26000-residents-without-heating.html" target="_blank" rel="noopener">Russian strike on Kherson CHP plant leaves around 26,000 residents without heating</a>
+      <div class="item-meta">Ukrinform <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">Around 26,000 people in Kherson have been left without central heating following Russian airstrikes on the city’s combined heat and power (CHP) plant.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-386caac2" data-score="37.5">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.freemalaysiatoday.com/category/business/2026/12/13/gas-supply-cut-to-iran-s-largest-shopping-mall-amid-shortages" target="_blank" rel="noopener">Gas supply cut to Iran’s largest shopping mall amid shortages</a>
+      <div class="item-meta">Free Malaysia Today &middot; 2026-12-13T10:01:18Z</div>
+      <p class="item-desc">The cut-off illustrates the energy pressures Iran faces after nine months of war with the US.</p>
+      <p class="item-extra">A required part of this site couldnt load. This may be due to a browser
+ extension, network issues, or browser settings. Please check your
+ connection, disable any ad blockers, or try using a diffe…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-8911ab15" data-score="32.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.fxstreet.com/news/natural-gas-winter-squeeze-to-persist-before-2027-easing-rabobank-202612141452" target="_blank" rel="noopener">Natural Gas: Winter squeeze to persist before 2027 easing - Rabobank</a>
+      <div class="item-meta">Fxstreet &middot; </div>
+      <p class="item-desc">Rabobank energy strategists Florence Schmit and Joe DeLaura expect Natural Gas prices to peak this winter before easing later in 2027 as additional LNG supply becomes available. The bank maintains its forecast as European storage below 60% and competition with Asia for LNG keep the market tight. Global LNG supply is expected to rise by 46 million tonnes per annum in 2027 despite constrained Qatari output.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC09">
+    <h2>Food, Fertilizer &amp; Agricultural Supply <span class="count">2 stories</span></h2>
+    <p class="narrative">Ukrainian farmers face a &quot;perfect storm&quot; next year, with grain prices collapsed and standing corn still unharvested (4 outlets). The USDA cut its Ukraine grain export forecast by 2.3 million tonnes as port disruptions drive up costs.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">2 stories</span></summary>
+      
+    <div class="story-cluster" id="th-a27fbc4d" data-score="51.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.dailysabah.com/business/economy/perfect-storm-awaits-ukrainian-farmers-next-year" target="_blank" rel="noopener">&#x27;Perfect storm&#x27; awaits Ukrainian farmers next year</a>
+      <div class="item-meta">Daily Sabah &middot; </div>
+      <p class="item-desc">Hryhoriy Tkachenko, a 59-year-old farmer in northern Ukraine, has no idea what to plant next spring. His corn is still standing in the fields, grain prices have collapsed below his...</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+3 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.straitstimes.com/world/europe/ukraines-farmers-face-perfect-storm-for-next-year" target="_blank" rel="noopener">Ukraine&#x27;s farmers face &#x27;perfect storm&#x27; for next year</a>
+      <div class="item-meta">Straitstimes &middot; </div>
+      <p class="item-desc">KYIV, Dec 14 - Hryhoriy Tkachenko, a 59-year-old farmer in northern Ukraine, has no idea what to plant next spring. His corn is still standing in the fields, grain prices have collapsed below his production costs, and the cash he needs to buy seed and fuel is locked up in crops he cannot sell.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.devdiscourse.com/article/international/4020739-insight-ukraines-farmers-face-perfect-storm-for-next-year" target="_blank" rel="noopener">INSIGHT-Ukraine&#x27;s farmers face &#x27;perfect storm&#x27; for next year</a>
+      <div class="item-meta">Devdiscourse &middot; </div>
+      <p class="item-desc">Hryhoriy Tkachenko a 59-year-old farmer in northern Ukraine has no idea what to plant next spring His corn is still standing in the fields grain prices have collapsed below his production costs and the cash he needs to buy seed and fuel is locked up in crops he cannot sell</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://tass.com/economy/2234759" target="_blank" rel="noopener">Ukraine’s farmers face &#x27;perfect storm&#x27; as Black Sea export disruptions deepen — Reuters</a>
+      <div class="item-meta">Russian News Agency Tass &middot; </div>
+      <p class="item-desc">With few outlets for their grain, farmers are running out of storage space and leaving some land unplanted</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-613e5ea9" data-score="37.7">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.intellinews.com/usda-cuts-ukraine-grain-export-forecast-by-2-3mn-tonnes-as-port-disruptions-drive-up-costs/" target="_blank" rel="noopener">USDA cuts Ukraine grain export forecast by 2.3mn tonnes as port disruptions drive up costs</a>
+      <div class="item-meta">Bne Intellinews &middot; </div>
+      <p class="item-desc">USDA cuts Ukraine grain export forecast by 2.3mn tonnes as port disruptions drive up costs</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC10">
+    <h2>Plant Incidents &amp; Force Majeure <span class="count">8 stories</span></h2>
+    <p class="narrative">A factory explosion in Serbia killed 11 and injured nearly 1,800; the cause is unknown and the organised crime prosecutor has taken over the investigation. Other incidents: a garment factory fire in Madhyamgram, India, killed a worker (short circuit suspected), and a nitric acid leak at a pharma plant in Chhatrapati Sambhajinagar killed five, with a closure notice issued and a probe panel planned. Drone strikes hit the Voronezhsintezkauchuk synthetic rubber plant in Russia, causing a fire, and Russia says it struck the Zaporizhstal steel works in Ukraine. The reporting does not state production or supply impacts.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">8 stories</span></summary>
+      
+    <div class="story-cluster" id="th-8edcb9e1" data-score="63.1">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.thejournal.ie/explosion-factory-serbia-mourning-7257005-Dec2026/" target="_blank" rel="noopener">Serbia begins three days&#x27; national mourning as factory explosion kills 11, injures nearly 1,800</a>
+      <div class="item-meta">TheJournal.ie &middot; 2026-12-13T07:16:34Z</div>
+      <p class="item-desc">The cause of the initial blast was not yet known and the prosecutor’s office for organised crime has taken over the investigation.</p>
+      <p class="item-extra">SERBIA BEGAN THREE days of national mourning on Sunday for the victims of massive blasts at an explosives factory near Belgrade that killed 11 people and injured nearly 1,800.
+The pre-dawn explosion…</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://jamaicainquirer.com/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on/" target="_blank" rel="noopener">Serbia blast is latest at a European arms factory: Whatâ€™s going on?Â</a>
+      <div class="item-meta">Jamaica Inquirer <span class="moved-tag">reassigned from Disasters Hitting Production &amp; Logistics</span>&middot; </div>
+      <p class="item-desc">Three days of national mourning are underway in Serbia after explosions tore through a weapons factory near the capital,...</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-a3951ad4" data-score="61.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://timesofindia.indiatimes.com/city/kolkata/worker-charred-to-death-in-garment-factory-fire/articleshow/136707637.cms" target="_blank" rel="noopener">Worker charred to death in garment factory fire</a>
+      <div class="item-meta">The Times of India &middot; 2026-12-13T17:51:53Z</div>
+      <p class="item-desc">Garment factory fire in Madhyamgram kills 36-year-old worker; short circuit suspected. 12 fire engines battled blaze as safety violations probed.</p>
+      <p class="item-extra">Kolkata: A 36-year-old worker was charred to death after a massive fire broke out at a garment factory on Badu Road in Madhyamgram on Sunday afternoon, triggering panic in the densely populated neigh…</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-9ae48de8" data-score="55.9">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.intellinews.com/drone-strike-sets-fire-to-industrial-plant-in-russias-voronezh/" target="_blank" rel="noopener">Drone strike sets fire to industrial plant in Russia&#x27;s Voronezh</a>
+      <div class="item-meta">Bne Intellinews <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">A fire broke out at an industrial plant in Russia’s Voronezh after a drone attack on December 13, regional Governor Aleksander Gusev said.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.devdiscourse.com/article/international/4020721-blaze-doused-after-drone-strike-at-industrial-plant-in-russias-voronezh-governor-says" target="_blank" rel="noopener">Blaze doused after drone strike at industrial plant in Russia&#x27;s Voronezh, governor says</a>
+      <div class="item-meta">Devdiscourse <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">A fire set off by a drone attack has been doused at an industrial plant in Russias southwestern city of Voronezh about 470 km 292 miles south of Moscow regional Governor Aleksander Gusev said on Monday</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-450b8772" data-score="51.4">
+      <div class="thread-flags"><span class="flag-also">also under: Defense Industrial Base</span></div>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.ukrinform.net/rubric-ato/4195092-ukraines-general-staff-confirms-strike-on-synthetic-rubber-plant-in-voronezh.html" target="_blank" rel="noopener">Ukraine&#x27;s General Staff confirms strike on synthetic rubber plant in Voronezh</a>
+      <div class="item-meta">Ukrinform <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">Ukraine&#x27;s Defense Forces have struck the Voronezhsintezkauchuk plant in Russia.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.pravda.com.ua/eng/news/2026/12/14/8067684/" target="_blank" rel="noopener">Ukrainian Special Operations Forces strike missile fuel component plant in Voronezh – video</a>
+      <div class="item-meta">Українська Правда <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">Ukraine&#x27;s Special Operations Forces have struck Voronezhsintezkauchuk in Voronezh, a major Russian synthetic rubber producer supplying materials used in solid rocket fuel manufacturing.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-a0d72c4b" data-score="48.3">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://kyivindependent.com/fire-erupts-at-russian-chemical-plant-in-voronezh-oblast-after-drone-strike-media-reports/" target="_blank" rel="noopener">Fire erupts at Russian chemical plant in Voronezh Oblast after drone strike, media reports</a>
+      <div class="item-meta">The Kyiv Independent <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">The Voronezhsintezkauchuk factory is linked to Russian defense production, including materials for components of military aircraft and propellant for ballistic missiles.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-5d83a5f1" data-score="45.8">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://indianexpress.com/article/cities/pune/deaths-due-to-nitric-acid-leak-closure-notice-pharma-plant-fir-lodged-11005589/" target="_blank" rel="noopener">Five deaths due to nitric acid leak: Closure notice issued to pharma plant, FIR lodged</a>
+      <div class="item-meta">The Indian Express <span class="moved-tag">reassigned from Pharmaceutical &amp; Medical Supply</span>&middot; </div>
+      <p class="item-desc">An FIR in this case was lodged at the MIDC Cidco police station in Chhatrapati Sambhajinagar city, within hours after the gas leak incident was reported.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-b29f8fb3" data-score="37.7">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://sputnikglobe.com/20261214/russian-armed-forces-strike-building-of-zaporozhye-iron-steel-works-plant---mod-1125244632.html" target="_blank" rel="noopener">Russian Armed Forces Strike Building of Zaporozhye Iron, Steel Works Plant - MoD</a>
+      <div class="item-meta">Sputnik News <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">MOSCOW (Sputnik) - The Russian armed forces carried out strikes on the building of the Zaporizhstal metallurgical plant, three power substations and a railway locomotive in Ukraine, the Russian Defense Ministry said on Monday.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-ff8949f4" data-score="33.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.theweek.in/wire-updates/national/2026/12/14/panel-to-be-formed-to-probe-gas-leak-at-chhatrapati-sambhajinagar-unit-says-samant.html" target="_blank" rel="noopener">Panel to be formed to probe gas leak at Chhatrapati Sambhajinagar unit says Samant</a>
+      <div class="item-meta">The Week <span class="moved-tag">reassigned from Pharmaceutical &amp; Medical Supply</span>&middot; </div>
+      <p class="item-desc">Chhatrapati Sambhajinagar, Dec 14 (PTI) A committee will be formed to inquire into the gas leak at a unit of</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC12">
+    <h2>Defense Industrial Base <span class="count">3 stories <span class="count-linked">+1 linked</span></span></h2>
+    <p class="narrative">Ukraine struck the Atlant-Aero plant in Taganrog, which makes Molniya drones, for a second time. One report on the destruction of Serbia&#x27;s Prva Iskra explosives plant says the acting defense minister has not ruled out sabotage. It describes a pattern of suspicious fires and explosions at European defense plants since mid-August, with at least two officially attributed to Russian intelligence. It warns the loss threatens to complicate Europe&#x27;s munitions replenishment. Defense startup Amca raised $960 million to re-engineer scarce Pentagon parts.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">4 stories</span></summary>
+      
+    <div class="story-cluster" id="th-636152ed" data-score="53.5">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.ukrinform.net/rubric-ato/4195105-ukrainian-forces-strike-taganrog-plant-producing-molniya-drones-for-second-time.html" target="_blank" rel="noopener">Ukrainian forces strike Taganrog plant producing Molniya drones for second time</a>
+      <div class="item-meta">Ukrinform <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">Ukraine&#x27;s Defense Forces struck the Atlant-Aero plant in Russia&#x27;s Taganrog overnight on December 14. The facility manufactures Molniya strike and reconnaissance drones.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://meduza.io/en/news/2026/12/14/ukrainian-drones-strike-russia-s-taganrog-again-sparking-warehouse-and-factory-fires-industrial-plant-catches-fire-in-voronezh" target="_blank" rel="noopener">Ukrainian drones strike Russia’s Taganrog again, sparking warehouse and factory fires. Industrial plant catches fire in Voronezh.</a>
+      <div class="item-meta">Meduza <span class="moved-tag">reassigned from Industrial Labor Actions</span>&middot; </div>
+      <p class="item-desc">Ukrainian drones attacked Russia’s Rostov region overnight on December 14. Air defense forces shot down more than 20 drones over Rostov-on-Don, Taganrog, Shakhty, Kamensk-Shakhtinsky, and five districts of the region, Rostov Governor Yuri Slyusar said.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-c2fbfc4b" data-score="42.3">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.zerohedge.com/geopolitical/spillover-rubio-warned-about-suspicious-fires-hit-eus-defense-plants" target="_blank" rel="noopener">Is This The &#x27;Spillover&#x27; Rubio Warned About? Suspicious Fires Hit EU&#x27;s Defense Plants</a>
+      <div class="item-meta">Zerohedge &middot; </div>
+      <p class="item-desc">Is This The &#x27;Spillover&#x27; Rubio Warned About? Suspicious Fires Hit EU&#x27;s Defense Plants The destruction of Serbia&#x27;s Prva Iskra-Namenska Proizvodnja weapons plant over the weekend, an incident in which acting Defense Minister Bratislav Gasic has yet to rule out &quot;sabotage,&quot; comes just ahead of Europe&#x27;s largest rearmament supercycle since the Cold War. The loss of a major producer of high-powered explosives threatens to complicate Europe&#x27;s rearmament supercycle to replenish depleted stockpiles of missiles and bombs following nearly five years of war in Ukraine. We outlined this in a report titled &quot;There Will Be Countless Problems&quot;: Serbia Convenes National Security Council After Blast Cripples Defense Industry. What&#x27;s particularly alarming is that the destruction of Serbia&#x27;s Prva Iskra explosives plant comes amid a growing number of suspicious fires, explosions, and foiled sabotage plots targeting Europe&#x27;s defense industrial base since mid-August. At least two of these incidents have been officially attributed to Russian intelligence services, while several others remain under investigation. On a map, these incidents reveal a geographic pattern spanning Eastern Europe, from the Baltics to the Balkans over the last four or so months. Circle back to Secretary of State Marco Rubio&#x27;s comments last week, warning that the Russia-Ukraine war may expand beyond the traditional boundaries of the conflict area: &quot;We are seeing signs that, in many ways, the threat of this metastasizing has grown over the last few weeks and months in a way that is alarming and that needs to be addressed.&quot; Tyler Durden Mon, 12/14/2026 - 08:50</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://biztoc.com/x/e09a8937a0840e03" target="_blank" rel="noopener">The destruction of a Serbian explosives plant leaves U.S. and European military supply chains more vulnerable as Russia’s hybrid warfare gets bolder</a>
+      <div class="item-meta">Biztoc.com <span class="moved-tag">reassigned from Plant Incidents &amp; Force Majeure</span>&middot; 2026-12-13T18:09:12Z</div>
+      <p class="item-desc">The blast that wiped out a Serbian explosives factory on Saturday exposed a critical link in the West’s defense industrial base, just as NATO allies in Europe seek to reinvigorate their militaries.
+So far, officials have confirmed the deaths of 13 people due …</p>
+      
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-c5019fcb" data-score="32.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://hoodline.com/2026/12/el-segundo-defense-startup-amca-lands-960m-to-fix-pentagon-s-missing-screws/" target="_blank" rel="noopener">El Segundo Defense Startup Amca Lands $960M to Fix Pentagon&#x27;s Missing Screws</a>
+      <div class="item-meta">Hoodline &middot; </div>
+      <p class="item-desc">El Segundo&#x27;s Amca raised $960 million to re-engineer scarce defense parts, striking a deal with Tobyhanna Army Depot on hard-to-source components.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+    <div class="refs"><div class="refs-label">Also reported here &mdash; full story elsewhere</div>
+    <div class="story-ref">
+      <a class="item-title" href="https://www.pravda.com.ua/eng/news/2026/12/14/8067684/" target="_blank" rel="noopener">Ukrainian Special Operations Forces strike missile fuel component plant in Voronezh – video</a>
+      <div class="item-meta">Українська Правда &middot; part of a larger story under
+        <a class="ref-link" href="#th-450b8772">Plant Incidents &amp; Force Majeure</a>: Ukraine&#x27;s General Staff confirms strike on synthetic rubber plant in Voronezh</div>
+    </div></div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC13">
+    <h2>Pharmaceutical &amp; Medical Supply <span class="count">3 stories</span></h2>
+    <p class="narrative">Coverage is sparse and unrelated: Lonza is adding a small-molecule production line at Visp, Switzerland, expected operational by mid-2028. Avicanna&#x27;s subsidiary made its first commercial medical cannabis export to Australia. Uganda is launching locally made anti-malarials from Dei BioPharma.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">3 stories</span></summary>
+      
+    <div class="story-cluster" id="th-aea45094" data-score="32.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.contractpharma.com/breaking-news/lonza-expands-small-molecule-manufacturing-in-switzerland/" target="_blank" rel="noopener">Lonza Expands Small Molecule Manufacturing in Switzerland</a>
+      <div class="item-meta">Contract Pharma &middot; </div>
+      <p class="item-desc">New cGMP production line and drying and dispensing center at Visp site expected to be operational by mid-2028.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-39d36384" data-score="32.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.globenewswire.com/fr/news-release/2026/12/14/3420617/0/en/avicanna-subsidiary-smgh-completes-its-first-commercial-export-of-psychoactive-medical-cannabis.html" target="_blank" rel="noopener">Avicanna Subsidiary SMGH Completes Its First Commercial Export of Psychoactive Medical Cannabis</a>
+      <div class="item-meta">Globenewswire_fr &middot; </div>
+      <p class="item-desc">Inaugural shipment of organic flower successfully delivered to a commercial partner in Australia</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-ffd2b93f" data-score="32.2">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.watchdoguganda.com/news/20261214/202723/museveni-to-launch-dei-biopharmas-ugandan-made-anti-malarials-as-drug-resistance-spreads.html" target="_blank" rel="noopener">Museveni to launch Dei BioPharma’s Ugandan-made anti-malarials as drug resistance spreads</a>
+      <div class="item-meta">Watchdog Uganda &middot; </div>
+      <p class="item-desc">KAMPALA – President Yoweri Museveni will on Tuesday, December 15 launch six anti-malarial medicines made by Dei BioPharma Ltd in Matugga. Uganda is trying to protect its malaria treatment from growing parasite resistance to the drugs most widely used to fight the disease. The range includes artesunate/amodiaquine and pyronaridine/artesunate. The Ministry of Health has added […] The post Museveni to launch Dei BioPharma’s Ugandan-made anti-malarials as drug resistance spreads appeared first on Watchdog Uganda.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC14">
+    <h2>Supplier &amp; Carrier Insolvency <span class="count">4 stories</span></h2>
+    <p class="narrative">SpiceJet&#x27;s statutory auditor resigned, citing repeated failures to provide documents and a going-concern disclaimer, and Sebi is examining the exit. India&#x27;s Civil Aviation Ministry set a December 17 deadline for SpiceJet to clear outstanding dues. SpiceJet has appointed SRGA &amp; Co as new auditor amid revival efforts, and a report cites a Rs 1,810 crore loss and a flight suspension.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">4 stories</span></summary>
+      
+    <div class="story-cluster" id="th-249d2436" data-score="47.3">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.business-standard.com/companies/news/sebi-looks-into-spicejet-auditor-s-resignation-over-lack-of-documents-126121400558_1.html" target="_blank" rel="noopener">Sebi examines SpiceJet auditor&#x27;s exit over lack of supporting documents</a>
+      <div class="item-meta">Business Standard &middot; </div>
+      <p class="item-desc">Markets regulator Sebi is looking into the resignation of SpiceJet Ltd&#x27;s statutory auditor, who quit earlier this month, citing repeated failures by the cash-strapped airline to provide adequate information and supporting documents needed to complete the audit, sources said. Kalyaniwalla &amp; Mistry LLP had stepped down as auditor of the airline company after it gave a disclaimer of opinion on the airline&#x27;s financial statements for the year ended March 31, 2026, highlighting material uncertainties relating to its ability to continue as a going concern. Sebi sources said the auditor&#x27;s resignation is a &quot;serious issue&quot;. &quot;We are looking into the Spicejet auditor resignation issue,&quot; a source said. In its resignation letter dated December 5, Kalyaniwalla &amp; Mistry LLP said it had been unable to obtain sufficient appropriate audit evidence on several significant matters, including the airline&#x27;s going-concern assessment, impairment of assets, compliance with laws and regulations, ...</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+2 other sources on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.cnbctv18.com/market/sebi-to-look-into-spicejet-auditor-resignation-calls-it-an-issue-sources-20054110.htm" target="_blank" rel="noopener">SEBI to look into SpiceJet auditor resignation, calls it a ‘serious issue’: Sources</a>
+      <div class="item-meta">Cnbctv18 &middot; </div>
+      <p class="item-desc">SEBI is examining the resignation of SpiceJet&#x27;s statutory auditor, which flagged difficulties in obtaining adequate audit evidence and raised concerns over the airline&#x27;s ability to continue as a going concern. The airline has since appointed a new auditor.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+
+    <article class="item">
+      <a class="item-title" href="https://www.theweek.in/wire-updates/business/2026/12/14/sebi-looking-into-spicejet-auditor-s-resignation.html" target="_blank" rel="noopener">Sebi looking into SpiceJet auditor&#x27;s resignation</a>
+      <div class="item-meta">The Week &middot; </div>
+      <p class="item-desc">New Delhi, Dec 14 (PTI) Markets regulator Sebi is looking into the resignation of SpiceJet Ltd&#x27;s statutory auditor, who quit</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-809c1b15" data-score="39.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://news.abplive.com/business/spicejet-new-auditor-financial-crisis-flight-operations-resume-december-17-1880157" target="_blank" rel="noopener">SpiceJet&#x27;s Rs 1,810 Crore Loss, Auditor Exit And Flight Suspension: What&#x27;s Next?</a>
+      <div class="item-meta">Abp News &middot; </div>
+      <p class="item-desc">SpiceJet&#x27;s Rs 1,810 Crore Loss, Auditor Exit And Flight Suspension: What&#x27;s Next?</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+      
+    </div>
+
+    <div class="story-cluster" id="th-5f638b9a" data-score="38.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://growmudra.com/news/details/a66ca8d00dcf305f7343b63fce3d3d30/spicejet-gets-december-17-deadline-as-government-steps-in" target="_blank" rel="noopener">SpiceJet Gets December 17 Deadline as Government Steps In</a>
+      <div class="item-meta">Growmudra &middot; </div>
+      <p class="item-desc">Civil Aviation Ministry sets December 17 deadline for SpiceJet to clear outstanding dues, signaling state intervention to prevent another carrier collapse.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.livemint.com/companies/news/govt-extends-support-to-spicejet-sets-dec-17-deadline-to-resolve-dues-dont-want-any-airline-to-shut-shop-11797243586444.html" target="_blank" rel="noopener">Govt extends support to SpiceJet, sets Dec 17 deadline to resolve dues: &#x27;Don&#x27;t want any airline to shut shop&#x27;</a>
+      <div class="item-meta">Mint &middot; </div>
+      <p class="item-desc">Kinjarapu Ram Mohan Naidu acknowledged SpiceJet’s financial challenges, stating that the government had asked the airline to resolve all its outstanding issues by December 17.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+
+    <div class="story-cluster" id="th-8912c61f" data-score="38.4">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.newsbytesapp.com/news/business/spicejet-appoints-new-auditor-amid-efforts-to-revive-operations/story" target="_blank" rel="noopener">SpiceJet appoints new auditor amid efforts to revive operations</a>
+      <div class="item-meta">Newsbytes &middot; </div>
+      <p class="item-desc">Cash-strapped airline SpiceJet has appointed SRGA &amp; Co as its new statutory auditor.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.timesnownews.com/business-economy/companies/spicejet-names-srga-co-as-new-auditor-moves-to-file-pending-results-raise-funds-article-156670006" target="_blank" rel="noopener">SpiceJet Names SRGA &amp; Co As New Auditor; Moves To File Pending Results, Raise Funds</a>
+      <div class="item-meta">Times Now News &middot; </div>
+      <p class="item-desc">SpiceJet has appointed SRGA &amp; Co as its new auditor as the airline moves to file pending financial results and pursue fresh fundraising to address its financial requirements.</p>
+      <p class="item-extra">ONLY AVAILABLE IN PAID PLANS</p>
+    </article>
+    </details>
+      
+    </div>
+    </details>
+  </section>
+
+  <section class="topic" id="SC15">
+    <h2>Industrial Labor Actions <span class="count">1 story</span></h2>
+    <p class="narrative">Coverage is sparse: a single Human Rights Watch-style item calls for an end to retaliation against Bangladeshi garment worker organizing, following wage protests that blocked a highway in November.</p>
+    <details class="sources">
+      <summary>Sources &amp; reports <span class="sources-count">1 story</span></summary>
+      
+    <div class="story-cluster" id="th-b8c1258b" data-score="43.6">
+      
+      
+    <article class="item">
+      <a class="item-title" href="https://www.hrw.org/news/2026/12/14/bangladesh-end-retaliation-against-garment-worker-organizing" target="_blank" rel="noopener">Bangladesh: End Retaliation Against Garment Worker Organizing</a>
+      <div class="item-meta">Human Rights Watch <span class="moved-tag">reassigned from Sanctions, Export Controls &amp; Entity Listings</span>&middot; 2026-12-14T00:00:00Z</div>
+      <p class="item-desc">Click to expand Image
+ 
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Bangladeshi garment workers block the Dhaka-Mymensingh highway during a demonstration demanding higher wages in Gazipur near Dhaka, Bangladesh, November 18, 2026.
+ © 2026 Shamsul Haque Ripon/AP Photo 
+ 
+ 
+
+
+ 
+A propo…</p>
+      <p class="item-extra">&lt;ul&gt;&lt;li&gt;A proposed new grievance mechanism for Bangladeshi garment workersthat is part of the Bangladesh Chapter of the International Accord on Health and Safetyhas the potential to support their rig…</p>
+    </article>
+      
+    <details class="other-sources">
+      <summary>+1 other source on this story</summary>
+      
+    <article class="item">
+      <a class="item-title" href="https://www.hrw.org/news/2026/12/13/bangladesh-end-retaliation-against-garment-worker-organizing" target="_blank" rel="noopener">Bangladesh: End Retaliation Against Garment Worker Organizing</a>
+      <div class="item-meta">Human Rights Watch <span class="moved-tag">reassigned from Sanctions, Export Controls &amp; Entity Listings</span>&middot; 2026-12-14T00:00:00Z</div>
+      <p class="item-desc">Click to expand Image
+ 
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Bangladeshi garment workers block the Dhaka-Mymensingh highway during a demonstration demanding higher wages in Gazipur near Dhaka, Bangladesh, November 18, 2026.
+ © 2026 Shamsul Haque Ripon/AP Photo 
+ 
+ 
+
+
+ 
+A propo…</p>
+      <p class="item-extra">&lt;ul&gt;&lt;li&gt;A proposed new grievance mechanism for Bangladesh garment workersthat is part of the Bangladesh Chapter of the International Accord on Health and Safetyhas the potential to support their righ…</p>
+    </article>
+    </details>
+      
+    </div>
+    </details>
+  </section>
+
+  <details class="method">
+    <summary>How stories are ranked and compared</summary>
+    <p>Articles about the same event are grouped into one <b>story</b> by text similarity, across topics.
+       Each story is scored 0&ndash;100 from five parts: independent-source corroboration (30%),
+       source quality (20%), recency (15%), disruption language &mdash; closures, force majeure, shortages, export controls, attacks on ships and plants, strikes, insolvency (25%),
+       and the topic&rsquo;s severity (10%). Syndicated copies and republisher sites count as one source, not many.
+       Only stories whose best source is an established outlet or better can appear in Top developments.
+       Stories are never hidden for their source &mdash; they are ranked lower.</p>
+    <p>Source categories are functional, not political: <ul class="method-list"><li><b>wire primary</b> &middot; weight 1</li><li><b>established</b> &middot; weight 0.7</li><li><b>press release</b> &middot; weight 0.4</li><li><b>state affiliated</b> &middot; weight 0.3</li><li><b>advocacy opinion</b> &middot; weight 0.3</li><li><b>aggregator</b> &middot; weight 0.15</li><li><b>unclassified</b> &middot; weight 0.4</li></ul></p>
+    <p>This is an automated heuristic. Grouping is approximate (occasionally two events are merged or one is split),
+       scores measure how much and how credibly something is being reported, not how true or important it ultimately is,
+       and trend arrows reflect news coverage volume, not events on the ground.</p>
+    <p>Sources are NewsAPI, newsdata.io and free trade-press RSS feeds. Each article is vetted by an AI pass that also tags
+       the affected region and goods sector; the sector and region counts count stories, not the size of any disruption.
+       Chokepoint figures are measured ship transits from IMF PortWatch (satellite AIS), published with a lag of a few days.</p>
+  </details>
+</main>
+<button id="gsw-top-btn" type="button" aria-label="Back to top">&uarr; Top</button>
+<script>
+(function() {
+  // Keeps --nav-h (used by section.topic's scroll-margin-top, see :root
+  // above) matched to the sticky topic-nav bar's REAL height -- it wraps to
+  // a different number of rows depending on viewport width, so a single
+  // fixed guess can't stay correct at every width. Re-measures on resize
+  // since a width change can change the wrap count.
+  var nav = document.querySelector(".topic-nav");
+  function syncNavHeight() {
+    if (nav) document.documentElement.style.setProperty("--nav-h", nav.offsetHeight + "px");
+  }
+  syncNavHeight();
+  window.addEventListener("resize", syncNavHeight);
+
+  var navToggle = document.querySelector(".nav-toggle");
+  function setNavOpen(open) {
+    if (!nav || !navToggle) return;
+    nav.classList.toggle("open", open);
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) nav.classList.remove("nav-hidden");
+  }
+  if (nav && navToggle) {
+    navToggle.addEventListener("click", function() { setNavOpen(!nav.classList.contains("open")); });
+    nav.addEventListener("click", function(e) {
+      if (e.target.closest && e.target.closest("a.nav-link")) setNavOpen(false);
+    });
+    document.addEventListener("click", function(e) {
+      if (nav.classList.contains("open") && !nav.contains(e.target)) setNavOpen(false);
+    });
+    document.addEventListener("keydown", function(e) { if (e.key === "Escape") setNavOpen(false); });
+  }
+
+  // Phones: slide the topic bar away while reading down, bring it back on
+  // any scroll up. (The .nav-hidden class only does anything under the
+  // max-width media query.)
+  var lastY = window.scrollY;
+  window.addEventListener("scroll", function() {
+    if (!nav) return;
+    var y = window.scrollY, dy = y - lastY;
+    if (Math.abs(dy) < 8) return;
+    if (dy > 0 && y > 120 && !nav.classList.contains("open")) nav.classList.add("nav-hidden");
+    else if (dy < 0) nav.classList.remove("nav-hidden");
+    lastY = y;
+  }, {passive: true});
+
+  // Source lists: tucked away on phones, open by default on wide screens.
+  if (window.matchMedia && window.matchMedia("(min-width: 701px)").matches) {
+    document.querySelectorAll("details.sources").forEach(function(d) { d.open = true; });
+  }
+
+  var topBtn = document.getElementById("gsw-top-btn");
+  function toggleTopBtn() {
+    if (window.scrollY > 500) topBtn.classList.add("visible");
+    else topBtn.classList.remove("visible");
+  }
+  window.addEventListener("scroll", toggleTopBtn, {passive: true});
+  topBtn.addEventListener("click", function() {
+    window.scrollTo({top: 0, behavior: "smooth"});
+  });
+  toggleTopBtn();
+})();
+
+(function() {
+  function openAncestors(id) {
+    var el = id ? document.getElementById(id) : null;
+    for (; el; el = el.parentElement) { if (el.tagName === "DETAILS") el.open = true; }
+    var t = id ? document.getElementById(id) : null;
+    if (t) t.scrollIntoView({block: "start"});
+  }
+  function onHash() { if (location.hash.length > 1) openAncestors(decodeURIComponent(location.hash.slice(1))); }
+  window.addEventListener("hashchange", onHash);
+  onHash();
+})();
+
+</script>
+</body>
+</html>

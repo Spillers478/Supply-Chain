@@ -1,0 +1,41 @@
+{
+  "groups": {
+    "https://gcaptain.com/a-shark-in-the-panama-canal-shows-the-threat-of-salty-waters-to-the-trade-hub/": "a",
+    "https://www.japantimes.co.jp/business/2026/12/14/markets/global-trade-ai-suez-transits/": "b",
+    "https://biztoc.com/x/98beec1e67963ec0": "c",
+    "https://www.business-standard.com/world-news/us-iran-trade-claims-over-five-vessels-hitting-naval-mines-in-hormuz-126121400039_1.html": "d",
+    "https://www.israelnationalnews.com/news/438561": "d",
+    "https://timesofindia.indiatimes.com/world/middle-east/5-tankers-hit-naval-mines-catch-fire-in-strait-of-hormuz-claim-irans-irgc/articleshow/136708130.cms": "d",
+    "https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/": "e",
+    "https://www.channelnewsasia.com/world/iran-five-tankers-hit-strait-hormuz-6713441": "d",
+    "https://slashdot.org/firehose.pl?op=view&id=187057790": "d",
+    "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/": "d",
+    "https://biztoc.com/x/6f50193ef077d325": "d",
+    "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html": "d",
+    "https://www.hurriyetdailynews.com/fidan-urges-russia-ukraine-to-back-turkiyes-black-sea-proposal-230497": "f",
+    "https://biztoc.com/x/121b3adcd8cc2dd8": "d",
+    "https://timesofindia.indiatimes.com/world/middle-east/iran-expands-attacks-beyond-hormuz-gulf-oil-lifeline-under-threat-report/articleshow/136696384.cms": "g",
+    "https://gcaptain.com/us-wants-more-oil-tankers-through-strait-of-hormuz/": "h",
+    "https://www.outlookindia.com/international/oman-ship-attack-uae-flagged-dhow-msv-emirates-5-indian-sailors-missing-khasab": "i",
+    "https://weekendpost.co.bw/the-freight-bill-arrives-long-after-the-ship-has-passed/": "j"
+  },
+  "contradictions": [
+    {
+      "group": "d",
+      "claim_type": "outcome",
+      "summary": "Iran's IRGC says tankers struck naval mines and caught fire in the Strait of Hormuz, while US CENTCOM says no vessels were struck by mines in recognised traffic lanes and the main routes are clear.",
+      "sources": [
+        {
+          "source": "gcaptain.com",
+          "url": "https://gcaptain.com/iran-says-five-tankers-hit-naval-mines-in-strait-of-hormuz/",
+          "says": "IRGC navy says five tankers struck naval mines and caught fire in Hormuz since early Sunday"
+        },
+        {
+          "source": "Israelnationalnews.com",
+          "url": "https://www.israelnationalnews.com/news/438561",
+          "says": "US Central Command rejects the claim and says Hormuz's main shipping routes remain clear"
+        }
+      ]
+    }
+  ]
+}
