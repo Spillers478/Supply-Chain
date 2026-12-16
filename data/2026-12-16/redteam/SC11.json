@@ -1,0 +1,32 @@
+{
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Dailymail.com"
+      },
+      "author": "Rebecca Camber, Martin Beckford, James Tapsfield",
+      "title": "Revealed: Russian cyber attack took UK power plant offline in summer",
+      "description": "A small power generator was incapacitated by Russian cyber criminals in June. No10 said it is the first known attack of its kind by the Russian state against the UK.",
+      "url": "https://www.dailymail.com/news/article-16369029/Russian-cyber-attack-took-UK-power-plant-offline.html",
+      "urlToImage": "https://i.dailymail.com/1s/2026/12/14/18/113067735-0-Vladimir_Putin_s_domestic_intelligence_service_are_accused_of_la-a-8_1797273356984.jpg",
+      "publishedAt": "2026-12-14T18:40:16Z",
+      "content": "Russia managed to take a UK power plant offline in a cyber attack, it can now be revealed.\r\nA small power generator was incapacitated by Russian cyber criminals in June.\r\nNo10 said it is the first kn\u2026 [+5408 chars]",
+      "region": "EUR",
+      "sector": "ENERGY"
+    },
+    {
+      "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "description": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Dark Reading"
+      },
+      "_provider": "newsdata.io",
+      "region": "EAS",
+      "sector": "SEMIS"
+    }
+  ]
+}

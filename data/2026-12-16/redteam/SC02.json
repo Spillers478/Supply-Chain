@@ -1,0 +1,32 @@
+{
+  "articles": [
+    {
+      "source": {
+        "id": "cbc-news",
+        "name": "CBC News"
+      },
+      "author": null,
+      "title": "'For God's sake, stay off the roads', warns Fogo Island mayor \u2014 as power outage continues into Day 3",
+      "description": "N.L. Hydro says work will continue Monday morning to restore power to Fogo Island and Change Islands, after a winter storm took down more than 35 poles on Saturday.",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/fogo-island-winter-storm-hydro-9.7460353",
+      "urlToImage": "https://i.cbc.ca/ais/99f1e0ec-c269-4a46-be8a-7ac909b94b14,1797193594930/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1200%2C675%29%3B",
+      "publishedAt": "2026-12-14T10:38:35Z",
+      "content": "Some residents across Fogo Island and nearby Change Islands spent a second night without power Sunday after a heavy winter storm wreaked havoc over the weekend.\r\n\"I never seen anything like it before\u2026 [+3723 chars]",
+      "region": "NAM",
+      "sector": "ENERGY"
+    },
+    {
+      "title": "Powerful Storm Deliveries Flooding, Record Late Snow and Hard Freeze Across the US",
+      "url": "https://us.headtopics.com/news/powerful-storm-deliveries-flooding-record-late-snow-and-hard-freeze-across-the-us-90761589",
+      "description": "A major storm system is bringing flash flooding to mOre than 10 million people in Florida,record late-season snowfall to the Midwest, dangerous winds and coastal flooding to the Eastern Seaboard, and a severe freeze expected across the South by midweek.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Headtopics"
+      },
+      "_provider": "newsdata.io",
+      "region": "NAM",
+      "sector": "MULTI"
+    }
+  ]
+}

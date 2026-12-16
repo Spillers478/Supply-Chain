@@ -1,0 +1,41 @@
+{
+  "groups": {
+    "https://www.newarab.com/news/houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets": "a",
+    "https://www.castanet.net/news/BC/641169/B-C-s-cheap-natural-gas-in-question-as-LNG-exports-rise": "b",
+    "https://www.financialexpress.com/policy/economy/crude-oil-outlook-geopolitical-risks-supply-disruptions-to-limit-price-decline-despite-2027-surplus/4410577/": "c",
+    "https://www.hellenicshippingnews.com/china-sees-crude-stockbuild-in-november-is-it-sustainable/": "d",
+    "https://www.iss.europa.eu/publications/briefs/i-want-break-free-reducing-geopolitical-pressure-europes-energy-system": "e",
+    "https://www.world-nuclear-news.org/articles/disa-raises-capital-for-new-us-uranium-processing-facility": "f",
+    "https://www.freightwaves.com/news/diesel-drops-7-weeks-straight-what-it-means": "g",
+    "https://www.freightwaves.com/news/six-weeks-of-double-digit-declines-in-benchmark-diesel-price": "g",
+    "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/": "h",
+    "https://punchng.com/nuprc-clarifies-pharcourt-refinerys-2025-crude-supplies/": "i",
+    "https://oilprice.com/Energy/Crude-Oil/Iraqs-Kirkuk-Ceyhan-Pipeline-Faces-Fresh-Disruption.html": "j",
+    "https://www.thehindubusinessline.com/companies/qatar-energy-to-reduce-petronets-2027-lng-supply-by-one-third/article71815121.ece": "k",
+    "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Cuts-Indias-Biggest-LNG-Contract-by-a-Third-for-2027.html": "k",
+    "https://timesofindia.indiatimes.com/business/international-business/crude-oil-price-today-brent-trades-near-85-per-barrel-whats-the-outlook/articleshow/136713257.cms": "l",
+    "https://www.forbesmiddleeast.com/industry/energy/at-least-11-of-12-operable-lng-trains-at-qatars-ras-laffan-show-activity": "h",
+    "https://www.intellinews.com/looking-back-at-2026-and-how-the-closure-of-hormuz-made-renewables-a-security-question-across-asia/": "m",
+    "https://suspensecrime.com/business/markets-eye-rally-on-us-india-trade-deal-10-key-stocks-in-focus": "k",
+    "https://www.btin.co.in/petronet-lng-shares-fall-4-as-qatarenergy-cuts-2027-lng-supplies-124459": "k"
+  },
+  "contradictions": [
+    {
+      "group": "g",
+      "claim_type": "figures",
+      "summary": "The two FreightWaves pieces report the same $5.015 benchmark diesel price but give different lengths for the streak of weekly declines (seven vs six weeks).",
+      "sources": [
+        {
+          "source": "FreightWaves",
+          "url": "https://www.freightwaves.com/news/diesel-drops-7-weeks-straight-what-it-means",
+          "says": "Diesel posted its seventh consecutive weekly drop, with seven straight weeks of double-digit declines."
+        },
+        {
+          "source": "FreightWaves",
+          "url": "https://www.freightwaves.com/news/six-weeks-of-double-digit-declines-in-benchmark-diesel-price",
+          "says": "The benchmark diesel price has seen six weeks of double-digit declines."
+        }
+      ]
+    }
+  ]
+}
