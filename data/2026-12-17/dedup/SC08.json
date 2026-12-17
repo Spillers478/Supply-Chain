@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/": "a",
+    "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html": "a",
+    "https://www.ibtimes.com.au/ampol-shares-fall-viva-energy-refining-warning-1880718": "b",
+    "https://www.ibtimes.com.au/viva-energy-shares-geelong-refining-margins-fall-1880720": "b",
+    "https://gcaptain.com/totalenergies-sembcorp-plan-singapore-lng-bunkering-venture-with-new-vessel/": "c",
+    "https://www.freightwaves.com/news/diesel-drops-7-weeks-straight-what-it-means": "d",
+    "https://www.freightwaves.com/news/six-weeks-of-double-digit-declines-in-benchmark-diesel-price": "d",
+    "https://biztoc.com/x/a05ed5efec91e086": "e",
+    "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html": "e",
+    "https://m.economictimes.com/markets/stocks/news/petronet-lng-shares-in-focus-as-qatar-energy-slashes-2027-gas-supplies-force-majeure-continues-amid-hormuz-disruption/articleshow/136746066.cms": "f",
+    "https://www.intellinews.com/qatars-cut-to-petronet-leaves-indias-price-sensitive-industries-to-absorb-the-lng-shortfall/": "f",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-strike-jazan-power-plant-saudi-led-coalition-says": "g"
+  },
+  "contradictions": [
+    {
+      "group": "d",
+      "claim_type": "figures",
+      "summary": "Both articles report the same $5.015/g EIA diesel benchmark reading, but they disagree on how many consecutive weekly declines it marks (seven vs six).",
+      "sources": [
+        {
+          "source": "FreightWaves",
+          "url": "https://www.freightwaves.com/news/diesel-drops-7-weeks-straight-what-it-means",
+          "says": "Diesel posted its seventh consecutive weekly drop, to $5.015"
+        },
+        {
+          "source": "FreightWaves",
+          "url": "https://www.freightwaves.com/news/six-weeks-of-double-digit-declines-in-benchmark-diesel-price",
+          "says": "The $5.015 reading is the sixth week of double-digit declines"
+        }
+      ]
+    }
+  ]
+}
