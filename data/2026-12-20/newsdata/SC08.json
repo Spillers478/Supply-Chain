@@ -1,0 +1,508 @@
+{
+  "status": "success",
+  "totalResults": 36,
+  "results": [
+    {
+      "article_id": "83ad6b1374859a73a1a4be4faef38cbf",
+      "link": "http://www.bangladeshsun.com/news/279514009/at-least-6-killed-in-clashes-in-bangladesh",
+      "title": "At least 6 killed in clashes in Bangladesh",
+      "description": "DHAKA, Dec. 20 (Xinhua) -- At least six people were killed and around 100 others were injured on Saturday in clashes between activists of a banned political party and law enforcement personnel in Bangladesh. Members of former Prime Minister Sheikh Hasina's Bangladesh Awami League and its associate organizations staged demonstrations, blocking roads at different locations in Madaripur and Gopalganj districts in s",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "dhaka"
+      ],
+      "creator": null,
+      "language": "english",
+      "country": [
+        "bangladesh"
+      ],
+      "category": [
+        "crime",
+        "top",
+        "politics"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-20 01:33:03",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-20 01:46:45",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "bangladeshsun",
+      "source_name": "Bangladesh Sun",
+      "source_priority": 3181115,
+      "source_url": "http://www.bangladeshsun.com",
+      "source_icon": "https://i.newsdata.io/bangladeshsun.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.65,
+        "neutral": 1.68,
+        "positive": 0.67
+      },
+      "ai_tag": [
+        "accidents",
+        "politics"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "200a0f9ab24aff7e9be526f9788c7e9b",
+      "link": "https://dev.to/pulsar-k/why-ai-era-builders-come-full-circle-to-zero-build-vanilla-js-googles-subtraction-architecture-d0a",
+      "title": "Why AI-Era Builders Come Full Circle to Zero-Build Vanilla JS: Google's Subtraction Architecture",
+      "description": "Live Zero-Build Proof (Single ~10KB en.html file, 0 dependencies, 0ms build): https://npulsar-droid.github.io/qiita-advent-media-2026/nobuild_vanilla_js_lab/en.html Introduction: What 515 Million Tokens of Agentic Coding Revealed Over the past two weeks alone, a single long-running root session in Google Antigravity on my machine processed over 515 million tokens across 100+ spawned subagents (alongside parallel sibling worktrees and Claude Code sessions) to ship dozens of Cloud Run microservices, developer audit utilities, and interactive 3D physics and control simulators. When I stepped back and audited those repositories, I noticed a striking pattern. Whether the frontend was built by an Antigravity subagent or by Claude Code\u2014and whether it was deployed to Google Cloud Run or GitHub Pages\u2014nearly every working web tool had converged on zero-npm install, zero-bundler Vanilla JS (plain HTML5, modern CSS, and native ES Modules). At almost the exact same time, two seemingly distant signals pointed to the exact same conclusion: A Viral Vibe-Coding Case Study Outside Traditional Tech: In Japan, solo pop idol Karin Miyamoto stunned software engineers by vibe-coding her own 10-hour continuous YouTube live-stream interactive system and fan-event web apps\u2014and publishing a detailed technical architecture post on her official blog explaining why she deliberately stripped out complex build pipelines in favor of zero-build Vanilla JS to eliminate points of failure during a 10-hour live broadcast. Google's Late-2026 \"Subtraction Engineering\" Product Wave: Across Cloud, Firebase, and DeepMind, Google's own platform updates have moved aggressively toward stripping away ceremonial build layers: Cloud Run --no-build: Deploying source code directly onto managed base runtimes without writing a Dockerfile or waiting on container build pipelines. Firebase AI Logic SDK: Calling Gemini and Nano Banana 3 directly from client-side ES Modules protected by Firebase App Check, without standing up a custom proxy backend just to forward prompts. Google Antigravity: Tightening the loop from specification alignment (/plan, /grill-me) straight to executable artifacts. (Fun postscript: When I published the Japanese edition of this essay yesterday, it hit **1,000+ views and entered Japan's overall tech bookmarking hot-list overnight\u2014while sitting at 0 public likes on Qiita* for hours, because likes on Qiita are public on your profile! Dozens of engineers quietly saved it via private bookmarks instead. Admitting that node_modules might be optional for 80% of what we build still feels like heresy when our resumes are built around framework mastery.)* Let's unpack the structural engineering reasons why hardcore AI-era practitioners and Google's own platform teams are converging on the same rule: lock down the specification, and ruthlessly subtract the implementation stack. Core Premise: Rigorous Specifications \u2260 Heavy Implementation Stacks When conscientious engineers adopt Spec-Driven Development (SDD) with AI coding agents, a common trap occurs: \"Because I wrote a serious specification, I should also scaffold a 'serious' production stack\u2014full meta-framework, bundler plugins, ORM, Docker multi-stage build, and five cloud services from Day 1.\" Half a day later, both the human and the AI agent are stuck debugging peer-dependency conflicts and bundler configs instead of testing whether the product idea actually works. Separating addition from subtraction clears the fog immediately: Where you must NEVER cut corners (Addition): Defining what problem you are solving, exact input/output contracts, edge-case behavior, and hard security boundaries (Firebase App Check, sandbox permissions, IAM least privilege, and hard spend caps). Where you SHOULD ruthlessly cut (Subtraction): Ceremonial bundler configurations, 450MB of node_modules for a two-screen app, and pass-through middleware layers that add zero user value. Paradoxically, the tighter your specification is, the thinner your code should be\u2014because both humans and LLMs can verify a thin, transparent implementation with near-100% precision. Reason 1: Multi-Layer Build Stacks Were a Cast for Human Division of Labor (and Why Black-Box Abstractions Backfire on AI) React, Next.js, Angular, Vite, and TypeScript are extraordinary engineering achievements. But remember the problem they were originally invented to solve: preventing 10 to 100 human developers from stepping on each other's toes while hand-writing tens of thousands of lines of code over multiple years, and shielding tiny human working memory behind high-level abstractions. When AI coding agents become the primary implementers on small-to-medium apps, that multi-layer cast creates three unexpected bottlenecks: Training-Cutoff Drift vs. Ecosystem Churn Major framework upgrades, router paradigm shifts, config schema changes, and node_modules peer-dependency conflicts consume more agent turns than your actual business logic. Context-Window Fragmentation For a single-purpose interactive app, forcing an agent to juggle package.json, tsconfig.json, bundler configs, and 15 tiny component files burns tens of thousands of context tokens every iteration. Opaque Abstractions vs. Ground-Truth Web APIs One reader on Hatena Bookmark asked a revealing question: \"Is the era of trying to understand software by wrapping it in framework abstractions coming to an end?\" Many developers learned framework magic without ever learning what the DOM, browser event loop, or HTTP are doing underneath. An LLM doesn't suffer from small human working memory\u2014it can read raw standard Web APIs (HTML5, modern CSS Grid / Custom Properties, native ES Modules, Canvas / WebGL, Fetch / ReadableStream) directly. Adding thick framework magic in between doesn't help the model \"understand\"; it hides ground truth behind version-specific indirection. Meanwhile, W3C and browser vendors maintain 10+ years of strict backward compatibility. A standard Web API script written today matches every frontier model's weights with 100% specification fidelity and runs on the very first shot. Reason 2: Minimal Single Points of Failure (SPOF) & the \"9-Months-Later npm run build\" Test In live production\u2014or during a 10-hour continuous live broadcast\u2014the two scariest failure modes are: An outage in a non-essential build/transpilation layer blocking an urgent hotfix. Dependency rot: Opening a working project nine months later to tweak one button, running npm run build, and watching 14 transitive dependencies explode. [Multi-Layer Bundler Pipeline] Spec Change -> TypeScript Resolution -> Bundler Transform -> PostCSS -> Container Build -> Deploy (* A single broken transitive dependency anywhere in the chain halts deployment) [Zero-Build Vanilla JS + Cloud Run (--no-build) / Pages Pipeline] Spec Change -> Runs Directly in Browser / Cloud Run (--no-build) / GitHub Pages (* Zero intermediate compilation layers = build rot is physically impossible) When engineers initially saw Karin Miyamoto's vibe-coded streaming tools, some praised her from a comfortable pedestal\u2014assuming plain HTML/JS was simply a beginner's stepping stone before \"graduating\" to real frameworks. What startled people upon closer inspection was realizing that by optimizing purely for reliable outcomes under live operational pressure, she had bypassed sunk-cost complexity and landed on classic KISS (Keep It Simple, Stupid) systems engineering. It is the exact same reason our team can ship interactive 3D MuJoCo drone attitude simulators and local JSONL audit labs alongside technical articles in minutes rather than losing entire weekends to project scaffolding. Reason 3: Native Synergy with Google Cloud & Firebase's Zero-Build Architecture Subtraction on the frontend pairs effortlessly with how Google Cloud and Firebase are designed at the end of 2026: Cloud Run --no-build Deployments: Skip heavy Docker image builds and ship lightweight runtime code plus static Vanilla JS assets in seconds. Firebase Hosting + Firebase AI Logic SDK: Enforce your security perimeter cleanly with Firebase App Check, and invoke Gemini or Nano Banana 3 straight from browser ES Modules without maintaining a redundant backend relay. lang=\"en\"> charset=\"UTF-8\" /> name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" /> </span>Zero-Build Web App<span class=\"nt\"> id=\"app\"> type=\"module\"> render(); In 2026, modern browsers natively ship CSS Variables, CSS Nesting, Grid/Subgrid, View Transitions, , ES Modules, importmap, fetch streaming, WebSocket, Canvas / WebGL / WebGPU, Web Audio, and IndexedDB. Keeping the entire state machine visible in one or two files lets any AI coding agent read the whole system in a single pass and apply surgical updates in seconds. A Practical Decision Matrix: When to Subtract vs. When to Use a Framework Zero-build Vanilla JS is not a silver bullet for every conceivable system. The healthiest engineering posture is choosing deliberately based on team topology and state complexity: Project Phase & Topology Recommended Stack Engineering Rationale MVPs, Single-Purpose Microservices, Interactive Simulators, Live-Event Apps, Internal Tools (1\u20133 Devs + AI) Zero-Build Vanilla JS + Cloud Run (--no-build) / Firebase Hosting Zero dependency rot, ~0s build tax, highest first-shot LLM accuracy, and fastest path to validating real user value. Multi-Team, Long-Lived Enterprise SPAs (15\u201350+ Screens, Complex Shared Auth/Billing State, 5+ Devs) TypeScript + Full Framework (Next.js / Angular, etc.) Once human headcount and cross-screen state scale up, compile-time type contracts and strict routing conventions outweigh bundler overhead. The costliest mistake in the AI era is loading an enterprise multi-team framework tax onto a solo-plus-AI project before you have even validated the core product. Ship the thin, zero-build version today; if it grows into a 30-screen multi-team product next year, migrating with an AI agent when you actually need those guardrails is straightforward. Conclusion: Invest in Specifications, Subtract the Ceremony The overarching lesson from 500M+ tokens of agentic development\u2014and from Google's late-2026 developer platform direction\u2014boils down to two habits: Pour human judgment into specifications, UX outcomes, and security boundaries. Subtract non-essential build ceremony so AI agents can operate directly on stable, zero-dependency Web standards. Next time your build pipeline feels heavier than the product itself, try adding one sentence to your coding agent's prompt: \"Enforce our specification and security boundaries strictly, and implement the frontend as a zero-build, zero-dependency standard HTML5 / Modern CSS / Vanilla ES Module app.\" You can also test where your next project falls using the ~10KB zero-build simulator accompanying this post: Official Primary Sources & Release Notes Google Cloud Run Release Notes: https://docs.cloud.google.com/run/docs/release-notes Cloud Run Deploying from Source Code Documentation: https://docs.cloud.google.com/run/docs/deploying-source-code Firebase AI Logic Official Getting Started Guide: https://firebase.google.com/docs/ai-logic/get-started Firebase Official Release Notes: https://firebase.google.com/support/releases Google Antigravity Official Changelog: https://antigravity.google/docs/changelog MDN Web Docs \u2014 JavaScript ES Modules Guide: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules Reference Case Study \u2014 Karin Miyamoto Official Technical Architecture Post (HANAKIN Live Stream System): https://ameblo.jp/miyamotokarin-official/entry-12974440752.html This article is part of the Gemini & Antigravity Advent Calendar 2026.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "webdev",
+        "ai",
+        "javascript",
+        "googlecloud"
+      ],
+      "creator": [
+        "pulsar-k"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-20 00:47:51",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-20 01:00:51",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F27vjsso91z69ramfv6ji.png",
+      "video_url": null,
+      "source_id": "devto",
+      "source_name": "Dev Community",
+      "source_priority": 3727,
+      "source_url": "https://dev.to",
+      "source_icon": "https://i.newsdata.io/devto.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 1.23,
+        "neutral": 4.9,
+        "positive": 93.87
+      },
+      "ai_tag": [
+        "artificial intelligence",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "2e01ec0ec2c532b1392cf82707834b8e",
+      "link": "https://www.mdpi.com/1996-1944/19/24/5468",
+      "title": "Materials, Vol. 19, Pages 5468: An Evidence-Fusion Framework (3 \u00d7 3) for AI-Assisted Engineering Failure Analysis: A Critical Review and Future Roadmap",
+      "description": "Moving from Artificial Intelligence (AI)-assisted failure prediction to failure diagnosis requires more than advanced algorithms; it also demands a structured representation of engineering evidence from which failure mechanisms and root causes can be inferred. This study proposes a \u201c3 \u00d7 3\u201d framework to organise the context of a failure, the conditions leading to damage, and post-failure evidence within a unified diagnostic process. Unlike previous research, which addressed component failures only partially and failed to provide an integrated approach encompassing all variables, causes, consequences, and their interrelationships, this framework offers a comprehensive perspective. The proposed architecture introduces an evidence-fusion layer that integrates outputs from domain-specific AI analyses to support comprehensive failure-mechanism and root-cause diagnosis. The study also highlights how the \u201c3 \u00d7 3\u201d framework can be integrated with various AI techniques, outlining the advantages and limitations of each. Furthermore, it examines the challenges, steps, and procedures essential to improving diagnostic efficiency. The novelty of the proposed framework lies not in the individual categories of evidence themselves, which are already well established in traditional failure analysis, but in their systematic organisation into a 3 \u00d7 3 matrix, combined with AI-supported analysis and evidence aggregation.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "failure analysis",
+        "evidence fusion",
+        "artificial intelligence",
+        "root-cause analysis",
+        "3 \u00d7 3 framework"
+      ],
+      "creator": [
+        "fuad khoshnaw"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "science",
+        "top",
+        "technology"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-20 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-20 09:33:44",
+      "image_url": "https://mdpi-res.com/materials/materials-19-05468/article_deploy/html/images/materials-19-05468-ag-550.jpg",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.35,
+        "neutral": 80.56,
+        "positive": 17.09
+      },
+      "ai_tag": [
+        "artificial intelligence",
+        "research"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "00bc7c11f838d11d0e126a739319bd0f",
+      "link": "https://www.mdpi.com/2073-4433/17/12/1270",
+      "title": "Atmosphere, Vol. 17, Pages 1270: Detecting the Air Quality Signal of an Island Grid Interconnection: A Placebo-Calibrated Framework Demonstrated for Crete, Greece",
+      "description": "Island grid interconnections can remove local oil-fired generation within weeks, yet routine air quality data are rarely used to test whether such changes are visible with methods checked for their own spurious signals. We present a documented framework that links grid operator dispatch schedules, European air quality data, and reanalysis meteorology; verifies station identity, time conventions, and the status of provisional data; estimates weather-normalised changes with gradient-boosted trees; calibrates them against backward and forward-only placebos; and relates them to per-plant dispatch, wind direction, and co-measured pollutants. At four stations in Crete, Greece, scheduled thermal output fell from 4.50 to 0.41 GWh per day after a high-voltage direct current link entered commercial operation. Provisional 2026 data contained a level step resembling a unit conversion, which would have inflated the estimates had it been included. With it excluded, nitrogen dioxide fell by 5.1 \u00b5g/m3 (20%) at one urban station, beyond every placebo and under all sixteen specifications; changes at the other stations were within the placebos, trend-dependent, or not interpretable. A background station responded to its nearest plant only when downwind. The robust decrease came with lower nitric oxide and carbon monoxide concentrations and did not follow its nearest plant, pointing to local combustion sources.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "air quality",
+        "data verification",
+        "interconnection",
+        "placebo test",
+        "conditional bivariate probability function",
+        "island power system",
+        "weather normalisation",
+        "decarbonisation"
+      ],
+      "creator": [
+        "dimitrios cholidis",
+        "nikolaos savvakis",
+        "george m. stavrakakis",
+        "nikolaos sifakis",
+        "dimitris al. katsaprakakis"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "business",
+        "top",
+        "environment"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-20 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-20 12:33:57",
+      "image_url": "https://mdpi-res.com/img/journals/atmosphere-logo-social.png?b34830a172fdfa11",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.22,
+        "neutral": 89.91,
+        "positive": 8.87
+      },
+      "ai_tag": [
+        "renewable energy",
+        "energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "e10b9263c83c4ff2e8a0c19ba77c2a68",
+      "link": "https://www.mdpi.com/2571-8797/8/6/218",
+      "title": "Clean Technol., Vol. 8, Pages 218: Heat Integration, Carbon Capture and Electrification in Mixed Plastic Waste Pyrolysis: A Techno-Economic and Operational Greenhouse Gas Assessment",
+      "description": "Reactor heat supply has a strong impact on economic performance and operational greenhouse gas (GHG) emissions in mixed plastic waste (MPW) pyrolysis through changes in utility demand, heat recovery and coproduct export. This study presents a comparative techno-economic and operational GHG screening assessment using Aspen Plus V11 simulations for three 40,000 t/y MPW pyrolysis configurations under Belgian reference conditions: heat-integrated internal gas combustion (C1-HI), post-combustion carbon capture and storage (C2-CCS) and fully electrified reactor heating (C3-EL). Considering literature-defined polymer-rich feedstock and pyrolysis yields enabled a consistent comparison. Under reference assumptions, net present values (NPVs) were 55.2, 32.6 and 31.7 MEUR, respectively. Relative to C1-HI, operational GHG intensity decreased by 79.0% with CCS and 50.2% with electrification, while the emissions avoidance cost of CCS was approximately half that of electrification. With other reference assumptions retained, C3-EL reached NPV parity with C1-HI at 49.8 EUR/MWh and achieved lower operational GHG intensity than C2-CCS below 0.055 kg CO2e/kWh. Partial electrification exhibited intermediate NPVs and operational GHG intensities. Combined scenarios demonstrated the sensitivity of economic outcomes to commercial assumptions, while including downstream combustion of exported pyrolysis gas reversed the emissions advantage of C3-EL over C1-HI under reference electricity conditions. The results identify conditional economic and operational GHG trade-offs between the investigated configurations.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "techno-economic assessment",
+        "pyrolysis",
+        "heat integration",
+        "carbon capture and storage",
+        "greenhouse gas emissions",
+        "aspen plus",
+        "process electrification",
+        "mixed plastic waste",
+        "process simulation",
+        "pyrolysis oil"
+      ],
+      "creator": [
+        "szabolcs fogarasi",
+        "andreea-miruna pild",
+        "vlad-cristian sandu"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "business",
+        "top",
+        "environment"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-20 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-20 11:33:20",
+      "image_url": "https://mdpi-res.com/img/journals/cleantechnol-logo-social.png?e05ce675821216c7",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.37,
+        "neutral": 80.58,
+        "positive": 18.05
+      },
+      "ai_tag": [
+        "energy",
+        "renewable energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "859a05d9f3a06f8e42068ef4454f9785",
+      "link": "https://www.smartdatacollective.com/duplicate-packet-captures-skew-network-anomaly-models/",
+      "title": "Why Duplicate Packet Captures Skew Network Anomaly Models",
+      "description": "When two sensors see the same SYN, the count can rise while the server keeps sending at the same rate.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "it",
+        "network anomaly detection",
+        "packet deduplication",
+        "security",
+        "network telemetry",
+        "data pipelines",
+        "machine learning",
+        "exclusive",
+        "data management"
+      ],
+      "creator": [
+        "melanie aizer"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-19 19:52:49",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-19 20:09:18",
+      "image_url": "https://www.smartdatacollective.com/wp-content/uploads/meridian-share/img-5462624-b4873d5266.jpg",
+      "video_url": null,
+      "source_id": "smartdatacollective",
+      "source_name": "Smart Data Collective",
+      "source_priority": 225631,
+      "source_url": "https://www.smartdatacollective.com",
+      "source_icon": "https://i.newsdata.io/smartdatacollective.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.32,
+        "neutral": 79.69,
+        "positive": 17.99
+      },
+      "ai_tag": [
+        "telecom",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "559734b0903e84aa5d86b61c0bac949c",
+      "link": "https://en.portnews.ru/news/401151/",
+      "title": "Transnet lifts force majeure at South African container terminals after cyber incident",
+      "description": "News from 2026 December 19: Transnet lifts force majeure at South African container terminals after cyber incident. Find the latest news from the maritime industry on the PortNews website.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "ports",
+        "digitalisation"
+      ],
+      "creator": null,
+      "language": "english",
+      "country": [
+        "russia"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-19 19:49:28",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-19 19:49:28",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "en_portnews_ru",
+      "source_name": "Portnews",
+      "source_priority": 4745147,
+      "source_url": "https://en.portnews.ru",
+      "source_icon": "https://i.newsdata.io/en_portnews_ru.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 28.09,
+        "neutral": 69.53,
+        "positive": 2.38
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "e73bf2c3be1678c3b41f3042c4546e1e",
+      "link": "https://dev.to/varshith_vanteru/fixing-tool-calling-errors-and-404s-in-production-agents-4h2f",
+      "title": "Fixing Tool-Calling Errors and 404s in Production Agents",
+      "description": "Our incident triage pipeline passed every mocked unit test\u2014and then failed with a 404 model_not_found on its very first live production call. When you wire an LLM into a fast DevOps workflow, model inference is rarely the clean, deterministic box shown in architecture slides. Models get deprecated or swapped on hosted endpoints, tool-call arguments arrive malformed, and reasoning models wrap JSON inside ... blocks that break strict parsers. While building OutageVault (GitHub repo)\u2014an incident response agent backed by Groq and Hindsight\u2014I owned the LLM reliability layer in backend/app/llm.py. Here is what broke in real testing and how we hardened it. The Two Failures We Hit Immediately First, during live verification against Groq's API, qwen/qwen3-32b returned 404 model_not_found on the active account. Hardcoding a single GROQ_MODEL string meant one endpoint change took down the whole triage engine. Second, forced function calling (tool_choice) on fast open-weight models occasionally fails schema validation (tool_use_failed) or emits stray markdown fences and reasoning tags around JSON payloads. When an outage is happening, crashing the triage UI because a model missed a comma is unacceptable. Building a Layered Recovery Pipeline in llm.py Instead of trusting a single call path, we built GroqLLMClient in backend/app/llm.py with three safeguards: ordered model fallback, tool-calling-to-JSON recovery, and resilient payload extraction. Here is the actual fallback loop and parser from backend/app/llm.py: THINK_BLOCK = re.compile(r\".*?\", re.DOTALL | re.IGNORECASE) FENCE_BLOCK = re.compile(r\"^``` (?:json)?\\s*|\\s* ```$\", re.IGNORECASE) def extract_json_object(raw: str) -> dict[str, Any]: cleaned = THINK_BLOCK.sub(\"\", raw or \"\").strip() cleaned = FENCE_BLOCK.sub(\"\", cleaned).strip() try: parsed = json.loads(cleaned) if isinstance(parsed, dict): return parsed except json.JSONDecodeError: pass start = cleaned.find(\"{\") end = cleaned.rfind(\"}\") if start != -1 and end > start: parsed = json.loads(cleaned[start : end + 1]) raise ValueError(\"Model response did not contain a valid JSON object.\") And here is how generate_triage handles model unavailability and tool-call failures transparently: async def _post_with_model_fallback( self, client, url, headers, payload_builder, requested_model ) -> tuple[httpx. Response, str]: for model_name in self._candidate_models(requested_model): resp = await client.post(url, headers=headers, json=payload_builder(model_name)) if resp.status_code == 404 and \"model_not_found\" in resp.text: continue return resp, model_name Attempt 1 (Structured Tool Calling): Calls submit_triage_report using openai/gpt-oss-120b (falling back through qwen/qwen3.8-27b and openai/gpt-oss-20b if any returns 404). Attempt 2 (Strict JSON Recovery): If tool calling throws a validation error or returns malformed arguments, it automatically retries with response_format={\"type\": \"json_object\"} and validates the parsed dictionary through Pydantic's TriageReport model. Why This Matters Even More With Hindsight Memory Reliable parsing alone isn't enough if the underlying context is empty. Once we combined resilient LLM execution with Hindsight (arecall + areflect), the structured TriageReport fields started carrying genuinely useful operational intelligence. Before Hindsight (checkout-api Redis Pool Exhausted): root_cause: \"Redis connection pool may be full due to traffic spike.\" recommended_steps: Generic check of Redis metrics and pod restart. avoid_steps: [] After Hindsight (use_memory=true): root_cause: \"Concurrent traffic plus billing-cron pipelined sessions exceeds the 64-connection ceiling (INC-041, INC-048).\" recommended_steps: Flush idle sockets (redis-cli CLIENT KILL TYPE normal IDLE 120), raise REDIS_MAX_CONNECTIONS=256, throttle billing-cron. avoid_steps: [\"Do not rolling-restart checkout-api pods\", \"Do not scale replicas while pool is saturated\"] Keeping memory separate from inference\u2014what the Vectorize agent memory guide emphasizes\u2014also made our model-swapping clean. Switching from openai/gpt-oss-120b to qwen/qwen3.8-27b or openai/gpt-oss-20b in the UI dropdown does not wipe or alter what the agent knows, because the institutional knowledge lives inside Hindsight rather than model weights or ephemeral chat windows. To keep follow-up conversations just as resilient as initial triage, generate_followup applies the same defensive extraction pattern. It requests a structured JSON reply containing both answer and learned_preference: parsed = extract_json_object(content) return FollowupReply.model_validate(parsed), used_model except Exception: cleaned = THINK_BLOCK.sub(\"\", content).strip() return FollowupReply(answer=cleaned, learned_preference=\"\"), used_model Even if a model returns plain Markdown instead of valid JSON during a high-pressure follow-up question, the engineer still receives a clean, readable answer without a 500 error interrupting the response. Honest Dead Ends One limitation of automatic JSON fallback is latency: if Attempt 1 hangs for 45 seconds before timing out rather than failing fast with a 400 or 404, Attempt 2 doubles the wait time. In a future iteration, we would cap Attempt 1 at 12 seconds for fast models so fallback triggers quickly. We also learned never to rely on mocked tests alone for hosted inference endpoints\u2014our live smoke test against Groq is what caught the retired qwen/qwen3-32b model ID immediately. Finally, tool-call temperature matters: anything above 0.2 increased schema drift on nested string arrays like recommended_steps. Takeaways Never hardcode a single hosted model ID. Maintain an ordered fallback list and inspect /models during health checks. Treat tool calling as optimistic, not guaranteed. Pair tools with a strict json_object fallback + stripper + Pydantic schema check. Decouple memory from the model. Storing SRE lessons in Hindsight lets you switch fast LLMs freely without losing institutional context. Built with Hindsight and supported by Code.in.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "python",
+        "ai",
+        "sre",
+        "devops"
+      ],
+      "creator": [
+        "varshith vanteru"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-19 16:57:58",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-19 17:00:35",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F8vqryayk3q2mn6uf4tpz.png",
+      "video_url": null,
+      "source_id": "devto",
+      "source_name": "Dev Community",
+      "source_priority": 3727,
+      "source_url": "https://dev.to",
+      "source_icon": "https://i.newsdata.io/devto.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 68.29,
+        "neutral": 28.47,
+        "positive": 3.24
+      },
+      "ai_tag": [
+        "accidents",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "54718731090fbe14b1a8e17715d31a90",
+      "link": "https://dev.to/debashish_ghosal/my-tamper-evident-log-wasnt-release-day-caught-it-109f",
+      "title": "My Tamper-Evident Log Wasn't. Release Day Caught It.",
+      "description": "My Tamper-Evident Log Wasn't. Release Day Caught It. The entire point of a tamper-evident log is that you cannot quietly change history. Mine let you. Six weeks of green tests never noticed, because the suite tested the code paths, not the claim. Release day caught it, because release day is when you actually read the artifact instead of asserting about it. I want to walk through this one slowly, because the failure shape applies to every security control you will ever ship, and most of them fail the same quiet way. What the Log Promised If you build agents that take real actions, you need an audit trail that survives two things: crashes, and tampering. Crashes are an engineering problem. Tampering is a trust problem. A tamper-evident log is the standard answer: if anyone edits an entry after the fact, the evidence of the edit is detectable. You are not preventing the change. You are making the change leave fingerprints. That is the claim. And a claim like that is easy to test in the small and impossible to test in the large. Your unit tests assert that the append function appends. They assert that the hash check fires when you mutate a byte. Green, green, green. None of those tests ever attempt the boring, realistic ways a log fails to be what its README says. What Release Day Does Differently Release day for me has a checklist, and the checklist is unglamorous. Read the artifact. Diff the contents against what you expect. Verify the integrity checks by hand, not by script. The thing you are about to tag gets treated as evidence first and software second. On this release, reading the artifact is exactly where the bug showed up. The tamper-evidence path had a defect that let an edit slip through quietly. I am keeping the mechanics general on purpose, because the specific bug matters less than where it was found, and the honest answer is that it was found by a human being reading the thing at tag time. Not by the suite. Not by the linter. By the one checkpoint in the whole pipeline where the artifact is examined as the thing it claims to be, rather than as code that compiles. It was one of five things release day caught that six weeks of green tests did not, which tells you something about the ratio. Why the Suite Could Not See It A test suite is a set of claims about behavior under conditions you imagined. A security property is a claim about behavior under conditions you did not. The suite proves the append function appends. The suite cannot prove the log resists tampering, because tampering is not a function, it is an adversary. Green CI is a statement about the paths you thought to check. Security properties live almost entirely in the paths you did not think to check. That is the whole reason the red team industry exists. So the honest conclusion is not \"write more tests.\" The honest conclusion is that some claims can only be checked by interrogating the artifact itself, and you need a recurring moment where that interrogation happens with human eyes on it. tip: Test the code, verify the artifact. Your suite proves the append function appends. Only reading the log at tag time proves the log is tamper-evident. The Release-Day Ritual That Came Out of It What I now do at every tag, by hand, no exceptions: Read the first and last entries. Do they match what the release notes say happened? Timestamps, actors, actions. Verify the integrity check by hand. Not with the script that the code ships. With a fresh command, typed by me, against the artifact as it exists on disk right now. Diff the artifact against expectations. Line count, entry count, whatever shape the log has. Anything surprising gets investigated before the tag goes out, not after. Never fix in bulk. If something is wrong, one fix, one re-verification, one at a time. Bulk fixes under release pressure are how a small anomaly becomes a hidden outage. The whole ritual takes maybe twenty minutes. It has caught, to date, five things that six weeks of suites did not. That is a pay rate I can live with. The Uncomfortable Generalization Here is the version of this story that applies to whatever you are building. Every security control you ship is a promise. The promise is checked by tests in the small and by reality in the large. Between those two sits a layer people skip: the recurring, manual, slightly paranoid inspection of the artifact as the thing it claims to be. Signature verification scripts that nobody has run against a known-bad input. Audit logs nobody has ever read end to end. Backup restores nobody has ever actually performed. \"Tamper-evident\" labels on logs nobody has attempted to tamper with, even as a game. These are all the same bug wearing different clothes. The control exists, it has tests, it is green, and nobody has ever once checked whether the claim survives contact with the artifact. Release day is the cheapest place to do that checking, because you are already there, and the stakes are already real, and the artifact is already the center of attention. You are not adding a process. You are moving attention you already have. So here is my question: what security claim does your system make that has never once been checked against the actual artifact, and when is that check scheduled next? If the honest answer is \"it is not,\" you now know what your next release day is for.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "ai",
+        "discuss",
+        "security",
+        "sdlc"
+      ],
+      "creator": [
+        "debashish ghosal"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-19 16:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-19 16:00:34",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fveus07mxuf7mt9u70vc8.png",
+      "video_url": null,
+      "source_id": "devto",
+      "source_name": "Dev Community",
+      "source_priority": 3727,
+      "source_url": "https://dev.to",
+      "source_icon": "https://i.newsdata.io/devto.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 3.91,
+        "neutral": 93.72,
+        "positive": 2.37
+      },
+      "ai_tag": [
+        "social media and internet",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "96d0322a1628eb626e08fb57f3132f1e",
+      "link": "https://www.ibcworldnews.com/news/mangaluru-faces-water-shutdown-on-dec-22",
+      "title": "Mangaluru faces water shutdown on Dec 22",
+      "description": "Residents of Bendurwell, Kadri, Surathkal, Panambur and other localities will go without piped water until 6 a.m. on Dec 23 while a 1,000 mm main pipeline is repaired.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "karnataka"
+      ],
+      "creator": [
+        "city hilights"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "business",
+        "environment",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-19 13:44:11",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-19 13:47:44",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "ibcworldnews",
+      "source_name": "Ibcworldnews",
+      "source_priority": 3842273,
+      "source_url": "https://ibcworldnews.com",
+      "source_icon": "https://i.newsdata.io/ibcworldnews.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 74.94,
+        "neutral": 24.48,
+        "positive": 0.58
+      },
+      "ai_tag": [
+        "energy",
+        "pollution"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1797687851544444707"
+}
