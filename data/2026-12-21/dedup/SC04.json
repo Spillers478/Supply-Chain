@@ -1,0 +1,47 @@
+{
+  "groups": {
+    "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling": "a",
+    "https://biztoc.com/x/3feab7cd076646cc": "a",
+    "https://biztoc.com/x/f81fe5779d5b7f57": "b",
+    "https://biztoc.com/x/c58e6d7f1cea1153": "a",
+    "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/": "a",
+    "https://www.business-standard.com/world-news/us-blacklists-51-entities-linked-to-semiconductor-cloud-computing-sectors-126121901004_1.html": "a",
+    "https://slashdot.org/firehose.pl?op=view&id=187104014": "a",
+    "https://www.zerohedge.com/geopolitical/us-threatens-african-sahel-states-sanctions-over-new-alliance-iran": "c",
+    "https://www.thehindubusinessline.com/news/world/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist/article71834090.ece": "a",
+    "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_0d641240-4107-42fa-9d82-af93961878ab": "a",
+    "https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html": "a",
+    "https://www.newkerala.com/news/a/us-officials-flag-possible-chip-export-lapses-851.htm": "d",
+    "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms": "e",
+    "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html": "f"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "Most outlets say the Entity List rule added 47 entities, but Business Standard reports 51 companies and individuals added.",
+      "sources": [
+        {
+          "source": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/us-blacklists-51-entities-linked-to-semiconductor-cloud-computing-sectors-126121901004_1.html",
+          "says": "US Commerce added 51 companies and individuals to the trade blacklist"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/3feab7cd076646cc",
+          "says": "The administration added 47 entities to the Entity List"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/c58e6d7f1cea1153",
+          "says": "Commerce added 47 companies and individuals, including three Japanese firms"
+        },
+        {
+          "source": "Digitimes",
+          "url": "https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html",
+          "says": "BIS added 47 entities across 12 destinations"
+        }
+      ]
+    }
+  ]
+}
