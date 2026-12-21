@@ -55,7 +55,6 @@
     "th-b173224d",
     "th-7e5ab932",
     "th-b3716820",
-    "th-4db2d929",
     "th-f3503362"
    ],
    "linked": []
@@ -68,7 +67,6 @@
     "th-76a8f515",
     "th-9a105405",
     "th-0f8eeae0",
-    "th-889d3370",
     "th-e80fddaa",
     "th-43efe78f",
     "th-253beac6",
@@ -88,6 +86,7 @@
     "th-5683407d",
     "th-b623e013",
     "th-5f13039a",
+    "th-4db2d929",
     "th-f704c54f"
    ],
    "linked": []
@@ -141,7 +140,9 @@
     "th-d329a222",
     "th-e13d77a8"
    ],
-   "linked": []
+   "linked": [
+    "th-310595bc"
+   ]
   },
   "SC13": {
    "home": [
@@ -331,7 +332,8 @@
    "id": "th-310595bc",
    "home": "SC10",
    "topics": {
-    "SC10": 4
+    "SC10": 3,
+    "SC12": 1
    },
    "n_articles": 4,
    "lead_url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
@@ -373,7 +375,7 @@
      "origin": "zerohedge.com"
     },
     {
-     "topic": "SC10",
+     "topic": "SC12",
      "url": "https://biztoc.com/x/4a42bf881380b851",
      "title": "US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount",
      "description": "US Intel Reportedly Blames Russia For Serbian TNT Plant Blast As Ukraine War Spillover Fears Mount\n \nSummary:\nNYT Reports US Intel to Blame Russia for Serbian TNT Factory Explosion \nFrom Cyberattacks to EU Defense Plant Fires: Where's the red line? \nSpillover\u2026",
@@ -600,7 +602,7 @@
     {
      "group": "a",
      "claim_type": "figures",
-     "summary": "Most outlets say the Entity List rule added 47 entities, but Business Standard reports 51 companies and individuals added.",
+     "summary": "Most outlets report 47 entities added to the Entity List, but Business Standard reports 51 companies and individuals.",
      "sources": [
       {
        "source": "Business Standard",
@@ -2174,46 +2176,6 @@
    "related": []
   },
   {
-   "id": "th-889d3370",
-   "home": "SC05",
-   "topics": {
-    "SC05": 1
-   },
-   "n_articles": 1,
-   "lead_url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
-   "lead_title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
-   "lead_source": "CNA",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "SC05",
-     "url": "https://www.channelnewsasia.com/commentary/singapore-us-tariffs-trade-savings-cpf-lazy-thinking-6727296",
-     "title": "Commentary: Why is Singapore a target of US tariffs? Blame lazy thinking",
-     "description": "To strengthen its economy against imagined enemies, the US is shifting goalposts and jumping at shadows, says economics professor Danny Quah from the Lee Kuan Yew School of Public Policy.",
-     "source": "CNA",
-     "publishedAt": "2026-12-19T22:00:00Z",
-     "domain": "channelnewsasia.com",
-     "category": "wire_primary",
-     "origin": "channelnewsasia.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 36.7,
-   "n_independent": 1,
-   "best_tier_weight": 1.0,
-   "components": {
-    "corroboration": 0.356,
-    "quality": 1.0,
-    "recency": 0.196,
-    "escalation": 0.181,
-    "severity": 0.5
-   },
-   "latest": "2026-12-19T22:00:00+00:00",
-   "rank": 40,
-   "top_rank": null,
-   "related": []
-  },
-  {
    "id": "th-b94708a3",
    "home": "SC09",
    "topics": {
@@ -2249,7 +2211,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 41,
+   "rank": 40,
    "top_rank": null,
    "related": []
   },
@@ -2289,7 +2251,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 42,
+   "rank": 41,
    "top_rank": null,
    "related": []
   },
@@ -2329,7 +2291,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-19T00:21:52+00:00",
-   "rank": 43,
+   "rank": 42,
    "top_rank": null,
    "related": []
   },
@@ -2369,7 +2331,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T04:20:00+00:00",
-   "rank": 44,
+   "rank": 43,
    "top_rank": null,
    "related": []
   },
@@ -2409,7 +2371,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-19T09:00:00+00:00",
-   "rank": 45,
+   "rank": 44,
    "top_rank": null,
    "related": []
   },
@@ -2449,7 +2411,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 46,
+   "rank": 45,
    "top_rank": null,
    "related": []
   },
@@ -2489,7 +2451,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-19T08:42:08+00:00",
-   "rank": 47,
+   "rank": 46,
    "top_rank": null,
    "related": []
   },
@@ -2529,7 +2491,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 48,
+   "rank": 47,
    "top_rank": null,
    "related": []
   },
@@ -2569,7 +2531,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-19T04:48:45+00:00",
-   "rank": 49,
+   "rank": 48,
    "top_rank": null,
    "related": []
   },
@@ -2609,7 +2571,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 50,
+   "rank": 49,
    "top_rank": null,
    "related": []
   },
@@ -2649,7 +2611,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-19T08:00:00+00:00",
-   "rank": 51,
+   "rank": 50,
    "top_rank": null,
    "related": []
   },
@@ -2689,47 +2651,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T09:40:00+00:00",
-   "rank": 52,
-   "top_rank": null,
-   "related": []
-  },
-  {
-   "id": "th-4db2d929",
-   "home": "SC04",
-   "topics": {
-    "SC04": 1
-   },
-   "n_articles": 1,
-   "lead_url": "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
-   "lead_title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-   "lead_source": "Economictimes.com",
-   "bluf_eligible": false,
-   "articles": [
-    {
-     "topic": "SC04",
-     "url": "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
-     "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-     "description": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export control\u2026",
-     "source": "Economictimes.com",
-     "publishedAt": "2026-12-19T04:13:14Z",
-     "domain": "economictimes.com",
-     "category": "unclassified",
-     "origin": "economictimes.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 33.6,
-   "n_independent": 1,
-   "best_tier_weight": 0.4,
-   "components": {
-    "corroboration": 0.356,
-    "quality": 0.4,
-    "recency": 0.099,
-    "escalation": 0.256,
-    "severity": 0.7
-   },
-   "latest": "2026-12-19T04:13:14+00:00",
-   "rank": 53,
+   "rank": 51,
    "top_rank": null,
    "related": []
   },
@@ -2769,7 +2691,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 54,
+   "rank": 52,
    "top_rank": null,
    "related": []
   },
@@ -2809,7 +2731,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-19T18:33:38+00:00",
-   "rank": 55,
+   "rank": 53,
    "top_rank": null,
    "related": []
   },
@@ -2849,7 +2771,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 56,
+   "rank": 54,
    "top_rank": null,
    "related": []
   },
@@ -2889,7 +2811,47 @@
     "severity": 0.6
    },
    "latest": "2026-12-19T15:20:00+00:00",
-   "rank": 57,
+   "rank": 55,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-4db2d929",
+   "home": "SC07",
+   "topics": {
+    "SC07": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+   "lead_title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+   "lead_source": "Economictimes.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC07",
+     "url": "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+     "title": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
+     "description": "U.S. stocks rose Friday, extending weekly gains as technology shares recovered. The Nasdaq gained 7.7% in three sessions, while semiconductor stocks climbed more than 15% on renewed buying. Micron fell despite earnings topping estimates, citing export control\u2026",
+     "source": "Economictimes.com",
+     "publishedAt": "2026-12-19T04:13:14Z",
+     "domain": "economictimes.com",
+     "category": "unclassified",
+     "origin": "economictimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 32.6,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.099,
+    "escalation": 0.256,
+    "severity": 0.6
+   },
+   "latest": "2026-12-19T04:13:14+00:00",
+   "rank": 56,
    "top_rank": null,
    "related": []
   },
@@ -2929,7 +2891,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 58,
+   "rank": 57,
    "top_rank": null,
    "related": []
   },
@@ -2969,7 +2931,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 59,
+   "rank": 58,
    "top_rank": null,
    "related": []
   },
@@ -3009,7 +2971,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 60,
+   "rank": 59,
    "top_rank": null,
    "related": []
   },
@@ -3049,7 +3011,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-20T04:30:00+00:00",
-   "rank": 61,
+   "rank": 60,
    "top_rank": null,
    "related": []
   },
@@ -3100,7 +3062,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-19T19:43:00+00:00",
-   "rank": 62,
+   "rank": 61,
    "top_rank": null,
    "related": []
   },
@@ -3140,7 +3102,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-20T06:45:04+00:00",
-   "rank": 63,
+   "rank": 62,
    "top_rank": null,
    "related": []
   },
@@ -3180,7 +3142,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-20T05:13:04+00:00",
-   "rank": 64,
+   "rank": 63,
    "top_rank": null,
    "related": []
   },
@@ -3220,7 +3182,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 65,
+   "rank": 64,
    "top_rank": null,
    "related": []
   },
@@ -3260,7 +3222,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-19T18:16:31+00:00",
-   "rank": 66,
+   "rank": 65,
    "top_rank": null,
    "related": []
   },
@@ -3300,7 +3262,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-19T21:15:45+00:00",
-   "rank": 67,
+   "rank": 66,
    "top_rank": null,
    "related": []
   }

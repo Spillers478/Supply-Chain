@@ -12,14 +12,13 @@
     "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_0d641240-4107-42fa-9d82-af93961878ab": "a",
     "https://www.digitimes.com/news/a20261219VL200/entity-list-taiwan-nvidia-cloud-ubitus.html": "a",
     "https://www.newkerala.com/news/a/us-officials-flag-possible-chip-export-lapses-851.htm": "d",
-    "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms": "e",
-    "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html": "f"
+    "https://www.business-standard.com/world-news/trump-calls-china-global-centre-of-chipmaking-in-slight-to-taiwan-126121900119_1.html": "e"
   },
   "contradictions": [
     {
       "group": "a",
       "claim_type": "figures",
-      "summary": "Most outlets say the Entity List rule added 47 entities, but Business Standard reports 51 companies and individuals added.",
+      "summary": "Most outlets report 47 entities added to the Entity List, but Business Standard reports 51 companies and individuals.",
       "sources": [
         {
           "source": "Business Standard",

@@ -9,8 +9,8 @@
     },
     "SC02": {
       "retrieved": 16,
-      "kept_here": 1,
-      "moved_out": 4,
+      "kept_here": 0,
+      "moved_out": 5,
       "discarded": 11,
       "unclassified": 0
     },
@@ -30,9 +30,9 @@
     },
     "SC05": {
       "retrieved": 25,
-      "kept_here": 14,
+      "kept_here": 13,
       "moved_out": 0,
-      "discarded": 11,
+      "discarded": 12,
       "unclassified": 0
     },
     "SC06": {
@@ -44,8 +44,8 @@
     },
     "SC07": {
       "retrieved": 20,
-      "kept_here": 3,
-      "moved_out": 5,
+      "kept_here": 4,
+      "moved_out": 4,
       "discarded": 12,
       "unclassified": 0
     },
@@ -65,8 +65,8 @@
     },
     "SC10": {
       "retrieved": 18,
-      "kept_here": 8,
-      "moved_out": 3,
+      "kept_here": 6,
+      "moved_out": 5,
       "discarded": 7,
       "unclassified": 0
     },
@@ -107,9 +107,9 @@
     }
   },
   "totals": {
-    "kept": 86,
-    "reassigned": 30,
-    "discarded": 116,
+    "kept": 83,
+    "reassigned": 32,
+    "discarded": 117,
     "unclassified": 0
   },
   "failed_topics": [],
