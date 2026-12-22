@@ -1,0 +1,270 @@
+{
+  "articles": [
+    {
+      "title": "Cheap, Capable, Everywhere, and Insecure: What America\u2019s Crane Problem Says About Chinese AI",
+      "url": "https://www.thecipherbrief.com/cheap-capable-everywhere-and-insecure-what-americas-crane-problem-says-about-chinese-ai",
+      "description": "Visit almost any major U.S. container terminal and you'll see the port's name painted on the cranes, but you won't see the name of the company that built most of them. Nearly 80% of the ship-to-shore cranes at American ports were made by ZPMC, a Chinese state-owned manufacturer. That didn't happen through intentional carelessness. Port authorities buy cranes through competitive bids and technical evaluations, sometimes with federal grant dollars. ZPMC won those competitions for decades because, as Congressional House investigators later found, Beijing's backing enabled it to submit unusually low bids. Rational on paper, risky in practice Every procurement team judged cranes simply on price and performance. National security wasn't on the list, and by the time it was, more than 200 ZPMC cranes were operating at U.S. ports. Those cranes aren't background equipment. U.S. seaports handle more than 99% of the country's overseas cargo by volume and 65% by value, and ship-to-shore cranes are what move containers between ship and dock. When the West Coast ports locked out workers for 10 days in 2002, it cost the economy an estimated $1 billion a day. The military depends on the same docks with more than 90% of military cargo in U.S. war plans moving by sea, much of it through commercial container ports like Long Beach, Oakland, and Savannah. In 2024, a joint House investigation found cellular modems on ZPMC cranes that no U.S. port had requested and no contract mentioned. Some had active connections to the cranes' operational components. Modems on cranes aren't unusual, but investigators concluded these were meant to collect usage data and called them a significant backdoor. In 2020, the Pentagon added ZPMC's major shareholder, China Communications Construction Company, to its list of companies owned or controlled by China's military. By then, ZPMC had been selling cranes to U.S. ports for decades and had repeatedly requested remote access to its cranes on the West Coast. In February 2024, CISA, the NSA, and the FBI warned that Volt Typhoon, a Chinese state-sponsored hacking group, was pre-positioning inside U.S. transportation, energy, water, and communications networks so it could disrupt them in a crisis. A device that tracks which containers move where, at ports that ship U.S. military cargo, gives Beijing two things at once: a steady stream of intelligence and a ready means of disruption \u2013 with neither requiring war as a precondition. Washington didn't act until 2024, when the White House announced more than $20 billion over five years for port infrastructure, including the first U.S. crane manufacturing in about 30 years. It has since placed a 25% tariff on Chinese-made cranes and approved a 100% duty, though the higher rate is on hold until at least January 2027 while talks with Beijing continue. ZPMC's order book shows no cranes headed to U.S. customers in 2027 or 2028. But no rule retires the cranes already in place, and a ship-to-shore crane typically lasts 20 to 25 years - a ZPMC crane delivered in 2025 could still be moving cargo in 2050. That's the true cost of finding a critical dependency late: you pay to fix it, and then you live with it anyway. AI models are on the same path, but this time the damage could be worse, because the product is free, it spreads in months instead of decades, and once it's running inside your systems, unlike the cranes, there's no modem to find and remove. Beijing funds the discount Chinese AI labs are running ZPMC's play at software speed. Beijing launched a 60 billion yuan ($8.2 billion) national AI investment fund in 2025, and cities from Shanghai to Shenzhen hand out compute vouchers that cover much of the cost of training and running models. The labs then give the models away. OpenRouter, a major developer gateway, estimates Chinese open models cost 60-90% less than leading U.S. offerings. Developers noticed. On OpenRouter, Chinese models went from about 1% of tokens processed in late 2024 to 57-67% by September 2026. On Hugging Face, the largest public library of AI models, Chinese models accounted for 41% of downloads between February 2025 and February 2026, ahead of U.S. models at 36.5%. Cranes took decades to reach saturation. Models did it in about 18 months, with no procurement review in the way. Free also buys something a low bid never could: the default choice. By September 2025, 63% of new fine-tuned models on Hugging Face were based on Chinese models. Alibaba's Qwen family alone has more than 100,000 derivatives there. Every team that starts from one makes the next switch harder. \"We run it ourselves\" isn't the answer The common pushback is that open-weight models run on your own servers, so no data goes to Beijing. That addresses data leaving your network, not what the model does while it runs inside your network, writing your code and shaping your decisions. In late 2025, CrowdStrike found DeepSeek-R1 wrote code with severe vulnerabilities up to 50% more often when prompts mentioned topics Beijing considers sensitive. In June 2026, Booz Allen reported that three of four Chinese coding models it tested wrote more vulnerable code when told the user worked for the U.S. government. In October, researchers traced that behavior to the model's weights, the trained parameters that make up the model itself. Even explicitly instructing the model to write secure code didn't fix it. There is no public, independently verified evidence that Beijing deliberately planted a backdoor in a released model. But whether these behaviors were designed or are a side effect of state-mandated alignment, the result for a U.S. buyer is the same: the model writes weaker code because of who you are. And Chinese companies are legally obligated to cooperate with state intelligence work. The bill always comes, it's just a matter of time Telecom shows what that bill looks like. In 2020, Congress ordered carriers to remove Huawei and ZTE equipment from U.S. networks. Removing it was estimated at $4.98 billion, Congress initially approved $1.9 billion, and most carriers faced a May 2026 deadline to finish, six years after the law passed. AI will be harder to remove than routers or cranes. A model gets copied, fine-tuned, and folded into products that don't name their origins. The FY2026 NDAA ordered DeepSeek out of Defense Department systems, but that covers one company, and the federal review process for AI models exempts open models, including many Chinese ones. You can't remove what you can't find. We didn't lose the ports to bad inspections The crane story usually gets told as a security failure, but it's really a competition failure. PACECO, an American company, built the first dedicated container crane in 1958. Over the next two decades, Japanese and Korean manufacturers copied its design and undercut it on cost. In 1988, Japan's Mitsui bought PACECO, and U.S. crane production ended. By the time cranes became a national security concern, there was no domestic-made crane to buy at any price. That was the limit of Washington's crane response: it could keep new Chinese cranes out, but it couldn't put American ones in their place. Tariffs and inspections slowed new orders, but they couldn't create a supplier that didn't exist. Telecom followed the same arc: by the time Huawei became a threat, no American company made a full line of cellular network equipment as an alternative. Restrictions buy time, but only a competitive alternative ends a dependency. AI is at that point now. The strongest American models mostly sit behind paid APIs, while more and more of the best free ones come from China. Washington sees the gap: the 2025 AI Action Plan calls for leading American open models, and OpenAI's open-weight releases and projects like ATOM are a start. But China still leads in downloads, derivatives and, on many benchmarks, capability. Closing that gap means doing for open American models what we waited 30 years to do for cranes: fund the research and the compute, give U.S.-origin models a preference in federal buying the way Buy America does for steel, and make the trusted option the affordable, easy default. A lesson we've already paid for The ports didn't err by buying good, affordable cranes. They erred by treating price as the determining factor and asking what else came in the box only after the cranes were already moving cargo. AI buyers are making the same trade today, choosing models by the cost per token and asking about everything else later. We're haggling in the market square for the lowest price while the Chinese are playing the long game. AI compresses every part of that timeline. A crane takes about two years to go from order to operation. A model arrives in a download. The cranes carried our cargo, but these models will carry our decisions. We already paid $20 billion to learn this lesson once. Making the same mistake again will incur a far greater price in our national security.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "The Cipher Brief"
+      },
+      "_provider": "newsdata.io",
+      "region": "NAM",
+      "sector": "LOGISTICS",
+      "_original_topic_id": "SC02"
+    },
+    {
+      "title": "China exporting cheaper goods to the US as more tariffs loom",
+      "url": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom/",
+      "description": "Washington\u2019s introduction of new trade measures against Beijing has resulted in a substantive downward shift in the value of goods from China since April 2025, according to economist and logistics consultant Walter Kemmsies. Mr Kemmsies told The Loadstar the value of those imports had fallen almost 33%, while tonnage declined 9%, suggesting trade with China was changing, rather than disappearing from the American market. \u201cThis implies that US imports from China have ... The post China exporting cheaper goods to the US as more tariffs loom appeared first on The Loadstar .",
+      "content": null,
+      "publishedAt": "2026-12-22T12:08:41Z",
+      "source": {
+        "name": "The Loadstar"
+      },
+      "_provider": "rss",
+      "region": "EAS",
+      "sector": "MULTI"
+    },
+    {
+      "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
+      "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
+      "description": "A federal trade judge has ordered Customs to refund as much as $30 billion in illegally collected IEEPA tariffs to importers that never filed their own lawsuits. The post Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion appeared first on FreightWaves .",
+      "content": null,
+      "publishedAt": "2026-12-21T16:16:05Z",
+      "source": {
+        "name": "FreightWaves"
+      },
+      "_provider": "rss",
+      "region": "NAM",
+      "sector": "MULTI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Jalopnik"
+      },
+      "author": "Andy Kalmowitz",
+      "title": "Car Prices Will Likely Go Up As Automakers Stop Absorbing Tariff Costs In 2027",
+      "description": "Plus, General Motors is making Tomahawk missile parts, Jaguar-Land Rover takes its fight over the the alleged BYD Ti7 copycat to Australia and more.",
+      "url": "https://www.jalopnik.com/2352327/car-prices-go-up-tariff-costs-2027/",
+      "urlToImage": "https://www.jalopnik.com/img/gallery/car-prices-will-likely-go-up-as-automakers-stop-absorbing-tariff-costs-in-2027/l-intro-1797866082.jpg",
+      "publishedAt": "2026-12-21T15:16:06Z",
+      "content": "Following all of the tariff hullabaloo President Trump stirred up over the past few years, General Motors made the decision to relocate suppliers from China. Well, it seems that it's reversing course\u2026 [+3111 chars]",
+      "region": "NAM",
+      "sector": "AUTO"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Amiti Sen",
+      "title": "Farmers seek full disclosure of India-US trade deal, threaten protests",
+      "description": "Farmers demand full disclosure, parliamentary scrutiny, and nationwide consultations on the India-US trade deal, threatening protests and port blockades.",
+      "url": "https://www.thehindubusinessline.com/economy/farmers-seek-full-disclosure-of-india-us-trade-deal-threaten-protests/article71841741.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/h1f0zf/article71841973.ece/alternates/LANDSCAPE_1200/20261221365L.jpg",
+      "publishedAt": "2026-12-21T14:43:18Z",
+      "content": "Farmer groups have demanded the public release of the complete India-US trade agreement, including tariff schedules, import quotas, and all commitments, and called for an independent assessment of it\u2026 [+3447 chars]",
+      "region": "SAS",
+      "sector": "AGRI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Www.gov.uk"
+      },
+      "author": "Department for Business, Innovation, Science and Trade",
+      "title": "Support for vital auto industry as UK and EU agree electric vehicles will avoid tariffs",
+      "description": "Deal gives greater certainty to vital auto sector and is further proof of the government\u2019s EU reset agenda in action,",
+      "url": "https://www.gov.uk/government/news/support-for-vital-auto-industry-as-uk-and-eu-agree-electric-vehicles-will-avoid-tariffs",
+      "urlToImage": "https://assets.publishing.service.gov.uk/media/5e59279b86650c53b2cefbfe/placeholder.jpg",
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "content": "The UK auto industry has today (21 December) been given protection from potential tariffs on UK exports to the EU thanks to a new agreement for electric vehicles (EVs) and batteries.\u00a0\r\n\n\nThe deal giv\u2026 [+2286 chars]",
+      "region": "EUR",
+      "sector": "AUTO"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BusinessLine"
+      },
+      "author": "Gulzar Bhat",
+      "title": "Kashmir\u2019s walnut growers face fresh competition as trade deal opens door to preferential US imports",
+      "description": "Under the newly concluded interim trade agreement, the US will receive limited preferential access through a tariff-rate quota mechanism, allowing a specified quantity of American walnuts to enter India at a lower import duty",
+      "url": "https://www.thehindubusinessline.com/news/kashmirs-walnut-growers-face-fresh-competition-as-trade-deal-opens-door-to-preferential-us-imports/article71840239.ece",
+      "urlToImage": "https://bl-i.thgim.com/public/incoming/sqqoq0/article71424014.ece/alternates/LANDSCAPE_1200/PTI09_07_2025_000277B.jpg",
+      "publishedAt": "2026-12-21T06:36:26Z",
+      "content": "Kashmirs walnut industry, already grappling with growing competition from imported varieties and declining market prices, could face fresh pressure following Indias interim trade agreement with the U\u2026 [+3214 chars]",
+      "region": "SAS",
+      "sector": "AGRI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Insurance Journal"
+      },
+      "author": "Zoe Tillman",
+      "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US",
+      "description": "A trade judge ordered the US government to process tariff refunds for tens of thousands of importers covered by a class action opposed by the Justice Department, teeing up potential new litigation over billions of dollars in levies that the \u2026",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/21/896577.htm",
+      "urlToImage": "https://www.insurancejournal.com/app/uploads/2026/12/shipping-containers-port-Bloomberg-scaled.jpg",
+      "publishedAt": "2026-12-21T06:02:06Z",
+      "content": "A trade judge ordered the US government to process tariff refunds for tens of thousands of importers covered by a class action opposed by the Justice Department, teeing up potential new litigation ov\u2026 [+2801 chars]",
+      "region": "NAM",
+      "sector": "MULTI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Naturalnews.com"
+      },
+      "author": "Douglas Harrington",
+      "title": "U.S. Agrees to Expand Tariff Refund Access for Smaller Importers Under Court Order",
+      "description": "The Trump administration agreed on Friday, Dec. 19, 2026, to begin processing potentially billions of dollars in refunds for smaller importers who were excluded from earlier reimbursements for tariff payments that the U.S. Supreme Court said were illegally co\u2026",
+      "url": "https://www.naturalnews.com/2026-12-21-us-expand-tariff-refund-access-smaller-importers.html",
+      "urlToImage": "https://www.naturalnews.com/wp-content/uploads/sites/91/2026/12/ieepa-tariff-refunds-supreme-court-tariff-ruling-international-emergency-economic-powers-act-8195-b819c109-original.jpg",
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "content": "The Trump administration agreed on Friday, Dec. 19, 2026, to begin processing potentially billions of dollars in refunds for smaller importers who were excluded from earlier reimbursements for tariff\u2026 [+7278 chars]",
+      "region": "NAM",
+      "sector": "MULTI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Livemint"
+      },
+      "author": "Sounak Mukhopadhyay",
+      "title": "Jaipur\u2019s centuries-old jewellery legacy shines globally as hopes of US tariff relief lift India\u2019s gemstone export sector",
+      "description": "Jaipur\u2019s centuries-old jewellery industry is drawing global luxury brands with its renowned gemstones and handcrafted traditions. After losing nearly 40% of its export business in 2025, the sector sees hope in a proposed India-US trade agreement.",
+      "url": "https://www.livemint.com/industry/manufacturing/jaipurs-centuries-old-jewellery-legacy-shines-globally-as-hopes-of-us-tariff-relief-lift-india-s-gemstone-export-sector-11797825440777.html",
+      "urlToImage": "https://www.livemint.com/lm-img/img/2026/12/21/1600x900/logo/Gold_Jwl_1797825798837_qpVd_1797825802989_MeM5_d1f0301f-ca0b-4ce9-9caa-09bf993cfd8f_1qok.jpg",
+      "publishedAt": "2026-12-21T04:05:40Z",
+      "content": "Jaipur's centuries-old jewellery industry is attracting attention from global luxury brands. The Pink City is India's largest exporter of coloured gemstones. Its market is worth \u20b918,000 crore, includ\u2026 [+2778 chars]",
+      "region": "SAS",
+      "sector": "MINERALS"
+    },
+    {
+      "source": {
+        "id": "the-times-of-india",
+        "name": "The Times of India"
+      },
+      "author": "ET Online",
+      "title": "\u2018Kashi biscuits reach Oman\u2019: PM Modi explains trade deal benefits, eyes 45% of global economy",
+      "description": "<p>A small biscuit manufacturer in Varanasi exported 40 tonnes of biscuits to Oman within a month of the India-Oman trade agreement coming into force. Prime Minister Narendra Modi highlighted the development as an example of how India's trade deals are helpin\u2026",
+      "url": "https://economictimes.indiatimes.com/news/india/kashi-biscuits-reach-oman-pm-modi-explains-trade-deal-benefits-eyes-45-of-global-economy/videoshow/136907934.cms",
+      "urlToImage": "https://img.etimg.com/thumb/msid-136907934,width-1200,height-900,overlay-economictimes/news/india/kashi-biscuits-reach-oman-pm-modi-explains-trade-deal-benefits-eyes-45-of-global-economy.jpg",
+      "publishedAt": "2026-12-21T01:38:02Z",
+      "content": "A small biscuit manufacturer in Varanasi exported 40 tonnes of biscuits to Oman within a month of the India-Oman trade agreement coming into force. Prime Minister Narendra Modi highlighted the develo\u2026 [+361 chars]",
+      "region": "SAS",
+      "sector": "AGRI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "There will be no escape from inflation in 2027 as Corporate America\u2019s price hikes and Trump\u2019s new tariffs take hold\u2014also, don\u2019t forget the Iran war",
+      "description": "Wall Street expects inflation will cool off next year as energy prices ease while the AI boom slows and loosens costs for chips and other tech inputs. \nBut the start of a new year is typically a time for companies to roll out higher prices after holiday disco\u2026",
+      "url": "https://biztoc.com/x/e1ad285afb8cc949",
+      "urlToImage": "https://cdn.biztoc.com/e1ad285afb8cc949_s.webp",
+      "publishedAt": "2026-12-21T01:14:59Z",
+      "content": "Wall Street expects inflation will cool off next year as energy prices ease while the AI boom slows and loosens costs for chips and other tech inputs. But the start of a new year is typically a time \u2026 [+146 chars]",
+      "region": "NAM",
+      "sector": "MULTI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Taipei Annabelle Shu",
+      "title": "Taiwan's zero tariff on US cars unlikely before Lunar New Year as Section 301 process drags on",
+      "description": "Taiwan's pledge to scrap its 17.5% import tariff on US-made passenger cars is unlikely to be finalized before the Lunar New Year holiday in early February 2027, Taiwanese auto industry sources said, as a change in the legal basis for US tariffs means the bila\u2026",
+      "url": "https://www.digitimes.com/news/a20261221PD205/taiwan-2027-market-investigation-testing.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261221PD205_files/2_b.jpg",
+      "publishedAt": "2026-12-21T00:06:03Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the\u2026 [+288 chars]",
+      "region": "EAS",
+      "sector": "AUTO"
+    },
+    {
+      "source": {
+        "id": "fortune",
+        "name": "Fortune"
+      },
+      "author": "Jason Ma",
+      "title": "There will be no escape from inflation in 2027 as Corporate America\u2019s price hikes and Trump\u2019s new tariffs take hold\u2014also, don\u2019t forget the Iran war",
+      "description": "In the first quarter of 2027, \u201cyou\u2019re going to see a significant amount of effort on price increases, and a higher than normal percentage of them will stick.\u201d",
+      "url": "https://fortune.com/2026/12/20/inflation-outlook-2027-fed-rates-corporate-america-price-hikes-trump-tariffs-oil-iran-war/",
+      "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307784849-e1797805969307.jpg",
+      "publishedAt": "2026-12-20T23:57:03Z",
+      "content": "Wall Street expects inflation will cool off next year as energy prices ease while the AI boom slows and loosens costs for chips and other tech inputs. But the start of a new year is typically a time \u2026 [+5208 chars]",
+      "region": "NAM",
+      "sector": "MULTI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Trump: Tariffs bringing companies back into US",
+      "description": "United States President Donald Trump reiterated on Sunday that tariffs are bringing back manufacturing to America. In a Truth Social post, he pointed to the example of a Canadian company, Stanpac, whi...",
+      "url": "https://biztoc.com/x/41e3d1a573697cb2",
+      "urlToImage": "https://cdn.biztoc.com/41e3d1a573697cb2_s.webp",
+      "publishedAt": "2026-12-20T22:25:07Z",
+      "content": "United States President Donald Trump reiterated on Sunday that tariffs are bringing back manufacturing to America. In a Truth Social post, he pointed to the example of a Canadian company, Stanpac, wh\u2026 [+69 chars]",
+      "region": "NAM",
+      "sector": "MULTI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Biztoc.com"
+      },
+      "author": null,
+      "title": "Costco is slashing prices on these popular items thanks to a massive tariff windfall",
+      "description": "Costco shoppers can look forward to lower prices on popular items in the new year.\nExecutives of the grocery warehouse giant announced Costco is using millions of dollars in tariff refunds to slash prices on popular products, passing nearly $490 million in sa\u2026",
+      "url": "https://biztoc.com/x/1f54aa4d2b084667",
+      "urlToImage": "https://cdn.biztoc.com/1f54aa4d2b084667_s.webp",
+      "publishedAt": "2026-12-20T19:20:37Z",
+      "content": "Costco shoppers can look forward to lower prices on popular items in the new year.Executives of the grocery warehouse giant announced Costco is using millions of dollars in tariff refunds to slash pr\u2026 [+148 chars]",
+      "region": "NAM",
+      "sector": "MULTI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "New York Post"
+      },
+      "author": "Andrea Palladino",
+      "title": "Costco is slashing prices on these popular items thanks to a massive tariff windfall",
+      "description": "Costco shoppers can look forward to lower prices on popular items in the new year.",
+      "url": "https://nypost.com/2026/12/20/lifestyle/costco-announces-major-price-drops-using-supreme-court-tariff-rebates/",
+      "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152752752.jpg?quality=75&strip=all&w=1200",
+      "publishedAt": "2026-12-20T15:55:56Z",
+      "content": "Costco shoppers can look forward to lower prices on popular items in the new year.\r\nExecutives of the grocery warehouse giant announced Costco is using millions of dollars in tariff refunds to slash \u2026 [+3216 chars]",
+      "region": "NAM",
+      "sector": "MULTI"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Zerohedge.com"
+      },
+      "author": "Tyler Durden",
+      "title": "A ProSec Driven Trade and Tariff Policy",
+      "description": "A ProSec Driven Trade and Tariff Policy\n\n Submitted by Peter Tchir, Academy Securities \u2014 December 20, 2026\r\nBefore we jump into today\u2019s report, let\u2019s just spend a couple of minutes on our market outlook for this week: Santa Rally. On Thursday, in A Big Day fo\u2026",
+      "url": "https://www.zerohedge.com/markets/prosec-driven-trade-and-tariff-policy",
+      "urlToImage": "https://files.zhedge.com/cdn-cgi/image/width=1200,quality=85,format=auto/https://cms.zerohedge.com/sites/default/files/2026-12/lutnick%20testimony.jpg",
+      "publishedAt": "2026-12-20T23:00:00Z",
+      "content": "Submitted by Peter Tchir, Academy Securities December 20, 2026\r\nBefore we jump into todays report, lets just spend a couple of minutes on our market outlook for this week: Santa Rally. On Thursday, i\u2026 [+15668 chars]",
+      "region": "NAM",
+      "sector": "MULTI",
+      "_original_topic_id": "SC07"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "groups": {
+    "https://trak.in/stories/us-blacklists-51-entities-ai-chips-cloud-tech/": "a",
+    "https://m.economictimes.com/tech/technology/singapore-widens-megaspeed-probe-to-three-more-companies/articleshow/136922929.cms": "c",
+    "https://biztoc.com/x/0c6b148f952cc9d5": "b",
+    "https://wccftech.com/us-targets-china-dram-tsv-hybrid-bonding-tools/": "b",
+    "https://biztoc.com/x/e07fdb114965a5aa": "b",
+    "https://biztoc.com/x/7efe6107e3b7186c": "b",
+    "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html": "b",
+    "https://biztoc.com/x/c0285435cda4e110": "b",
+    "https://www.freemalaysiatoday.com/category/nation/2026/12/21/ministry-tells-data-centres-to-avoid-new-deals-with-us-blacklisted-firms": "a",
+    "https://www.channelnewsasia.com/world/us-senate-passes-ai-chip-export-control-legislation-6728331": "b",
+    "https://biztoc.com/x/afeab8a95aab2a84": "b",
+    "https://www.digitimes.com/news/a20261221PD228/ubitus-entity-list-nvidia-taiwan-chips.html": "a",
+    "https://www.digitimes.com/news/a20261221VL217/data-center-telecom-data-chips.html": "d",
+    "https://www.naturalnews.com/2026-12-21-senators-parties-nvidia-ai-chip-crackdown.html": "b",
+    "https://timesofindia.indiatimes.com/technology/tech-news/senate-democratic-leader-chuck-schumer-puts-up-a-giant-stop-sign-for-nvidia-ceo-jensen-huang-as-chip-export-bill-passes/articleshow/136911429.cms": "b",
+    "https://biztoc.com/x/582c717add253f54": "a",
+    "https://biztoc.com/x/bd3d5b72cc2d068f": "b",
+    "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal": "b",
+    "https://www.digitimes.com/news/a20261218PD230/semiconductors-equipment-usa-china-rare-earth-asml-tsmc.html": "e",
+    "https://www.southshorepress.com/business/senate-chip-export-controls-ignore-chinas-rare-earth-grip-ac4dc92d": "f",
+    "https://www.ibtimes.com.au/us-congress-china-ai-chip-export-controls-trump-1881491": "g",
+    "https://biztoc.com/x/4be13623cb6985a4": "h",
+    "https://hardware.slashdot.org/story/26/12/20/202244/the-us-senate-just-passed-sweeping-ai-chip-export-controls-setting-up-house-vote": "b",
+    "https://nypost.com/2026/12/20/opinion/fast-takes-tighten-controls-on-chip-exports-quit-funding-billionaires-stadiums-and-other-commentary/": "i",
+    "https://biztoc.com/x/b871a2c1de1b8c38": "j"
+  },
+  "contradictions": [
+    {
+      "group": "a",
+      "claim_type": "figures",
+      "summary": "One source says the US added 51 entities to the Entity List, while others say 47 companies and individuals were added.",
+      "sources": [
+        {
+          "source": "Trak.in",
+          "url": "https://trak.in/stories/us-blacklists-51-entities-ai-chips-cloud-tech/",
+          "says": "US blacklists 51 entities across 12 countries"
+        },
+        {
+          "source": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/21/ministry-tells-data-centres-to-avoid-new-deals-with-us-blacklisted-firms",
+          "says": "Nine entities with local links are among 47 blacklisted by Washington"
+        },
+        {
+          "source": "Digitimes",
+          "url": "https://www.digitimes.com/news/a20261221PD228/ubitus-entity-list-nvidia-taiwan-chips.html",
+          "says": "Commerce added 47 companies and individuals on December 18"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/582c717add253f54",
+          "says": "Commerce added 47 companies and individuals, including three Japanese firms"
+        }
+      ]
+    }
+  ]
+}
