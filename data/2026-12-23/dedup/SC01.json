@@ -1,0 +1,48 @@
+{
+  "groups": {
+    "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/": "a",
+    "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/": "b",
+    "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/": "c",
+    "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis": "d",
+    "https://theloadstar.com/mscs-zephyr-service-to-become-asia-europe-west-africa-string/": "e",
+    "https://www.business-standard.com/external-affairs-defence-security/news/india-has-shared-certain-ideas-with-both-russia-and-ukraine-mea-126122201339_1.html": "f",
+    "https://biztoc.com/x/11576c117442c3a0": "g",
+    "https://www.moneycontrol.com/news/business/markets/asian-paints-indigo-fall-up-to-2-4-as-crude-oil-holds-above-90-paint-tyre-and-aviation-stocks-slide-14109281.html": "h",
+    "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html": "g",
+    "https://www.business-standard.com/world-news/lpg-tanker-with-5-indian-seafarers-hit-by-projectile-in-strait-of-hormuz-126122200507_1.html": "i",
+    "https://www.channelnewsasia.com/business/oil-prices-rise-shipping-risks-offsets-rising-supply-in-middle-east-6730986": "j",
+    "https://www.channelnewsasia.com/business/oil-prices-little-changed-rising-supply-in-middle-east-offsets-shipping-risks-6730986": "j",
+    "https://biztoc.com/x/9720cb6f1e4636fd": "k",
+    "https://www.ibtimes.com.au/iran-challenge-us-blockade-strait-hormuz-1881503": "l",
+    "https://www.zerohedge.com/political/no-rubio-admits-us-no-closer-ending-iran-war-two-more-ships-burn-hormuz": "l",
+    "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/": "m",
+    "https://eastleighvoice.co.ke/business/437260/oil-prices-approach-sh11732-as-fresh-tanker-attacks-in-strait-of-hormuz-escalate-supply-fears": "n",
+    "https://www.thegatewaypundit.com/2026/12/iranian-general-threatens-preemptive-strikes-u-s-blockade/": "g",
+    "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o": "o",
+    "http://prsync.com/grand-view-signal/global-freight-in-november--why-route-level-trends-matter-5216236/": "p",
+    "https://www.nationthailand.com/news/world/40074954": "q",
+    "https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/": "r",
+    "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/": "s",
+    "https://www.businessworld.in/article/india-shares-proposals-with-russia-ukraine-to-protect-black-sea-shipping-energy-infrastructure-639526": "f",
+    "https://tribuneonlineng.com/germany-france-uk-others-demand-safe-passage-through-key-shipping-routes/": "t"
+  },
+  "contradictions": [
+    {
+      "group": "j",
+      "claim_type": "figures",
+      "summary": "The two versions of the Dec 22 oil market report disagree on the direction of the Brent price move: one says it rose, the other says it fell.",
+      "sources": [
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/business/oil-prices-rise-shipping-risks-offsets-rising-supply-in-middle-east-6730986",
+          "says": "Oil prices rose on Tuesday, with Brent futures up, as shipping attack risks outweighed rising Saudi exports."
+        },
+        {
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/business/oil-prices-little-changed-rising-supply-in-middle-east-offsets-shipping-risks-6730986",
+          "says": "Oil prices barely moved on Tuesday, with Brent futures down, as rising Middle East supply offset shipping risks."
+        }
+      ]
+    }
+  ]
+}
