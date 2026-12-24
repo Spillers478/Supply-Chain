@@ -1,0 +1,4335 @@
+{
+ "date": "2026-12-24",
+ "labels": {
+  "SC01": "Shipping Chokepoints & Maritime Disruption",
+  "SC02": "Disasters Hitting Production & Logistics",
+  "SC03": "Ports, Rail & Trucking Disruption",
+  "SC04": "Sanctions, Export Controls & Entity Listings",
+  "SC05": "Tariffs & Trade Policy",
+  "SC06": "Critical Minerals & Rare Earths",
+  "SC07": "Semiconductors & Electronics",
+  "SC08": "Energy & Fuel Supply",
+  "SC09": "Food, Fertilizer & Agricultural Supply",
+  "SC10": "Plant Incidents & Force Majeure",
+  "SC11": "Cyberattacks on Logistics & Manufacturing",
+  "SC12": "Defense Industrial Base",
+  "SC13": "Pharmaceutical & Medical Supply",
+  "SC14": "Supplier & Carrier Insolvency",
+  "SC15": "Industrial Labor Actions"
+ },
+ "sections": {
+  "SC01": {
+   "home": [
+    "th-99a0ee1e",
+    "th-be761b05",
+    "th-c2764468",
+    "th-e60fe44a",
+    "th-53253b64",
+    "th-fd46ce98",
+    "th-040511ad",
+    "th-d1902bb6",
+    "th-9843dfdc",
+    "th-6112fc1a",
+    "th-b11f8dd6",
+    "th-85bb0696",
+    "th-a7eb4ab4",
+    "th-31af5e84",
+    "th-1de1c85d",
+    "th-6e752f9e",
+    "th-26a65756",
+    "th-651321ad",
+    "th-8b79c40a",
+    "th-7cdd8461",
+    "th-d5765f1c",
+    "th-1e7fb425",
+    "th-9b15b500",
+    "th-72afb002"
+   ],
+   "linked": []
+  },
+  "SC02": {
+   "home": [
+    "th-33acd40b"
+   ],
+   "linked": []
+  },
+  "SC03": {
+   "home": [
+    "th-4ffe2aa7",
+    "th-c8eaaa14",
+    "th-2ef3f717",
+    "th-6ca43da4",
+    "th-5628d8fc"
+   ],
+   "linked": []
+  },
+  "SC04": {
+   "home": [
+    "th-84296f7f",
+    "th-776929b5",
+    "th-3de507b1",
+    "th-d0d611a2",
+    "th-a502fb62",
+    "th-beb34093",
+    "th-06c31de9",
+    "th-ab63b72e",
+    "th-68c1638a",
+    "th-de0cd154",
+    "th-d6142cab",
+    "th-0424677d",
+    "th-6bff5ded",
+    "th-7f5d1f5d",
+    "th-01ec30dd",
+    "th-96030e80",
+    "th-e7858050",
+    "th-06775be5",
+    "th-48b26c38",
+    "th-94400f00",
+    "th-8a427d8c",
+    "th-175e5120"
+   ],
+   "linked": []
+  },
+  "SC05": {
+   "home": [
+    "th-605051d8",
+    "th-6f3a043a",
+    "th-abc47407",
+    "th-f6013205",
+    "th-33679786",
+    "th-d278ed69",
+    "th-6b258645",
+    "th-2a600430",
+    "th-730043ee"
+   ],
+   "linked": []
+  },
+  "SC06": {
+   "home": [
+    "th-98be4b5c",
+    "th-cd61c22f",
+    "th-831ca580",
+    "th-4e8cf0e5",
+    "th-6ece788f"
+   ],
+   "linked": []
+  },
+  "SC07": {
+   "home": [
+    "th-2ba81832",
+    "th-e40d9cf2"
+   ],
+   "linked": []
+  },
+  "SC08": {
+   "home": [
+    "th-a44beafe",
+    "th-dbbfb8d2",
+    "th-871e9abe",
+    "th-246ba77d"
+   ],
+   "linked": []
+  },
+  "SC09": {
+   "home": [],
+   "linked": []
+  },
+  "SC10": {
+   "home": [
+    "th-5bdc2e8a",
+    "th-06675a68",
+    "th-55243bc6",
+    "th-b9d413ec",
+    "th-8c6ab1ab",
+    "th-4226ba67"
+   ],
+   "linked": []
+  },
+  "SC11": {
+   "home": [],
+   "linked": []
+  },
+  "SC12": {
+   "home": [
+    "th-fe594a58",
+    "th-20de4d8d",
+    "th-3012d116",
+    "th-a108f099"
+   ],
+   "linked": []
+  },
+  "SC13": {
+   "home": [
+    "th-423c180e",
+    "th-5c30a3bf",
+    "th-9976578d",
+    "th-cee202ae",
+    "th-5f3a6b7a"
+   ],
+   "linked": []
+  },
+  "SC14": {
+   "home": [
+    "th-a157a395",
+    "th-4b84c08b",
+    "th-b5cca6cc"
+   ],
+   "linked": []
+  },
+  "SC15": {
+   "home": [
+    "th-37416468"
+   ],
+   "linked": []
+  }
+ },
+ "threads": [
+  {
+   "id": "th-99a0ee1e",
+   "home": "SC01",
+   "topics": {
+    "SC01": 4
+   },
+   "n_articles": 4,
+   "lead_url": "https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments",
+   "lead_title": "European gas prices rebound after another LNG tanker attack near Strait of Hormuz",
+   "lead_source": "Bloomberg",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments",
+     "title": "European gas prices rebound after another LNG tanker attack near Strait of Hormuz",
+     "description": "Futures rise 2.8% amid West Asia supply concerns; inventories below 56% as Qatar extends force majeure to Italy\u2019s Edison",
+     "source": "Bloomberg",
+     "publishedAt": "2026-12-23T04:28:18Z",
+     "domain": "bloomberg.com",
+     "category": "wire_primary",
+     "origin": "bloomberg.com"
+    },
+    {
+     "topic": "SC01",
+     "url": "https://oilprice.com/Energy/Energy-General/European-Gas-Prices-Jump-as-Two-LNG-Tankers-Are-Hit-Near-Hormuz.html",
+     "title": "European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz",
+     "description": "Europe\u2019s benchmark natural gas prices jumped by nearly 2% early on Wednesday in Amsterdam after two LNG carriers were struck near the Strait of Hormuz on Tuesday. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe\u2019s gas\u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-23T12:00:00Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    },
+    {
+     "topic": "SC01",
+     "url": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
+     "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+     "description": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher.",
+     "source": "gcaptain.com",
+     "publishedAt": "2026-12-23T08:55:01Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    },
+    {
+     "topic": "SC01",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/23/896948.htm",
+     "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+     "description": "Two liquefied natural gas tankers were attacked near the Strait of Hormuz on Tuesday, reigniting concerns over the security of fuel supplies from the Middle East and sending European gas prices higher. Benchmark futures rose as much as 2.6% to \u2026",
+     "source": "Insurance Journal",
+     "publishedAt": "2026-12-23T11:46:48Z",
+     "domain": "insurancejournal.com",
+     "category": "unclassified",
+     "origin": "insurancejournal.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 75.2,
+   "n_independent": 4,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.827,
+    "quality": 0.92,
+    "recency": 0.378,
+    "escalation": 0.731,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T12:00:00+00:00",
+   "rank": 1,
+   "top_rank": 1,
+   "related": [
+    "th-a44beafe",
+    "th-871e9abe",
+    "th-6112fc1a",
+    "th-1de1c85d",
+    "th-6e752f9e"
+   ]
+  },
+  {
+   "id": "th-98be4b5c",
+   "home": "SC06",
+   "topics": {
+    "SC06": 14
+   },
+   "n_articles": 14,
+   "lead_url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a",
+   "lead_title": "China Weighs Broader Rare Earth Export Curbs In Showdown Over U.S. Chip Bill: Reuters",
+   "lead_source": "HuffPost",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC06",
+     "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a",
+     "title": "China Weighs Broader Rare Earth Export Curbs In Showdown Over U.S. Chip Bill: Reuters",
+     "description": "Donald Trump declined to say whether he would sign legislation to limit Beijing\u2019s access to advanced artificial intelligence chips.",
+     "source": "HuffPost",
+     "publishedAt": "2026-12-23T10:55:59Z",
+     "domain": "huffpost.com",
+     "category": "wire_primary",
+     "origin": "wire:reuters"
+    },
+    {
+     "topic": "SC06",
+     "url": "https://www.rte.ie/news/business/2026/1223/1603888-china-weighs-broader-rare-earth-export-curbs-sources/",
+     "title": "China weighs broader rare earth export curbs - sources",
+     "description": "China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping US legislation aimed at its access to advanced artificial intelligence chips and chipmaking equipment, two people familiar with the m\u2026",
+     "source": "RTE",
+     "publishedAt": "2026-12-23T09:22:24Z",
+     "domain": "rte.ie",
+     "category": "wire_primary",
+     "origin": "rte.ie"
+    },
+    {
+     "topic": "SC06",
+     "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
+     "title": "China may restrict exports of critical minerals in response to U.S. chip bill",
+     "description": "By Laurie Chen, Alexandra Alper and Fanny Potkin BEIJING/WASHINGTON/SINGAPORE, Dec 23 (Reuters) - China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping US legislation aimed at its access \u2026",
+     "source": "Yahoo Entertainment",
+     "publishedAt": "2026-12-23T08:46:57Z",
+     "domain": "yahoo.com",
+     "category": "wire_primary",
+     "origin": "wire:reuters"
+    },
+    {
+     "topic": "SC06",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/americas-plan-to-slow-down-chinas-chip-industry-may-end-up-hurting-its-own-as-beijing-considers-playing-its-rare-earth-card-again/articleshow/136984969.cms",
+     "title": "America's plan to slow down China's chip industry may end up hurting its own, as Beijing considers playing its rare earth card again",
+     "description": "China is considering rare earth export restrictions in response to US measures targeting chipmaking capabilities. The proposed rules could cover foreign-made equipment containing Chinese materials used by semiconductor manufacturers worldwide. China\u2019s October\u2026",
+     "source": "The Times of India",
+     "publishedAt": "2026-12-23T13:03:32Z",
+     "domain": "indiatimes.com",
+     "category": "established",
+     "origin": "indiatimes.com"
+    },
+    {
+     "topic": "SC06",
+     "url": "https://www.zerohedge.com/commodities/beijing-weighs-nuclear-option-us-chip-war-possible-outright-rare-earth-export-ban",
+     "title": "Beijing Weighs Nuclear Option In US Chip War: Possible Outright Rare Earth Export Ban",
+     "description": "Beijing Weighs Nuclear Option In US Chip War: Possible Outright Rare Earth Export Ban\n\n President Trump warned that the deterioration in US-China relations could shift into high gear.\r\nOn Tuesday, Trump told The Wall Street Journal that signing the bill restr\u2026",
+     "source": "Zerohedge.com",
+     "publishedAt": "2026-12-23T12:10:00Z",
+     "domain": "zerohedge.com",
+     "category": "unclassified",
+     "origin": "zerohedge.com"
+    },
+    {
+     "topic": "SC06",
+     "url": "https://www.theinformation.com/briefings/china-weighs-new-rare-earth-export-controls-u-s-chip-curbs",
+     "title": "China Weighs New Rare Earth Export Controls Over U.S. Chip Curbs",
+     "description": "",
+     "source": "The Information",
+     "publishedAt": "2026-12-23T11:04:11Z",
+     "domain": "theinformation.com",
+     "category": "unclassified",
+     "origin": "theinformation.com"
+    },
+    {
+     "topic": "SC06",
+     "url": "https://m.economictimes.com/news/international/world-news/china-weighs-wider-rare-earth-export-curbs-in-retaliation-for-us-chip-bill/articleshow/136975823.cms",
+     "title": "China weighs wider rare earth export curbs in retaliation for US chip bill",
+     "description": "Beijing has raised prospect of tightening rare earth export restrictions * New measures would be implemented if US chip bill becomes law * Options under consideration include total export bans on",
+     "source": "Economictimes.com",
+     "publishedAt": "2026-12-23T08:48:05Z",
+     "domain": "economictimes.com",
+     "category": "unclassified",
+     "origin": "economictimes.com"
+    },
+    {
+     "topic": "SC06",
+     "url": "https://biztoc.com/x/06c0aeb87f3ec522",
+     "title": "Rare earth stocks jump on prospects of US-China trade tension flare-up",
+     "description": "Shares of rare earth companies rallied Wednesday as investors weighed the possibility of a fresh escalation in US-China trade tensions.\nMP Materials (MP) stock rose roughly 6%, while USA Rare Earth (USAR) gained 7%, following reports that Beijing is consideri\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T15:04:00Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC06",
+     "url": "https://biztoc.com/x/0f1de20398487511",
+     "title": "China Reportedly Weighs Sweeping Rare Earth Export Ban in Retaliation as Trump Warns Chip Bill Could Trigger\u2026",
+     "description": "China is reportedly weighing a rare earth export ban on the U.S. in retaliation for Washington's expanding AI chip curbs.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T14:16:51Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC06",
+     "url": "https://biztoc.com/x/7110b5e62af2c53b",
+     "title": "US rare earth stocks up on China export ban reports",
+     "description": "Shares of American rare earth mining companies surged on Wednesday following reports that China was considering broader restrictions on rare earth exports, potentially including a full ban, in retalia...",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T13:45:54Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC06",
+     "url": "https://biztoc.com/x/e755e7eefea8b6a0",
+     "title": "Beijing May Target Global Chipmakers With Expanded Rare Earth Export Controls",
+     "description": "China is considering broader restrictions on rare earth exports, including a possible outright ban, in response to new US legislation targeting Beijing's access to advanced AI chips and semiconductor manufacturing equipment, according to Reuters.\nChinese offi\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T13:45:35Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC06",
+     "url": "https://biztoc.com/x/5846c29a0c465cde",
+     "title": "Rare earth stocks jump on China export ban reports",
+     "description": "Shares of rare earth mining companies surged on Wednesday following reports that China was considering broader restrictions on rare earth exports, potentially including a full ban, in retaliation for ...",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T13:30:37Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC06",
+     "url": "https://biztoc.com/x/2add9cb99612d785",
+     "title": "Beijing Weighs Nuclear Option In US Chip War: Possible Outright Rare Earth Export Ban",
+     "description": "Beijing Weighs Nuclear Option In US Chip War: Possible Outright Rare Earth Export Ban\n \nPresident Trump warned that the deterioration in US-China relations could shift into high gear.\nOn Tuesday, Trump told The Wall Street Journal that signing the bill restri\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T12:12:52Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC06",
+     "url": "https://biztoc.com/x/2a0527d759901fe1",
+     "title": "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026",
+     "description": "US President Donald Trump has cast doubt on whether he'll sign into law sweeping new AI-chip export restrictions aimed at ...",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T11:29:32Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 73.2,
+   "n_independent": 6,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 1.0,
+    "quality": 0.96,
+    "recency": 0.426,
+    "escalation": 0.423,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T15:04:00+00:00",
+   "rank": 2,
+   "top_rank": 2,
+   "related": [
+    "th-84296f7f",
+    "th-776929b5",
+    "th-3de507b1",
+    "th-06c31de9",
+    "th-de0cd154",
+    "th-6bff5ded",
+    "th-831ca580"
+   ]
+  },
+  {
+   "id": "th-5bdc2e8a",
+   "home": "SC10",
+   "topics": {
+    "SC10": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack",
+   "lead_title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+   "lead_source": "Al Jazeera English",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC10",
+     "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack",
+     "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+     "description": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
+     "source": "Al Jazeera English",
+     "publishedAt": "2026-12-22T09:51:07Z",
+     "domain": "aljazeera.com",
+     "category": "wire_primary",
+     "origin": "aljazeera.com"
+    },
+    {
+     "topic": "SC10",
+     "url": "https://www.lhrtimes.com/2026/12/23/reko-diq-halt-barrick-force-majeure-pakistan/",
+     "title": "Reko Diq halt tests Pakistan as world backs it against terror",
+     "description": "Work at the Reko Diq copper-gold project has stopped under a force majeure notice after the December 4 attack. Islamabad calls the pause temporary, foreign governments have rallied behind Pakistan, and investors want proof the site can be secured. ISLAMABAD: Pakistan is trying to bring Barrick Minin",
+     "source": "The Lahore Times",
+     "publishedAt": "",
+     "domain": "lhrtimes.com",
+     "category": "unclassified",
+     "origin": "lhrtimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 59.6,
+   "n_independent": 2,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.88,
+    "recency": 0.138,
+    "escalation": 0.641,
+    "severity": 0.7
+   },
+   "latest": "2026-12-22T09:51:07+00:00",
+   "rank": 3,
+   "top_rank": 3,
+   "related": []
+  },
+  {
+   "id": "th-84296f7f",
+   "home": "SC04",
+   "topics": {
+    "SC04": 6
+   },
+   "n_articles": 6,
+   "lead_url": "https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076",
+   "lead_title": "China fines two Japanese firms over gallium exports",
+   "lead_source": "CNA",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.channelnewsasia.com/east-asia/china-fines-two-japanese-firms-over-gallium-exports-6734076",
+     "title": "China fines two Japanese firms over gallium exports",
+     "description": "The companies, Shin-Etsu (Changting) Technology and Ganzhou Santoku Rare Earth Industries, circumvented China's export control measures and exported large quantities of gallium, the commerce ministry said in a statement on Wednesday (Dec 23).",
+     "source": "CNA",
+     "publishedAt": "2026-12-23T11:32:28Z",
+     "domain": "channelnewsasia.com",
+     "category": "wire_primary",
+     "origin": "channelnewsasia.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://www.channelnewsasia.com/east-asia/china-fines-japan-companies-gallium-exports-6733886",
+     "title": "China fines Japanese companies over exports of critical mineral for military technology",
+     "description": "The two companies evaded China's export controls and shipped large quantities of gallium overseas without obtaining the required permits, said China's Ministry of Commerce.",
+     "source": "CNA",
+     "publishedAt": "2026-12-23T09:42:48Z",
+     "domain": "channelnewsasia.com",
+     "category": "wire_primary",
+     "origin": "channelnewsasia.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://abcnews.com/Business/wireStory/china-fines-japanese-companies-exports-critical-mineral-military-139141709",
+     "title": "China fines Japanese companies over exports of critical mineral for military technology",
+     "description": "China has imposed multimillion-dollar fines on two Japanese companies on the grounds of illegally exporting large quantities of gallium",
+     "source": "Abcnews.com",
+     "publishedAt": "2026-12-23T09:24:35Z",
+     "domain": "abcnews.com",
+     "category": "wire_primary",
+     "origin": "wire:ap"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/china-fines-japan-firms-for-illegal-critical-mineral-exports",
+     "title": "China fines Japanese firms for illegal critical mineral exports",
+     "description": "Beijing said Shin-Etsu (Changting) Technology and Ganzhou San De Rare Earth Industry circumvented controls by exporting large quantities of gallium without the required permits.",
+     "source": "Free Malaysia Today",
+     "publishedAt": "2026-12-23T07:53:39Z",
+     "domain": "freemalaysiatoday.com",
+     "category": "unclassified",
+     "origin": "freemalaysiatoday.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/bc77c81079e3e9eb",
+     "title": "China fines Japanese companies over exports of critical mineral for military technology",
+     "description": "China has imposed multimillion-dollar fines on two Japanese companies on the grounds of illegally exporting large quantities of gallium",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T09:38:55Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/9013a73d2c61d635",
+     "title": "China imposes record fines on Japan firms over mineral exports",
+     "description": "China hit two Japanese-controlled firms with record fines for breaking export restrictions on gallium, signaling Beijing\u2019s tightening enforcement over minerals vital to making weapons and semiconductors.\nThe Ministry of Commerce said Shin-Etsu (Changting) Tec\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T08:22:01Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 58.8,
+   "n_independent": 3,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.712,
+    "quality": 0.92,
+    "recency": 0.372,
+    "escalation": 0.259,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T11:32:28+00:00",
+   "rank": 4,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-776929b5",
+   "home": "SC04",
+   "topics": {
+    "SC04": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://www.channelnewsasia.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-6734021",
+   "lead_title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+   "lead_source": "CNA",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.channelnewsasia.com/world/trump-says-well-see-when-asked-if-he-will-sign-ai-chips-export-control-bill-6734021",
+     "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
+     "description": "When asked on Tuesday (Dec 22) about the measure, which would ban the most advanced chips from being sold to China and require tracking to prevent smuggling, Trump said: \"We'll see.\"",
+     "source": "CNA",
+     "publishedAt": "2026-12-23T10:15:34Z",
+     "domain": "channelnewsasia.com",
+     "category": "wire_primary",
+     "origin": "channelnewsasia.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/trump-says-we-ll-see-when-asked-if-he-will-sign-ai-chip-export-control-bill",
+     "title": "Trump non-committal on signing AI chip export-control bill",
+     "description": "US president Donald Trump said the US should only be shielding Nvidia's Blackwell and future elite chips, while selling other chips to China.",
+     "source": "Free Malaysia Today",
+     "publishedAt": "2026-12-23T10:29:00Z",
+     "domain": "freemalaysiatoday.com",
+     "category": "unclassified",
+     "origin": "freemalaysiatoday.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 57.5,
+   "n_independent": 2,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.88,
+    "recency": 0.357,
+    "escalation": 0.423,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T10:29:00+00:00",
+   "rank": 5,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-be761b05",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+   "lead_title": "Two Tankers Attacked Off Oman, UKMTO Says",
+   "lead_source": "gCaptain",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/",
+     "title": "Two Tankers Attacked Off Oman, UKMTO Says",
+     "description": "Two tankers were attacked off Oman, with one strike resulting in multiple casualties, the United Kingdom Maritime Trade Operations (UKMTO) agency said on Thursday, as shipping attacks intensify in the Gulf during a stalemate in the Iran war.",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-24T13:14:33Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 57.5,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 1.0,
+    "escalation": 0.393,
+    "severity": 0.8
+   },
+   "latest": "2026-12-24T13:14:33+00:00",
+   "rank": 6,
+   "top_rank": 4,
+   "related": [
+    "th-fd46ce98"
+   ]
+  },
+  {
+   "id": "th-fe594a58",
+   "home": "SC12",
+   "topics": {
+    "SC12": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.rawstory.com/deal-team-6-new-report/",
+   "lead_title": "'Dangerous conflicts': Pentagon's $1B stake in missile maker sets off alarms",
+   "lead_source": "Raw Story",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC12",
+     "url": "https://www.rawstory.com/deal-team-6-new-report/",
+     "title": "'Dangerous conflicts': Pentagon's $1B stake in missile maker sets off alarms",
+     "description": "Pete Hegseth's Pentagon has spent nearly $1 billion to become part owner of a business that builds parts for its missiles, and critics are asking whether the military can be both a customer and an investor. A CNN investigation found that the Defense Department has put close to $7 billion of taxpayer",
+     "source": "Raw Story",
+     "publishedAt": "",
+     "domain": "rawstory.com",
+     "category": "established",
+     "origin": "rawstory.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 57.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.5,
+    "escalation": 0.762,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 7,
+   "top_rank": 5,
+   "related": []
+  },
+  {
+   "id": "th-3de507b1",
+   "home": "SC04",
+   "topics": {
+    "SC04": 8
+   },
+   "n_articles": 8,
+   "lead_url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+   "lead_title": "Trump reportedly warns AI chip export curbs risk \u2018large scale trade war\u2019",
+   "lead_source": "CNBC",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+     "title": "Trump reportedly warns AI chip export curbs risk \u2018large scale trade war\u2019",
+     "description": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
+     "source": "CNBC",
+     "publishedAt": "2026-12-23T09:57:33Z",
+     "domain": "cnbc.com",
+     "category": "wire_primary",
+     "origin": "cnbc.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/",
+     "title": "Trump balks at signing AI chip export restrictions bill, warns of \u2018large-scale trade war\u2019",
+     "description": "President Trump has warned that legislation overwhelmingly passed by Congress that cracks down on the transfer of artificial intelligence chips and chipmaking equipment overseas will \u201clikely cause a large-scale trade war, and worse.\u201d Trump made his first publ\u2026",
+     "source": "New York Post",
+     "publishedAt": "2026-12-23T12:54:03Z",
+     "domain": "nypost.com",
+     "category": "established",
+     "origin": "nypost.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/86ce3a9154a127d4",
+     "title": "Trump Says New US Chip Curbs Could Hurt Markets And Escalate China Tensions",
+     "description": "President Donald Trump has warned that new US restrictions on semiconductor exports to China could trigger a major trade war, damage American companies and disrupt financial markets. \nHis remarks suggest he may veto the Export Controls Modernization Act, whic\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T13:14:22Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/4ca21465d68c03b2",
+     "title": "Trump warns China chip curbs could force trade war, hinting at veto",
+     "description": "President Trump warned that a new package of curbs on chip exports could hurt the stock market and cause a trade war with China, heavy hints that he might veto the bill in the coming days. \nWhy it matters: The House and Senate passed the Export Controls Moder\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T12:28:08Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC04",
+     "url": "https://finance.yahoo.com/markets/article/trump-says-chip-export-control-bill-could-ignite-a-trade-war-131045871.html",
+     "title": "Trump warns of a trade war with China over sweeping new chip restrictions",
+     "description": "President Trump signaled burgeoning resistance to signing a sweeping semiconductor export-control bill on Wednesday, telling The Wall Street Journal that the legislation could harm the US chips industry and ignite a trade war with China if it were to become l\u2026",
+     "source": "Yahoo Entertainment",
+     "publishedAt": "2026-12-23T11:13:45Z",
+     "domain": "yahoo.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/d65e6937472ac7d3",
+     "title": "Trump reportedly warns AI chip export curbs risk \u2018large scale trade war\u2019",
+     "description": "President Donald Trump has warned that new U.S. legislation restricting the export of advanced artificial intelligence chips to China could spark a \"large-scale trade war,\" according to a report from The Wall Street Journal.\nCongress this week voted to step u\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T10:09:48Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/33f1154e14cc8add",
+     "title": "Trump warns China chip bill may cause large trade war",
+     "description": "More to come......",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T09:23:27Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/6066c78c545b9afb",
+     "title": "Trump to Veto Chip Export Restrictions Bill? President Warns Curbs Could Hurt Semiconductor Stocks 'Very\u2026",
+     "description": "Trump warns China's chip export restrictions could drive U.S. chip stocks down substantially as he weighs signing the bill.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T08:37:47Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 56.9,
+   "n_independent": 2,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.94,
+    "recency": 0.397,
+    "escalation": 0.33,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T13:14:22+00:00",
+   "rank": 8,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-a44beafe",
+   "home": "SC08",
+   "topics": {
+    "SC08": 3
+   },
+   "n_articles": 3,
+   "lead_url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+   "lead_title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+   "lead_source": "gCaptain",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC08",
+     "url": "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/",
+     "title": "US Plans $45 Billion LNG Sales to Europe Over 13 Years, Report Says",
+     "description": "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-24T13:12:07Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    },
+    {
+     "topic": "SC08",
+     "url": "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/",
+     "title": "Woodside Ships First LNG Cargo From $12.5 Billion Scarborough Project to Japan",
+     "description": "Australia\u2019s Woodside Energy has shipped the first liquefied natural gas (LNG) cargo from its $12.5 billion Scarborough Energy Project, bringing a major new source of LNG supply online as disruptions...",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-23T16:38:02Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    },
+    {
+     "topic": "SC08",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html",
+     "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+     "description": "Woodside Energy has started shipping liquefied gas from the Scarborough LNG project in Western Australia, with the first cargo headed for Japan, Bloomberg reported today, citing a regulatory filing. The facility is worth $12.5 billion and will have an annual \u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-23T07:35:00Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 55.4,
+   "n_independent": 2,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.7,
+    "recency": 0.998,
+    "escalation": 0.139,
+    "severity": 0.6
+   },
+   "latest": "2026-12-24T13:12:07+00:00",
+   "rank": 9,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-c2764468",
+   "home": "SC01",
+   "topics": {
+    "SC01": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://cebudailynews.inquirer.net/796823/saudi-arabia-strike-filipino-killed-2-others-injured",
+   "lead_title": "Saudi Arabia strike: Filipino killed, 2 others injured",
+   "lead_source": "Inquirer",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://cebudailynews.inquirer.net/796823/saudi-arabia-strike-filipino-killed-2-others-injured",
+     "title": "Saudi Arabia strike: Filipino killed, 2 others injured",
+     "description": "MANILA, Philippines \u2014 The Overseas Workers Welfare Administration (Owwa) said the 30-year-old Filipino seafarer killed in a projectile strike in Saudi Arabia on Dec. 20 was supposed to return home after completing his contract. The Filipino was at a marine pier in Jizan when a projectile struck the ",
+     "source": "Inquirer",
+     "publishedAt": "",
+     "domain": "inquirer.net",
+     "category": "unclassified",
+     "origin": "inquirer.net"
+    },
+    {
+     "topic": "SC01",
+     "url": "https://globalnation.inquirer.net/353603/filipino-killed-in-saudi-strike-2-others-injured",
+     "title": "Filipino killed in Saudi strike; 2 others injured",
+     "description": "MANILA, Philippines \u2014 The 30-year-old Filipino seafarer killed in a projectile strike in Saudi Arabia on Dec. 20 was supposed to return home after completing his contract, according to the Overseas Workers Welfare Administration (Owwa). In a press release, Owwa said the Filipino was at a marine pier",
+     "source": "Inquirer",
+     "publishedAt": "",
+     "domain": "inquirer.net",
+     "category": "unclassified",
+     "origin": "inquirer.net"
+    }
+   ],
+   "contradictions": [],
+   "score": 53.0,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.752,
+    "severity": 0.8
+   },
+   "latest": null,
+   "rank": 10,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-cd61c22f",
+   "home": "SC06",
+   "topics": {
+    "SC06": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://cdm.press/investigations/2026/12/23/spruce-pine-holds-the-quartz-card-its-death-toll-still-does-not-add-up/",
+   "lead_title": "Spruce Pine Holds The Quartz Card. Its Death Toll Still Does Not Add Up",
+   "lead_source": "Whatfinger News",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC06",
+     "url": "https://cdm.press/investigations/2026/12/23/spruce-pine-holds-the-quartz-card-its-death-toll-still-does-not-add-up/",
+     "title": "Spruce Pine Holds The Quartz Card. Its Death Toll Still Does Not Add Up",
+     "description": "Downtown Spruce Pine, North Carolina, the town sitting on roughly 70 percent of the world\u2019s high-purity quartz. Photo: Kubigula / Wikimedia Commons (Public domain) Please follow us on Truth Social, X, YouTube, Minds, Telegram, Rumble, GETTR, Gab, Instagram ZeroHedge published an analysis this week a",
+     "source": "Whatfinger News",
+     "publishedAt": "",
+     "domain": "cdm.press",
+     "category": "unclassified",
+     "origin": "cdm.press"
+    }
+   ],
+   "contradictions": [],
+   "score": 50.5,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.693,
+    "severity": 0.7
+   },
+   "latest": null,
+   "rank": 11,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-e60fe44a",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+   "lead_title": "Supertanker\u00a0Rates Likely to Stay Elevated After Soaring in 2026",
+   "lead_source": "gcaptain.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+     "title": "Supertanker\u00a0Rates Likely to Stay Elevated After Soaring in 2026",
+     "description": "The cost of shipping oil on the largest tankers has stabilized at historically high levels after\u00a0October's record peaks\u00a0and will likely remain above pre-war levels in 2027 as attacks on ships continue around the Strait of Hormuz.",
+     "source": "gcaptain.com",
+     "publishedAt": "2026-12-22T20:09:49Z",
+     "domain": "gcaptain.com",
+     "category": "wire_primary",
+     "origin": "wire:reuters"
+    }
+   ],
+   "contradictions": [],
+   "score": 50.4,
+   "n_independent": 1,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 1.0,
+    "recency": 0.206,
+    "escalation": 0.346,
+    "severity": 0.8
+   },
+   "latest": "2026-12-22T20:09:49+00:00",
+   "rank": 12,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-53253b64",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+   "lead_title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+   "lead_source": "gCaptain",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+     "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+     "description": "U.S. forces struck and disabled a Panama-flagged commercial cargo vessel in the Gulf of Oman on Tuesday after its crew ignored repeated warnings and attempted to evade the ongoing U.S....",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-22T21:26:10Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 49.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.216,
+    "escalation": 0.551,
+    "severity": 0.8
+   },
+   "latest": "2026-12-22T21:26:10+00:00",
+   "rank": 13,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-fd46ce98",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+   "lead_title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+   "lead_source": "gCaptain",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/",
+     "title": "Tanker Attacks Mount Off Iraq as Gulf Shipping Faces Sustained Onslaught",
+     "description": "Attacks on commercial shipping in the Persian Gulf continued Wednesday, with fresh strikes on oil tankers off southern Iraq and confirmation of another attack on an LNG carrier, extending a...",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-23T16:45:43Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 49.3,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.454,
+    "escalation": 0.393,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T16:45:43+00:00",
+   "rank": 14,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-040511ad",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
+   "lead_title": "Iran-US conflict: Will tensions escalate again in 2027?",
+   "lead_source": "DW (English)",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.dw.com/en/iran-us-conflict-will-tensions-escalate-again-in-2027/a-80277524",
+     "title": "Iran-US conflict: Will tensions escalate again in 2027?",
+     "description": "Tehran is preparing for a prolonged confrontation with the Trump administration as economic pressure mounts. Could the US blockade force Iran into a deal, or trigger another round of military escalation? Iran on Tuesday blamed the United States for a drone st\u2026",
+     "source": "DW (English)",
+     "publishedAt": "2026-12-22T14:39:00Z",
+     "domain": "dw.com",
+     "category": "wire_primary",
+     "origin": "dw.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 49.0,
+   "n_independent": 1,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 1.0,
+    "recency": 0.166,
+    "escalation": 0.313,
+    "severity": 0.8
+   },
+   "latest": "2026-12-22T14:39:00+00:00",
+   "rank": 15,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-d1902bb6",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
+   "lead_title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+   "lead_source": "OilPrice.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html",
+     "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+     "description": "The current stalemate of \u201cno peace, no war\u201d in the Middle East could escalate if Iran\u2019s oil exports continue to be severely restricted due to the U.S. blockade, according to DBS. Iran has been sneaking oil through unofficial channels not needing the Strait of\u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-23T14:00:00Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 48.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.409,
+    "escalation": 0.393,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T14:00:00+00:00",
+   "rank": 16,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-dbbfb8d2",
+   "home": "SC08",
+   "topics": {
+    "SC08": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://sputniknews.in/20261223/russian-forces-strike-kiev-hydroelectric-power-plant-supplying-ukraines-military-industry-mod-13296265.html",
+   "lead_title": "Russian Forces Strike Kiev Hydroelectric Power Plant Supplying Ukraine\u2019s Military Industry: MoD",
+   "lead_source": "Sputnik News India",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC08",
+     "url": "https://sputniknews.in/20261223/russian-forces-strike-kiev-hydroelectric-power-plant-supplying-ukraines-military-industry-mod-13296265.html",
+     "title": "Russian Forces Strike Kiev Hydroelectric Power Plant Supplying Ukraine\u2019s Military Industry: MoD",
+     "description": "The Russian armed forces struck a hydroelectric power plant in Kiev that supplied energy to Ukrainian military industry facilities, the Russian Ministry of Defense said on Wednesday.",
+     "source": "Sputnik News India",
+     "publishedAt": "",
+     "domain": "sputniknews.in",
+     "category": "unclassified",
+     "origin": "sputniknews.in"
+    },
+    {
+     "topic": "SC08",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069096/",
+     "title": "Russians have attempted to strike Kyiv Hydroelectric Power Plant dam, Ukrainian foreign minister says",
+     "description": "Ukrainian Foreign Minister Andrii Sybiha has accused Russia of attempting to strike the Kyiv Hydroelectric Power Plant dam during an overnight attack, warning of humanitarian risks.",
+     "source": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u041f\u0440\u0430\u0432\u0434\u0430",
+     "publishedAt": "",
+     "domain": "com.ua",
+     "category": "unclassified",
+     "origin": "com.ua"
+    }
+   ],
+   "contradictions": [
+    {
+     "group": "f",
+     "claim_type": "outcome",
+     "summary": "Russia's MoD says it struck the Kyiv hydroelectric plant, while Ukraine's foreign minister describes only an attempted strike on the plant's dam.",
+     "sources": [
+      {
+       "source": "Sputnik News India",
+       "url": "https://sputniknews.in/20261223/russian-forces-strike-kiev-hydroelectric-power-plant-supplying-ukraines-military-industry-mod-13296265.html",
+       "says": "Russian forces struck a Kyiv hydroelectric power plant that supplied Ukrainian military industry."
+      },
+      {
+       "source": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u041f\u0440\u0430\u0432\u0434\u0430",
+       "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069096/",
+       "says": "Russia attempted to strike the Kyiv Hydroelectric Power Plant dam in an overnight attack."
+      }
+     ]
+    }
+   ],
+   "score": 47.9,
+   "n_independent": 2,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.378,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 17,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-871e9abe",
+   "home": "SC08",
+   "topics": {
+    "SC08": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+   "lead_title": "LNG Glut Pushed Back as Qatar\u2019s Export Disruptions Drag Into 2027",
+   "lead_source": "Oil Price",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC08",
+     "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+     "title": "LNG Glut Pushed Back as Qatar\u2019s Export Disruptions Drag Into 2027",
+     "description": "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers. What analysts expected to be the beginning of the glut in 2026 suddenly turned into a y",
+     "source": "Oil Price",
+     "publishedAt": "",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 47.6,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.5,
+    "escalation": 0.378,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 18,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-a157a395",
+   "home": "SC14",
+   "topics": {
+    "SC14": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
+   "lead_title": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
+   "lead_source": "Supply Chain Dive",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC14",
+     "url": "https://www.supplychaindive.com/news/uniuni-placed-in-receivership-as-brands-3pls-navigate-us-pickup-halt/886561/",
+     "title": "UniUni placed in receivership as brands, 3PLs navigate US pickup halt",
+     "description": "The parcel carrier has no liquidity, a lender alleged, while its customers are struggling to recover their packages as Christmas nears.",
+     "source": "Supply Chain Dive",
+     "publishedAt": "2026-12-22T17:34:00Z",
+     "domain": "supplychaindive.com",
+     "category": "established",
+     "origin": "supplychaindive.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 47.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.186,
+    "escalation": 0.551,
+    "severity": 0.6
+   },
+   "latest": "2026-12-22T17:34:00+00:00",
+   "rank": 19,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-9843dfdc",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.ibtimes.com.au/us-iran-war-strait-hormuz-shipping-crisis-1881636",
+   "lead_title": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway",
+   "lead_source": "Ibtimes.com.au",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.ibtimes.com.au/us-iran-war-strait-hormuz-shipping-crisis-1881636",
+     "title": "Strait of Hormuz Latest News Update: Rubio Says War Not Close to Ending as Iran Tightens Grip on Key Waterway",
+     "description": "Secretary of State Marco Rubio says the US-Iran war is not nearing an end, while attacks and restrictions in the Strait of Hormuz disrupt shipping, raise oil prices and deepen Iran's economic crisis.",
+     "source": "Ibtimes.com.au",
+     "publishedAt": "2026-12-23T03:15:30Z",
+     "domain": "ibtimes.com.au",
+     "category": "established",
+     "origin": "ibtimes.com.au"
+    }
+   ],
+   "contradictions": [],
+   "score": 47.0,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.27,
+    "escalation": 0.408,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T03:15:30+00:00",
+   "rank": 20,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-d0d611a2",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.rte.ie/news/business/2026/1223/1603871-sp-downgrades-nvidia-by-one-notch-amid-govt-concerns/",
+   "lead_title": "S&P downgrades Nvidia by one notch amid govt concerns",
+   "lead_source": "RTE",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.rte.ie/news/business/2026/1223/1603871-sp-downgrades-nvidia-by-one-notch-amid-govt-concerns/",
+     "title": "S&P downgrades Nvidia by one notch amid govt concerns",
+     "description": "S&P Global Ratings has cut Nvidia's long-term issuer credit rating by one notch to \"AA-\" from \"AA\", citing management oversight failures as the chipmaker faces investigations into potential violations of US export restrictions.",
+     "source": "RTE",
+     "publishedAt": "2026-12-23T07:16:19Z",
+     "domain": "rte.ie",
+     "category": "wire_primary",
+     "origin": "rte.ie"
+    }
+   ],
+   "contradictions": [],
+   "score": 46.9,
+   "n_independent": 1,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 1.0,
+    "recency": 0.315,
+    "escalation": 0.181,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T07:16:19+00:00",
+   "rank": 21,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-a502fb62",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
+   "lead_title": "Sanctions now cover a fifth of global crude tanker capacity",
+   "lead_source": "Splash247",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity/",
+     "title": "Sanctions now cover a fifth of global crude tanker capacity",
+     "description": "A fifth of the world\u2019s crude tanker capacity is now subject to sanctions, according to fresh figures from Clarksons Research, highlighting the extent to which geopolitical tensions have fragmented one of shipping\u2019s biggest markets. The shipbroking group\u2019s latest assessment, published on Tuesday, put",
+     "source": "Splash247",
+     "publishedAt": "2026-12-23T20:54:21Z",
+     "domain": "splash247.com",
+     "category": "established",
+     "origin": "splash247.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 46.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.533,
+    "escalation": 0.259,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T20:54:21+00:00",
+   "rank": 22,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-beb34093",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
+   "lead_title": "Cuba-bound shipping faces mounting US enforcement risks",
+   "lead_source": "Splash247",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://splash247.com/cuba-bound-shipping-faces-mounting-us-enforcement-risks/",
+     "title": "Cuba-bound shipping faces mounting US enforcement risks",
+     "description": "Maritime security specialist Ambrey has warned shipowners trading with Cuba of growing exposure to vessel interdictions, sanctions enforcement and operational disruption amid escalating tensions with Washington. In its latest risk assessment, the UK-based outfit highlighted the widening scope of US ",
+     "source": "Splash247",
+     "publishedAt": "2026-12-23T20:40:17Z",
+     "domain": "splash247.com",
+     "category": "established",
+     "origin": "splash247.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 46.1,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.528,
+    "escalation": 0.259,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T20:40:17+00:00",
+   "rank": 23,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6112fc1a",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
+   "lead_title": "Oil Surges as Tanker Attacks Intensify",
+   "lead_source": "Rigzone",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article/",
+     "title": "Oil Surges as Tanker Attacks Intensify",
+     "description": "Oil rose more than 3% as tanker attacks intensified near the Strait of Hormuz.",
+     "source": "Rigzone",
+     "publishedAt": "2026-12-22T20:45:50Z",
+     "domain": "rigzone.com",
+     "category": "established",
+     "origin": "rigzone.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 45.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.21,
+    "escalation": 0.393,
+    "severity": 0.8
+   },
+   "latest": "2026-12-22T20:45:50+00:00",
+   "rank": 24,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-b11f8dd6",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/",
+   "lead_title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
+   "lead_source": "The Loadstar",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://theloadstar.com/the-price-setters-and-the-price-breakers-how-shipping-lines-played-the-market-in-2026/",
+     "title": "The price-setters and the price-breakers: how shipping lines played the market in 2026",
+     "description": "In mid-August, as Asia-Europe container freight rates entered their fifth consecutive week of decline, MSC was preparing to introduce a new freight all kinds (FAK) rate of $7,800 per 40ft on shipments to North Europe. Maersk, meanwhile, had just cancelled a planned peak season surcharge (PSS) on Asi",
+     "source": "The Loadstar",
+     "publishedAt": "2026-12-24T09:00:50Z",
+     "domain": "theloadstar.com",
+     "category": "established",
+     "origin": "theloadstar.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 45.4,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.85,
+    "escalation": 0.0,
+    "severity": 0.8
+   },
+   "latest": "2026-12-24T09:00:50+00:00",
+   "rank": 25,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-85bb0696",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
+   "lead_title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+   "lead_source": "FreightWaves",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
+     "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+     "description": "Strikes on shipping near NATO waters are squeezing a vital grain corridor and pushing up costs. The post Wave of Russian attacks on Black Sea cargo ships escalate trade crisis appeared first on FreightWaves .",
+     "source": "FreightWaves",
+     "publishedAt": "2026-12-22T18:30:28Z",
+     "domain": "freightwaves.com",
+     "category": "established",
+     "origin": "freightwaves.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 45.4,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.193,
+    "escalation": 0.393,
+    "severity": 0.8
+   },
+   "latest": "2026-12-22T18:30:28+00:00",
+   "rank": 26,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-a7eb4ab4",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.scmr.com/article/first-shift-war-risk-and-trade-volatility-reshape-2027-planning",
+   "lead_title": "First Shift: War risk and trade volatility reshape 2027 planning",
+   "lead_source": "Supply Chain Management Review",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.scmr.com/article/first-shift-war-risk-and-trade-volatility-reshape-2027-planning",
+     "title": "First Shift: War risk and trade volatility reshape 2027 planning",
+     "description": "Black Sea attacks and elevated tanker costs lead a briefing on trade diversification, manufacturing tariffs, cross-border rail, and supplier compliance.",
+     "source": "Supply Chain Management Review",
+     "publishedAt": "",
+     "domain": "scmr.com",
+     "category": "unclassified",
+     "origin": "scmr.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 45.1,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.437,
+    "severity": 0.8
+   },
+   "latest": null,
+   "rank": 27,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-31af5e84",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/",
+   "lead_title": "Asian port congestion restricts capacity released by Suez transit returns",
+   "lead_source": "The Loadstar",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns/",
+     "title": "Asian port congestion restricts capacity released by Suez transit returns",
+     "description": "Port congestion and strong seasonal cargo demand are playing their part in masking what appears to be a growing imbalance between containership supply and demand as major operators prepare to return services to the Suez Canal. Having started 2026 with uncertainty as to when we would see a full retur",
+     "source": "The Loadstar",
+     "publishedAt": "2026-12-23T13:18:44Z",
+     "domain": "theloadstar.com",
+     "category": "established",
+     "origin": "theloadstar.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 44.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.398,
+    "escalation": 0.221,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T13:18:44+00:00",
+   "rank": 28,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-06c31de9",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.digitimes.com/news/a20261223PD213/ic-design-asic-chips-china-export-restrictions-2026.html",
+   "lead_title": "US export control bill raises liability risks for chip designers",
+   "lead_source": "Digitimes",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.digitimes.com/news/a20261223PD213/ic-design-asic-chips-china-export-restrictions-2026.html",
+     "title": "US export control bill raises liability risks for chip designers",
+     "description": "The US House of Representatives passed the Export Controls Modernization Act of 2026 by a 331-0 vote on December 21. Beyond tightening controls across the semiconductor manufacturing supply chain, the bill extends the focus of US export controls beyond where \u2026",
+     "source": "Digitimes",
+     "publishedAt": "2026-12-23T04:23:29Z",
+     "domain": "digitimes.com",
+     "category": "established",
+     "origin": "digitimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 44.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.282,
+    "escalation": 0.33,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T04:23:29+00:00",
+   "rank": 29,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-1de1c85d",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+   "lead_title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+   "lead_source": "gCaptain",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/",
+     "title": "Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet",
+     "description": "An increase in attacks on liquefied natural gas tankers in the Middle East is complicating efforts to restore exports from the region, with only a limited pool of aging carriers available to keep shipments flowing.",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-23T18:36:43Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 44.0,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.488,
+    "escalation": 0.161,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T18:36:43+00:00",
+   "rank": 30,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-4b84c08b",
+   "home": "SC14",
+   "topics": {
+    "SC14": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://www.securities.io/rmc-sees-about-us-8-5-million-annual-revenue-if-german-deal-closes/",
+   "lead_title": "RMC Sees About US$8.5 Million Annual Revenue If German Deal Closes",
+   "lead_source": "Securities Io",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC14",
+     "url": "https://www.securities.io/rmc-sees-about-us-8-5-million-annual-revenue-if-german-deal-closes/",
+     "title": "RMC Sees About US$8.5 Million Annual Revenue If German Deal Closes",
+     "description": "Highway Holdings\u2019 proposed acquisition of the operating assets of two insolvent German precision-metal component manufacturers is intended to expand its Tier 1 automotive business. Regent Metal Components (RMC), one of the buyers, projects approximately US$8.5 million in annual revenue and profitabi",
+     "source": "Securities Io",
+     "publishedAt": "",
+     "domain": "securities.io",
+     "category": "unclassified",
+     "origin": "securities.io"
+    },
+    {
+     "topic": "SC14",
+     "url": "https://www.prnewswire.com/news-releases/highway-holdings-projects-adding-us8-5-million-in-annual-revenue-from-german-acquisition-302974309.html",
+     "title": "Highway Holdings Projects Adding US$8.5 Million in Annual Revenue from German Acquisition",
+     "description": "Proposed transaction expands Tier 1 automotive business, with profitability projected from 2027 HONG KONG, Dec. 23, 2026 /PRNewswire/ -- Highway Holdings Limited (Nasdaq: HIHO) (the \"Company\" or \"Highway Holdings\") today announced that its 51%-owned subsidiary, Regent-Feinbau Adermann...",
+     "source": "Pr Newswire",
+     "publishedAt": "",
+     "domain": "prnewswire.com",
+     "category": "press_release",
+     "origin": "prnewswire.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 43.0,
+   "n_independent": 2,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.181,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 31,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-ab63b72e",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.bbc.com/news/articles/cm200p74pq3eo",
+   "lead_title": "New U.S. chip controls will be all but impossible to enforce, experts say",
+   "lead_source": "BBC News",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.bbc.com/news/articles/cm200p74pq3eo",
+     "title": "New U.S. chip controls will be all but impossible to enforce, experts say",
+     "description": "[Getty Images]\r\n\nCountries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.And in Singapore and Malaysia, countries central to the alleged operation to smuggle Nvidia's chips to China, experts have \u2026",
+     "source": "BBC News",
+     "publishedAt": "2026-12-23T10:23:51Z",
+     "domain": "bbc.com",
+     "category": "wire_primary",
+     "origin": "bbc.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 43.0,
+   "n_independent": 1,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 1.0,
+    "recency": 0.356,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T10:23:51+00:00",
+   "rank": 32,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6e752f9e",
+   "home": "SC01",
+   "topics": {
+    "SC01": 5
+   },
+   "n_articles": 5,
+   "lead_url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+   "lead_title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+   "lead_source": "OilPrice.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
+     "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+     "description": "An oil tanker caught fire early on Wednesday after hitting a naval mine in the Strait of Hormuz in an area restricted by Iran for navigation, the Iranian Navy said in the third such incident it has reported over the past 24 hours. The tanker caught fire after\u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-23T10:00:00Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    },
+    {
+     "topic": "SC01",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Two-More-Oil-Tankers-Hit-Naval-Mines-in-Hormuz.html",
+     "title": "Iran Claims Two More Oil Tankers Hit Naval Mines in Hormuz",
+     "description": "Another two tankers have hit naval mines while trying to transit the Strait of Hormuz on routes unauthorized by Iran, the Islamic Revolutionary Guards Corps (IRGC) Navy said on Tuesday. The latest incidents reported by Iran concern two oil tankers, which the \u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-22T09:45:00Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    },
+    {
+     "topic": "SC01",
+     "url": "https://biztoc.com/x/eeadb3f1eede51de",
+     "title": "Iran: Three more tankers caught fire east of Hormuz",
+     "description": "The Iranian military announced on Wednesday that another three \"violating\" oil tankers caught fire east of the Strait of Hormuz earlier in the day. \"Since early this morning, three violating oil tanke...",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T11:42:20Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC01",
+     "url": "https://biztoc.com/x/17729840ee199c49",
+     "title": "Iran claims two more tankers hit mines near Hormuz",
+     "description": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy reported on Wednesday that two more oil tankers exploded and caught fire after hitting naval mines north of Khasab and east of Musandam while trans...",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T08:21:52Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC01",
+     "url": "https://biztoc.com/x/11576c117442c3a0",
+     "title": "IRGC claims four oil tankers exploded in Hormuz",
+     "description": "Iran's Islamic Revolutionary Guard Corps (IRGC) Navy announced on Tuesday that four \"illegal\" oil tankers exploded and caught fire in the Strait of Hormuz throughout the day.\"Two of these tankers were...",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-22T13:17:12Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 42.8,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.374,
+    "escalation": 0.181,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T11:42:20+00:00",
+   "rank": 33,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-20de4d8d",
+   "home": "SC12",
+   "topics": {
+    "SC12": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.theaustralian.com.au/world/russia-ordered-drone-strike-on-serbia-explosives-factory/news-story/749642d48fdae84bca8e3733bd7bab52",
+   "lead_title": "Russia \u2018ordered drone strike on Serbia explosives factory\u2019",
+   "lead_source": "The Australian",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC12",
+     "url": "https://www.theaustralian.com.au/world/russia-ordered-drone-strike-on-serbia-explosives-factory/news-story/749642d48fdae84bca8e3733bd7bab52",
+     "title": "Russia \u2018ordered drone strike on Serbia explosives factory\u2019",
+     "description": "",
+     "source": "The Australian",
+     "publishedAt": "",
+     "domain": "theaustralian.com.au",
+     "category": "unclassified",
+     "origin": "theaustralian.com.au"
+    }
+   ],
+   "contradictions": [],
+   "score": 42.8,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.423,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 34,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-246ba77d",
+   "home": "SC08",
+   "topics": {
+    "SC08": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.cbc.ca/news/canada/british-columbia/surrey-langley-delta-oil-pipeline-9.7472269",
+   "lead_title": "Proposed West Coast pipeline could cut new path through Surrey, Langley, B.C.",
+   "lead_source": "CBC News",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC08",
+     "url": "https://www.cbc.ca/news/canada/british-columbia/surrey-langley-delta-oil-pipeline-9.7472269",
+     "title": "Proposed West Coast pipeline could cut new path through Surrey, Langley, B.C.",
+     "description": "The proposed 1,250-kilometre Pacific Link Pipeline would carry one million barrels per day of diluted bitumen from Bruderheim, Alta., to a marine export terminal in Delta.",
+     "source": "CBC News",
+     "publishedAt": "2026-12-23T13:00:00Z",
+     "domain": "cbc.ca",
+     "category": "wire_primary",
+     "origin": "cbc.ca"
+    }
+   ],
+   "contradictions": [],
+   "score": 42.6,
+   "n_independent": 1,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 1.0,
+    "recency": 0.393,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": "2026-12-23T13:00:00+00:00",
+   "rank": 35,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-68c1638a",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://timesofindia.indiatimes.com/technology/tech-news/a-san-francisco-startup-sent-10000-ai-agents-on-routine-safety-check-one-of-them-accidentally-uncovered-chinas-secret-high-end-ai-hardware-operation/articleshow/136981142.cms",
+   "lead_title": "A San Francisco startup sent 10,000 AI agents on routine safety check, one of them accidentally uncovered China\u2019s secret high-end AI hardware operation",
+   "lead_source": "The Times of India",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-san-francisco-startup-sent-10000-ai-agents-on-routine-safety-check-one-of-them-accidentally-uncovered-chinas-secret-high-end-ai-hardware-operation/articleshow/136981142.cms",
+     "title": "A San Francisco startup sent 10,000 AI agents on routine safety check, one of them accidentally uncovered China\u2019s secret high-end AI hardware operation",
+     "description": "An AI agent uncovered public Alibaba files that appear to show Nvidia B300 chips operating in China despite export controls. The trail began when the system flagged an unfamiliar L20D processor in technical documents. Its memory specifications matched the B30\u2026",
+     "source": "The Times of India",
+     "publishedAt": "2026-12-23T11:21:54Z",
+     "domain": "indiatimes.com",
+     "category": "established",
+     "origin": "indiatimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 41.8,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.369,
+    "escalation": 0.181,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T11:21:54+00:00",
+   "rank": 36,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-de0cd154",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html",
+   "lead_title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+   "lead_source": "Digitimes",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.digitimes.com/news/a20261223VL222/south-korea-equipment-exports-revenue-2026.html",
+     "title": "Korean chip toolmakers face US curbs as Chinese rivals gain ground",
+     "description": "South Korean semiconductor equipment exports to China are rising even as proposed US export controls threaten future orders and after-sales revenue, and Chinese equipment manufacturers gain ground in their domestic market.",
+     "source": "Digitimes",
+     "publishedAt": "2026-12-23T09:52:39Z",
+     "domain": "digitimes.com",
+     "category": "established",
+     "origin": "digitimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 41.4,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.349,
+    "escalation": 0.181,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T09:52:39+00:00",
+   "rank": 37,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-26a65756",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://112.ua/en/zustric-zelenskogo-z-biznesom-obgovorili-strahuvanna-voennih-rizikiv-ta-kredituvanna-ekonomiki-206753",
+   "lead_title": "President Zelensky Leads Talks with Business Leaders on War Risk Insurance and Economic Lending",
+   "lead_source": "112 Ukraine",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://112.ua/en/zustric-zelenskogo-z-biznesom-obgovorili-strahuvanna-voennih-rizikiv-ta-kredituvanna-ekonomiki-206753",
+     "title": "President Zelensky Leads Talks with Business Leaders on War Risk Insurance and Economic Lending",
+     "description": "Key Economic Issues Addressed in High-Level Business Meeting Under the leadership of Ukrainian President Volodymyr Zelensky, a significant meeting was held with business representatives, as reported by Prime Minister Serhiy Koretsky. The agenda focused on critical topics such as insurance mechani...",
+     "source": "112 Ukraine",
+     "publishedAt": "",
+     "domain": "112.ua",
+     "category": "unclassified",
+     "origin": "112.ua"
+    }
+   ],
+   "contradictions": [],
+   "score": 40.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.259,
+    "severity": 0.8
+   },
+   "latest": null,
+   "rank": 38,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-605051d8",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+   "lead_title": "Court paves path for $30B of additional tariff refunds",
+   "lead_source": "Supply Chain Dive",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+     "title": "Court paves path for $30B of additional tariff refunds",
+     "description": "The Court of International Trade tasked Customs and Border Protection with returning funds to importers that are covered under a class-action lawsuit over unlawful tariffs.",
+     "source": "Supply Chain Dive",
+     "publishedAt": "2026-12-23T15:29:00Z",
+     "domain": "supplychaindive.com",
+     "category": "established",
+     "origin": "supplychaindive.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 40.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.433,
+    "escalation": 0.181,
+    "severity": 0.5
+   },
+   "latest": "2026-12-23T15:29:00+00:00",
+   "rank": 39,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6f3a043a",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
+   "lead_title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+   "lead_source": "FreightWaves",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
+     "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+     "description": "Container rates rose on every major Asia lane this week as tariff and trade-truce worries add to pre-holiday demand. The post Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811 appeared first on FreightWaves .",
+     "source": "FreightWaves",
+     "publishedAt": "2026-12-23T14:34:29Z",
+     "domain": "freightwaves.com",
+     "category": "established",
+     "origin": "freightwaves.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 40.5,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.418,
+    "escalation": 0.181,
+    "severity": 0.5
+   },
+   "latest": "2026-12-23T14:34:29+00:00",
+   "rank": 40,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-4ffe2aa7",
+   "home": "SC03",
+   "topics": {
+    "SC03": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.freightwaves.com/news/nti-hits-5-03",
+   "lead_title": "NTI Hits $5.03!",
+   "lead_source": "FreightWaves",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC03",
+     "url": "https://www.freightwaves.com/news/nti-hits-5-03",
+     "title": "NTI Hits $5.03!",
+     "description": "NTI sits at $5.03 as freight markets navigate holiday week data shifts. Watch for the latest numbers on truckload rejections and spot rates. The National Truckload Index hit a record high of $3.83 per mile as of Wednesday, December 23, rising roughly 5 cents week over week \u2014 even as diesel prices fe",
+     "source": "FreightWaves",
+     "publishedAt": "2026-12-23T22:52:01Z",
+     "domain": "freightwaves.com",
+     "category": "established",
+     "origin": "freightwaves.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 40.5,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.575,
+    "escalation": 0.049,
+    "severity": 0.6
+   },
+   "latest": "2026-12-23T22:52:01+00:00",
+   "rank": 41,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-423c180e",
+   "home": "SC13",
+   "topics": {
+    "SC13": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.beckershospitalreview.com/pharmacy/drug-shortages-are-fewer-but-harder-how-pharmacy-leaders-are-adapting/",
+   "lead_title": "Drug shortages are fewer but harder: How pharmacy leaders are adapting",
+   "lead_source": "Becker's Hospital Review",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC13",
+     "url": "https://www.beckershospitalreview.com/pharmacy/drug-shortages-are-fewer-but-harder-how-pharmacy-leaders-are-adapting/",
+     "title": "Drug shortages are fewer but harder: How pharmacy leaders are adapting",
+     "description": "Charleston, S.C.-based MUSC Health is managing about 48 active drug shortages. That is far fewer than the 200 to 300 the system was juggling a few years ago, but its chief pharmacy officer says the shortages it has now are tougher to work around. \u201cEven though the number seems smaller, it feels like ",
+     "source": "Becker's Hospital Review",
+     "publishedAt": "",
+     "domain": "beckershospitalreview.com",
+     "category": "unclassified",
+     "origin": "beckershospitalreview.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 40.4,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.33,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 42,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-c8eaaa14",
+   "home": "SC03",
+   "topics": {
+    "SC03": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.castanet.net/news/BC/642140/Single-vehicle-incident-has-Highway-1-closed-near-Revelstoke",
+   "lead_title": "Single-vehicle incident has Highway 1 closed near Revelstoke (BC)",
+   "lead_source": "Castanet",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC03",
+     "url": "https://www.castanet.net/news/BC/642140/Single-vehicle-incident-has-Highway-1-closed-near-Revelstoke",
+     "title": "Single-vehicle incident has Highway 1 closed near Revelstoke (BC)",
+     "description": "A vehicle incident has Highway 1 closed in both directions. Drive BC is reporting the highway is closed between Sicamous and Revelstoke due to a jack-knifed semi truck near Victor Lake. Crews are on scene, but no detour available. Motorists should expect delays....",
+     "source": "Castanet",
+     "publishedAt": "",
+     "domain": "castanet.net",
+     "category": "unclassified",
+     "origin": "castanet.net"
+    }
+   ],
+   "contradictions": [],
+   "score": 40.4,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.33,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 43,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-5c30a3bf",
+   "home": "SC13",
+   "topics": {
+    "SC13": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.israelnationalnews.com/news/439298",
+   "lead_title": "Iranian Jewish lawmaker rejects US medical aid reports: 'Iran doesn't need US charity'",
+   "lead_source": "Israelnationalnews.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC13",
+     "url": "https://www.israelnationalnews.com/news/439298",
+     "title": "Iranian Jewish lawmaker rejects US medical aid reports: 'Iran doesn't need US charity'",
+     "description": "Homayoun Sameh dismisses reports of US pharmaceutical assistance as an attempt to manipulate public opinion, blames medicine shortages and soaring prices on wars and restrictions on shipping and trade.",
+     "source": "Israelnationalnews.com",
+     "publishedAt": "2026-12-22T15:53:58Z",
+     "domain": "israelnationalnews.com",
+     "category": "established",
+     "origin": "israelnationalnews.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 39.8,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.174,
+    "escalation": 0.259,
+    "severity": 0.6
+   },
+   "latest": "2026-12-22T15:53:58+00:00",
+   "rank": 44,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-33acd40b",
+   "home": "SC02",
+   "topics": {
+    "SC02": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries",
+   "lead_title": "King tides, holiday storm disrupt Washington State Ferries travel",
+   "lead_source": "Fox 13 Seattle",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC02",
+     "url": "https://www.fox13seattle.com/news/holiday-storm-washington-state-ferries",
+     "title": "King tides, holiday storm disrupt Washington State Ferries travel",
+     "description": "King tides and stormy weather are disrupting Washington State Ferries service, with Port Townsend/Coupeville sailings canceled through Saturday.",
+     "source": "Fox 13 Seattle",
+     "publishedAt": "",
+     "domain": "fox13seattle.com",
+     "category": "unclassified",
+     "origin": "fox13seattle.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 39.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.259,
+    "severity": 0.7
+   },
+   "latest": null,
+   "rank": 45,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-651321ad",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+   "lead_title": "Five Stories That Shook the Maritime World in 2026",
+   "lead_source": "gCaptain",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://gcaptain.com/five-stories-that-shook-the-maritime-world-in-2026/",
+     "title": "Five Stories That Shook the Maritime World in 2026",
+     "description": "From war in the Strait of Hormuz to the political impasse over shipping\u2019s landmark climate agreement, 2026 was a year in which geopolitics reshaped nearly every aspect of the maritime...",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-23T17:02:34Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 39.6,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.459,
+    "escalation": 0.0,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T17:02:34+00:00",
+   "rank": 46,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-8b79c40a",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.business-standard.com/external-affairs-defence-security/news/india-has-shared-certain-ideas-with-both-russia-and-ukraine-mea-126122201339_1.html",
+   "lead_title": "India has shared 'certain ideas' with both Russia and Ukraine: MEA",
+   "lead_source": "Business Standard",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-has-shared-certain-ideas-with-both-russia-and-ukraine-mea-126122201339_1.html",
+     "title": "India has shared 'certain ideas' with both Russia and Ukraine: MEA",
+     "description": "With hostilities between Russian and Ukraine continuing, India on Tuesday said it has shared certain ideas with both sides on protecting commercial vessels, facilitating safe maritime grain exports through Black Sea and to stop attacks on energy infrastructur\u2026",
+     "source": "Business Standard",
+     "publishedAt": "2026-12-22T15:08:04Z",
+     "domain": "business-standard.com",
+     "category": "established",
+     "origin": "business-standard.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 39.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.169,
+    "escalation": 0.161,
+    "severity": 0.8
+   },
+   "latest": "2026-12-22T15:08:04+00:00",
+   "rank": 47,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-7cdd8461",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+   "lead_title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+   "lead_source": "OilPrice.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Middle-East-Oil-Exports-Hold-Up-Despite-Hormuz-Slowdown.html",
+     "title": "Goldman: Middle East Oil Exports Hold Up Despite Hormuz Slowdown",
+     "description": "Oil exports from the Gulf countries were about 22 million barrels per day (bpd) in the middle of December despite a drop in tanker traffic through the Strait of Hormuz, according to Goldman Sachs.\u00a0 The mid-December estimate of oil exports from the entire Midd\u2026",
+     "source": "OilPrice.com",
+     "publishedAt": "2026-12-23T13:00:00Z",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 38.6,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.393,
+    "escalation": 0.0,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T13:00:00+00:00",
+   "rank": 48,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-d6142cab",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+   "lead_title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+   "lead_source": "gcaptain.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+     "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+     "description": "The European Union is moving to cut oil and LNG tankers carrying Russian protection and indemnity (P&I) insurance off from European ports and maritime services, significantly expanding its sanctions regime beyond individually blacklisted vessels.",
+     "source": "gcaptain.com",
+     "publishedAt": "2026-12-22T20:19:08Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 38.3,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.207,
+    "escalation": 0.139,
+    "severity": 0.7
+   },
+   "latest": "2026-12-22T20:19:08+00:00",
+   "rank": 49,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-2ef3f717",
+   "home": "SC03",
+   "topics": {
+    "SC03": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+   "lead_title": "China Makes New Inroads Into Central Asia\u2019s Energy and Mining Sectors",
+   "lead_source": "Oil Price",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC03",
+     "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+     "title": "China Makes New Inroads Into Central Asia\u2019s Energy and Mining Sectors",
+     "description": "Construction of the China\u2013Kyrgyzstan\u2013Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Limited railway operations are expected to begin in 2031, while the overall target completion date is late",
+     "source": "Oil Price",
+     "publishedAt": "",
+     "domain": "oilprice.com",
+     "category": "established",
+     "origin": "oilprice.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 38.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 50,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-0424677d",
+   "home": "SC04",
+   "topics": {
+    "SC04": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://www.naturalnews.com/2026-12-23-senate-passes-bill-restrict-ai-chip-exports-china.html",
+   "lead_title": "U.S. Senate Passes Bill to Restrict AI Chip Exports to China",
+   "lead_source": "Naturalnews.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.naturalnews.com/2026-12-23-senate-passes-bill-restrict-ai-chip-exports-china.html",
+     "title": "U.S. Senate Passes Bill to Restrict AI Chip Exports to China",
+     "description": "The Senate unanimously passed the Export Controls Modernization Act on Dec. 20, a bill that would prohibit sales of the most advanced American artificial intelligence chips to China and require the administration to notify Congress before approving exports of\u2026",
+     "source": "Naturalnews.com",
+     "publishedAt": "2026-12-23T06:00:00Z",
+     "domain": "naturalnews.com",
+     "category": "advocacy_opinion",
+     "origin": "naturalnews.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/89d93ee4080bb5b0",
+     "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
+     "description": "China warned of possible countermeasures to protect its companies against \"frantic\" U.S. restrictions on artificial intelligence after Congress on Monday passed a bill that would ramp up restrictions against China.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T14:16:37Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 38.1,
+   "n_independent": 1,
+   "best_tier_weight": 0.3,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.3,
+    "recency": 0.413,
+    "escalation": 0.33,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T14:16:37+00:00",
+   "rank": 51,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6bff5ded",
+   "home": "SC04",
+   "topics": {
+    "SC04": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://www.business-standard.com/world-news/eu-netherlands-push-back-on-new-us-chip-curbs-in-latest-trade-dispute-126122300068_1.html",
+   "lead_title": "EU, Netherlands push back on new US chip curbs in latest trade dispute",
+   "lead_source": "Business Standard",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.business-standard.com/world-news/eu-netherlands-push-back-on-new-us-chip-curbs-in-latest-trade-dispute-126122300068_1.html",
+     "title": "EU, Netherlands push back on new US chip curbs in latest trade dispute",
+     "description": "The European Union expressed regret Tuesday at new legislation approved by the US Congress that aims to restrict the sale of semiconductor chip manufacturing equipment to China and other countries considered American adversaries, in the latest trade dispute b\u2026",
+     "source": "Business Standard",
+     "publishedAt": "2026-12-23T02:26:24Z",
+     "domain": "business-standard.com",
+     "category": "established",
+     "origin": "business-standard.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/efe2ee782ef04d32",
+     "title": "European Union and the Netherlands push back on new U.S. chip restrictions",
+     "description": "The European Union has expressed regret over new U.S. legislation aimed at restricting the sale of semiconductor chip manufacturing equipment to China and other countries considered U.S. adversaries.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T14:47:44Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 38.0,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.421,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T14:47:44+00:00",
+   "rank": 52,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-7f5d1f5d",
+   "home": "SC04",
+   "topics": {
+    "SC04": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
+   "lead_title": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
+   "lead_source": "Zerohedge.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.zerohedge.com/markets/futures-edge-higher-trump-dithers-chip-curbs-oil-slides-ahead-pce",
+     "title": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE",
+     "description": "Futures Edge Higher As Trump Dithers On Chip Curbs, Oil Slides Ahead Of PCE\n\n US futures are higher, reversing another overnight drop, after Tuesday's chip rout as traders wait to see whether President Trump signs or vetoes the sweeping AI-chip export curbs t\u2026",
+     "source": "Zerohedge.com",
+     "publishedAt": "2026-12-23T13:24:27Z",
+     "domain": "zerohedge.com",
+     "category": "unclassified",
+     "origin": "zerohedge.com"
+    },
+    {
+     "topic": "SC04",
+     "url": "https://www.freemalaysiatoday.com/category/business/2026/12/23/asian-stocks-edge-higher-as-trump-casts-doubts-on-chip-curbs",
+     "title": "Asian stocks edge higher as Trump casts doubts on chip curbs",
+     "description": "MSCI's broadest index of Asia-Pacific shares gained 0.36% after US president Donald Trump signalled he was reluctant to back sweeping new restrictions on AI chip exports.",
+     "source": "Free Malaysia Today",
+     "publishedAt": "2026-12-23T02:34:00Z",
+     "domain": "freemalaysiatoday.com",
+     "category": "unclassified",
+     "origin": "freemalaysiatoday.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 37.9,
+   "n_independent": 2,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.565,
+    "quality": 0.4,
+    "recency": 0.399,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T13:24:27+00:00",
+   "rank": 53,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-06675a68",
+   "home": "SC10",
+   "topics": {
+    "SC10": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.zerohedge.com/markets/stellantis-extends-factory-shutdowns-inventory-glut-crisis-spreads-across-us-europe",
+   "lead_title": "Stellantis Extends Factory Shutdowns As Inventory Glut Crisis Spreads Across US & Europe",
+   "lead_source": "Zerohedge.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC10",
+     "url": "https://www.zerohedge.com/markets/stellantis-extends-factory-shutdowns-inventory-glut-crisis-spreads-across-us-europe",
+     "title": "Stellantis Extends Factory Shutdowns As Inventory Glut Crisis Spreads Across US & Europe",
+     "description": "Stellantis Extends Factory Shutdowns As Inventory Glut Crisis Spreads Across US & Europe\n\n The ongoing wave of planned factory shutdowns and supplier payment delays by Stellantis, the European automotive giant behind Jeep, Dodge, Ram, Chrysler, Maserati, and \u2026",
+     "source": "Zerohedge.com",
+     "publishedAt": "2026-12-22T12:55:00Z",
+     "domain": "zerohedge.com",
+     "category": "unclassified",
+     "origin": "zerohedge.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 37.9,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.156,
+    "escalation": 0.393,
+    "severity": 0.7
+   },
+   "latest": "2026-12-22T12:55:00+00:00",
+   "rank": 54,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-55243bc6",
+   "home": "SC10",
+   "topics": {
+    "SC10": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://kvia.com/news/2026/12/23/smoke-from-juarez-factory-fire-visible-in-el-paso/",
+   "lead_title": "Smoke from Ju\u00e1rez factory fire visible in El Paso",
+   "lead_source": "Kvia",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC10",
+     "url": "https://kvia.com/news/2026/12/23/smoke-from-juarez-factory-fire-visible-in-el-paso/",
+     "title": "Smoke from Ju\u00e1rez factory fire visible in El Paso",
+     "description": "CIUDAD JU\u00c1REZ, Mexico (KVIA) -- A warehouse near Ciudad Ju\u00e1rez caught fire Wednesday afternoon, officials confirmed. It happened at a factory south of Ju\u00e1rez. A wide shot of a factory fire south of Ciudad Ju\u00e1rez, which was visible from Northeast El Paso. Some ABC-7 viewers said they saw the smoke fr",
+     "source": "Kvia",
+     "publishedAt": "",
+     "domain": "kvia.com",
+     "category": "unclassified",
+     "origin": "kvia.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 37.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.181,
+    "severity": 0.7
+   },
+   "latest": null,
+   "rank": 55,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-b9d413ec",
+   "home": "SC10",
+   "topics": {
+    "SC10": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.digitimes.com/news/a20261221PD234/apex-fire-pcb-production-thailand.html",
+   "lead_title": "Apex expects production and shipments to remain on track after Thailand factory fire",
+   "lead_source": "Digitimes",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC10",
+     "url": "https://www.digitimes.com/news/a20261221PD234/apex-fire-pcb-production-thailand.html",
+     "title": "Apex expects production and shipments to remain on track after Thailand factory fire",
+     "description": "Printed circuit board (PCB) manufacturer Apex International reported that a fire broke out at its first factory in Thailand on December 20, 2026. The company expects to offset the affected production capacity by reallocating manufacturing operations across it\u2026",
+     "source": "Digitimes",
+     "publishedAt": "2026-12-22T00:36:56Z",
+     "domain": "digitimes.com",
+     "category": "established",
+     "origin": "digitimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 37.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.097,
+    "escalation": 0.181,
+    "severity": 0.7
+   },
+   "latest": "2026-12-22T00:36:56+00:00",
+   "rank": 56,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-01ec30dd",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://timesofindia.indiatimes.com/technology/tech-news/explained-what-is-americas-match-act-that-has-made-european-union-and-european-companies-very-angry/articleshow/136984116.cms",
+   "lead_title": "Explained: What is America's MATCH Act that has made European Union and European companies very angry",
+   "lead_source": "The Times of India",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://timesofindia.indiatimes.com/technology/tech-news/explained-what-is-americas-match-act-that-has-made-european-union-and-european-companies-very-angry/articleshow/136984116.cms",
+     "title": "Explained: What is America's MATCH Act that has made European Union and European companies very angry",
+     "description": "Congress passed a semiconductor export-controls bill that may pressure allies to restrict equipment sales and servicing in China. Both chambers approved it in December after dropping its provisions from the NDAA. The bill covers lithography and bonding tools,\u2026",
+     "source": "The Times of India",
+     "publishedAt": "2026-12-23T12:46:10Z",
+     "domain": "indiatimes.com",
+     "category": "established",
+     "origin": "indiatimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 37.5,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.39,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T12:46:10+00:00",
+   "rank": 57,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-2ba81832",
+   "home": "SC07",
+   "topics": {
+    "SC07": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+   "lead_title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 \u2014 stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+   "lead_source": "Tom's Hardware UK",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC07",
+     "url": "https://www.tomshardware.com/pc-components/ddr5/trendforce-forecasts-mild-nand-flash-oversupply-and-improving-dram-supply-in-2027-stricter-us-government-rules-against-remote-ai-gpu-access-from-china-squeeze-cloud-service-provider-revenues-tightening-spending-plans",
+     "title": "TrendForce forecasts mild NAND flash oversupply and improving DRAM supply in 2027 \u2014 stricter US government rules against remote AI GPU access from China squeeze cloud service provider revenues, tightening spending plans",
+     "description": "Semiconductor analyst firm TrendForce says that the U.S. Bureau of Industry and Security's crackdown on Chinese AI labs remotely accessing American accelerators will lead to lower server demand, potentially reducing DRAM and NAND pricing in 2027.",
+     "source": "Tom's Hardware UK",
+     "publishedAt": "2026-12-23T12:30:00Z",
+     "domain": "tomshardware.com",
+     "category": "established",
+     "origin": "tomshardware.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 36.5,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.386,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": "2026-12-23T12:30:00+00:00",
+   "rank": 58,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-831ca580",
+   "home": "SC06",
+   "topics": {
+    "SC06": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.digitimes.com/news/a20261223PD219/exports-2026-bloomberg-2027-donald-trump.html",
+   "lead_title": "China's rare earth magnet exports to US hit two-year high",
+   "lead_source": "Digitimes",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC06",
+     "url": "https://www.digitimes.com/news/a20261223PD219/exports-2026-bloomberg-2027-donald-trump.html",
+     "title": "China's rare earth magnet exports to US hit two-year high",
+     "description": "China's exports of rare earth magnets to the US reached a two-year high in November 2026, as attention turns to whether the two countries will extend their trade truce before it expires.",
+     "source": "Digitimes",
+     "publishedAt": "2026-12-23T07:22:00Z",
+     "domain": "digitimes.com",
+     "category": "established",
+     "origin": "digitimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 36.4,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.316,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T07:22:00+00:00",
+   "rank": 59,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-3012d116",
+   "home": "SC12",
+   "topics": {
+    "SC12": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
+   "lead_title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
+   "lead_source": "News Semiconductor",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC12",
+     "url": "https://www.semiconductor-today.com/news_items/2026/dec/1au-231226.shtml",
+     "title": "1AU emerges from stealth with $325m to deliver directed energy systems for US defense",
+     "description": "1AU Technologies of Austin, TX, USA \u2014 a directed energy company building semiconductor-based high-energy laser (HEL) and high-power microwave (HPM) systems \u2014 has secured multiple direct prime contracts with the US government designed to \u201cadvance national missile defense priorities and US Space Force",
+     "source": "News Semiconductor",
+     "publishedAt": "",
+     "domain": "semiconductor-today.com",
+     "category": "unclassified",
+     "origin": "semiconductor-today.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 36.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.161,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 60,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-abc47407",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://growmudra.com/news/details/ee96d6e14a67a9c4300568411fa3a4e6/us-china-trade-truce-extended:-what-it-means-for-global-markets",
+   "lead_title": "US-China Trade Truce Extended: What It Means for Global Markets",
+   "lead_source": "Growmudra",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://growmudra.com/news/details/ee96d6e14a67a9c4300568411fa3a4e6/us-china-trade-truce-extended:-what-it-means-for-global-markets",
+     "title": "US-China Trade Truce Extended: What It Means for Global Markets",
+     "description": "US and China extend their fragile trade truce by six months as Washington weighs fresh semiconductor export restrictions. Here is the impact on markets.",
+     "source": "Growmudra",
+     "publishedAt": "",
+     "domain": "growmudra.com",
+     "category": "unclassified",
+     "origin": "growmudra.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 35.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.181,
+    "severity": 0.5
+   },
+   "latest": null,
+   "rank": 61,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6ca43da4",
+   "home": "SC03",
+   "topics": {
+    "SC03": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.berlinertageszeitung.de/en/Economy/933721-western-australias-a31-billion-rail-buyback-leaves-grain-routes-in-limbo.html",
+   "lead_title": "Western Australia\u2019s A$3.1 billion rail buyback leaves grain routes in limbo",
+   "lead_source": "Berliner Tageszeitung",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC03",
+     "url": "https://www.berlinertageszeitung.de/en/Economy/933721-western-australias-a31-billion-rail-buyback-leaves-grain-routes-in-limbo.html",
+     "title": "Western Australia\u2019s A$3.1 billion rail buyback leaves grain routes in limbo",
+     "description": "The state wants more grain and minerals moving by train. Farmers waiting for closed branch lines to reopen still face a separate decision about repairs.",
+     "source": "Berliner Tageszeitung",
+     "publishedAt": "",
+     "domain": "berlinertageszeitung.de",
+     "category": "unclassified",
+     "origin": "berlinertageszeitung.de"
+    }
+   ],
+   "contradictions": [],
+   "score": 35.7,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.139,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 62,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-e40d9cf2",
+   "home": "SC07",
+   "topics": {
+    "SC07": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html",
+   "lead_title": "US HBM investment boom creates opportunities and dilemmas for South Korea",
+   "lead_source": "Digitimes",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC07",
+     "url": "https://www.digitimes.com/news/a20261223PD200/usa-hbm-fab-investment-equipment-policy.html",
+     "title": "US HBM investment boom creates opportunities and dilemmas for South Korea",
+     "description": "US semiconductor policy is having a dual impact on South Korea's memory industry. Micron Technology and SK Hynix are accelerating the establishment of advanced high-bandwidth memory (HBM) packaging facilities in the US, creating opportunities for South Korean\u2026",
+     "source": "Digitimes",
+     "publishedAt": "2026-12-23T06:35:29Z",
+     "domain": "digitimes.com",
+     "category": "established",
+     "origin": "digitimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 35.3,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.307,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": "2026-12-23T06:35:29+00:00",
+   "rank": 63,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-f6013205",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.dailymail.com/news/article-16390395/Britain-block-Argentinas-bid-join-Pacific-trade-deal-economic-warfare-against-Falklands.html",
+   "lead_title": "Britain could block Argentina's bid to join Pacific trade deal due to 'economic warfare' against Falklands",
+   "lead_source": "Dailymail.com",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://www.dailymail.com/news/article-16390395/Britain-block-Argentinas-bid-join-Pacific-trade-deal-economic-warfare-against-Falklands.html",
+     "title": "Britain could block Argentina's bid to join Pacific trade deal due to 'economic warfare' against Falklands",
+     "description": "Argentina is bidding to join the Comprehensive and Progressive Agreement for \u200bTrans-Pacific Partnership (CPTPP) and submitted a formal application in June this year.",
+     "source": "Dailymail.com",
+     "publishedAt": "2026-12-23T10:02:11Z",
+     "domain": "dailymail.com",
+     "category": "established",
+     "origin": "dailymail.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 34.9,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.351,
+    "escalation": 0.0,
+    "severity": 0.5
+   },
+   "latest": "2026-12-23T10:02:11+00:00",
+   "rank": 64,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-33679786",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.business-standard.com/india-news/india-imposes-5-year-anti-dumping-duty-on-chinese-refrigerant-imports-126122300537_1.html",
+   "lead_title": "India imposes 5-year anti-dumping duty on Chinese refrigerant imports",
+   "lead_source": "Business Standard",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://www.business-standard.com/india-news/india-imposes-5-year-anti-dumping-duty-on-chinese-refrigerant-imports-126122300537_1.html",
+     "title": "India imposes 5-year anti-dumping duty on Chinese refrigerant imports",
+     "description": "The move comes after an investigation found that cheaper Chinese imports were undercutting domestic prices and affecting the competitiveness of Indian manufacturers",
+     "source": "Business Standard",
+     "publishedAt": "2026-12-23T08:21:03Z",
+     "domain": "business-standard.com",
+     "category": "established",
+     "origin": "business-standard.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 34.6,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.329,
+    "escalation": 0.0,
+    "severity": 0.5
+   },
+   "latest": "2026-12-23T08:21:03+00:00",
+   "rank": 65,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-d5765f1c",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.hamslive.com/news/2026/12/maersk-reduces-emergency-surcharges-from-indian-subcontinent-to-latin-america-from-january-2027/",
+   "lead_title": "Maersk Reduces Emergency Surcharges from Indian Subcontinent to Latin America from January 2027",
+   "lead_source": "Hams Live News English",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.hamslive.com/news/2026/12/maersk-reduces-emergency-surcharges-from-indian-subcontinent-to-latin-america-from-january-2027/",
+     "title": "Maersk Reduces Emergency Surcharges from Indian Subcontinent to Latin America from January 2027",
+     "description": "Maersk is lowering its emergency contingency surcharges on shipments from the Indian Subcontinent to Latin America by US$500 per container starting 1 January 2027, easing shipping costs for exporters and importers in these regions. The post Maersk Reduces Emergency Surcharges from Indian Subcontinen",
+     "source": "Hams Live News English",
+     "publishedAt": "",
+     "domain": "hamslive.com",
+     "category": "unclassified",
+     "origin": "hamslive.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 34.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.8
+   },
+   "latest": null,
+   "rank": 66,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-8c6ab1ab",
+   "home": "SC10",
+   "topics": {
+    "SC10": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.b92.net/english/society/296179/emergency-situations-headquarters-on-the-current-situation-in-baric/vest",
+   "lead_title": "Hazardous materials detected in Bari\u010d's Red Zone; Urgent appeal issued to residents",
+   "lead_source": "B92 - Internet",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC10",
+     "url": "https://www.b92.net/english/society/296179/emergency-situations-headquarters-on-the-current-situation-in-baric/vest",
+     "title": "Hazardous materials detected in Bari\u010d's Red Zone; Urgent appeal issued to residents",
+     "description": "The Emergency Situations Headquarters of the Obrenovac City Municipality held a meeting, at which one of the key topics was further action in the area designated as the red zone in Bari\u010d.",
+     "source": "B92 - Internet",
+     "publishedAt": "",
+     "domain": "b92.net",
+     "category": "unclassified",
+     "origin": "b92.net"
+    }
+   ],
+   "contradictions": [],
+   "score": 33.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": null,
+   "rank": 67,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-1e7fb425",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.moneycontrol.com/news/business/markets/asian-paints-indigo-fall-up-to-2-4-as-crude-oil-holds-above-90-paint-tyre-and-aviation-stocks-slide-14109281.html",
+   "lead_title": "Asian Paints, IndiGo fall up to 2.4% as crude oil holds above $90; paint, tyre and aviation stocks slide",
+   "lead_source": "Moneycontrol",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.moneycontrol.com/news/business/markets/asian-paints-indigo-fall-up-to-2-4-as-crude-oil-holds-above-90-paint-tyre-and-aviation-stocks-slide-14109281.html",
+     "title": "Asian Paints, IndiGo fall up to 2.4% as crude oil holds above $90; paint, tyre and aviation stocks slide",
+     "description": "Asian Paints and IndiGo fell up to 2.4 percent, while tyre and other paint stocks declined as Brent crude held above $90 a barrel amid persistent shipping attacks in the Strait of Hormuz and a broader market selloff.",
+     "source": "Moneycontrol",
+     "publishedAt": "2026-12-22T10:08:33Z",
+     "domain": "moneycontrol.com",
+     "category": "unclassified",
+     "origin": "moneycontrol.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 32.8,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.14,
+    "escalation": 0.161,
+    "severity": 0.8
+   },
+   "latest": "2026-12-22T10:08:33+00:00",
+   "rank": 68,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-b5cca6cc",
+   "home": "SC14",
+   "topics": {
+    "SC14": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://ibclaw.in/aegis-resolution-services-pvt-ltd-rp-of-future-corporate-resources-pvt-ltd-nclt-mumbai-bench/",
+   "lead_title": "Aegis Resolution Services Pvt. Ltd., RP of Future Corporate Resources Pvt. Ltd. \u2013 NCLT, Mumbai Bench",
+   "lead_source": "Ibclaw",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC14",
+     "url": "https://ibclaw.in/aegis-resolution-services-pvt-ltd-rp-of-future-corporate-resources-pvt-ltd-nclt-mumbai-bench/",
+     "title": "Aegis Resolution Services Pvt. Ltd., RP of Future Corporate Resources Pvt. Ltd. \u2013 NCLT, Mumbai Bench",
+     "description": "Login Access Default, Dispute, and Debt Resolution Laws Password Email OTP WhatsApp OTP Google Username or Email Password \ud83d\udc41 Remember this device Log In Forgot Password? Email Send OTP Enter OTP Verify & Login Resend OTP Remember this device WhatsApp Number Send WhatsApp OTP Enter OTP Verify & Login ",
+     "source": "Ibclaw",
+     "publishedAt": "",
+     "domain": "ibclaw.in",
+     "category": "unclassified",
+     "origin": "ibclaw.in"
+    }
+   ],
+   "contradictions": [],
+   "score": 32.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 69,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-a108f099",
+   "home": "SC12",
+   "topics": {
+    "SC12": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
+   "lead_title": "Japan Revises Security Strategies, Introduces Industrial Base Strategy",
+   "lead_source": "Usni News",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC12",
+     "url": "https://news.usni.org/2026/12/23/japan-revises-security-strategies-introduces-industrial-base-strategy",
+     "title": "Japan Revises Security Strategies, Introduces Industrial Base Strategy",
+     "description": "Japan\u2019s Cabinet approved revisions to its national security and defense strategies and the introduction of a defense industrial base strategy on Friday. Three security documents introduced in 2022 \u2013 the National Security Strategy, the National Defense Strategy and the Defense Buildup Program \u2013 were ",
+     "source": "Usni News",
+     "publishedAt": "",
+     "domain": "usni.org",
+     "category": "unclassified",
+     "origin": "usni.org"
+    }
+   ],
+   "contradictions": [],
+   "score": 32.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 70,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-5628d8fc",
+   "home": "SC03",
+   "topics": {
+    "SC03": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.cato.org/blog/argentina-repeals-good-deal-its-very-own-jones-act",
+   "lead_title": "Argentina Repeals a Good Deal of Its Very Own Jones Act",
+   "lead_source": "Cato Institute",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC03",
+     "url": "https://www.cato.org/blog/argentina-repeals-good-deal-its-very-own-jones-act",
+     "title": "Argentina Repeals a Good Deal of Its Very Own Jones Act",
+     "description": "Argentina is now a step ahead of the United States, where the Jones Act, despite its current waiver, remains very real.",
+     "source": "Cato Institute",
+     "publishedAt": "",
+     "domain": "cato.org",
+     "category": "unclassified",
+     "origin": "cato.org"
+    }
+   ],
+   "contradictions": [],
+   "score": 32.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 71,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-9976578d",
+   "home": "SC13",
+   "topics": {
+    "SC13": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.financialexpress.com/business/healthcare-china-fuels-74-of-indias-api-imports-medtech-gaps-widen-despite-pli-4417912/",
+   "lead_title": "The 74% dependency in India\u2019s drug supply",
+   "lead_source": "Financial Express , Read To Lead",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC13",
+     "url": "https://www.financialexpress.com/business/healthcare-china-fuels-74-of-indias-api-imports-medtech-gaps-widen-despite-pli-4417912/",
+     "title": "The 74% dependency in India\u2019s drug supply",
+     "description": "India\u2019s manufacturing ambitions in electronics, pharmaceuticals, and medical devices face challenges due to heavy reliance on overseas suppliers for critical inputs, highlighting the urgent need for self-sufficiency and diversified sourcing.",
+     "source": "Financial Express , Read To Lead",
+     "publishedAt": "",
+     "domain": "financialexpress.com",
+     "category": "unclassified",
+     "origin": "financialexpress.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 32.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 72,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-cee202ae",
+   "home": "SC13",
+   "topics": {
+    "SC13": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.nst.com.my/opinion/letters/2026/12/1605201/building-practical-resilience-across-malaysias-medicine-supply",
+   "lead_title": "Building practical resilience across Malaysia's medicine supply chain",
+   "lead_source": "New Straits Times",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC13",
+     "url": "https://www.nst.com.my/opinion/letters/2026/12/1605201/building-practical-resilience-across-malaysias-medicine-supply",
+     "title": "Building practical resilience across Malaysia's medicine supply chain",
+     "description": "LETTERS: Recent discussions on pharmaceutical supply chain vulnerabilities rightly highlight that medicine security extends beyond finished products alone.",
+     "source": "New Straits Times",
+     "publishedAt": "",
+     "domain": "com.my",
+     "category": "unclassified",
+     "origin": "com.my"
+    }
+   ],
+   "contradictions": [],
+   "score": 32.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 73,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-d278ed69",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://indiawest.com/khanna-us-should-mirror-india-europe-cut-china-antibiotic-dependence/",
+   "lead_title": "Khanna: US Should Mirror India, Europe, Cut China Antibiotic Dependence",
+   "lead_source": "Indiawest News",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://indiawest.com/khanna-us-should-mirror-india-europe-cut-china-antibiotic-dependence/",
+     "title": "Khanna: US Should Mirror India, Europe, Cut China Antibiotic Dependence",
+     "description": "WASHINGTON, DC- Congressman Ro Khanna and two congressional colleagues have urged the Trump administration to draw lessons from India and Europe to reduce US dependence on China for antibiotics, citing India\u2019s move to impose minimum import prices to protect domestic manufacturers. In a bipartisan le",
+     "source": "Indiawest News",
+     "publishedAt": "",
+     "domain": "indiawest.com",
+     "category": "unclassified",
+     "origin": "indiawest.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 31.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.5
+   },
+   "latest": null,
+   "rank": 74,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-37416468",
+   "home": "SC15",
+   "topics": {
+    "SC15": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.citinewsroom.com/2026/12/gpha-local-unions-welcome-new-acting-director-general-raise-workers-concerns/",
+   "lead_title": "GPHA local unions welcome new Acting Director-General, raise workers\u2019 concerns",
+   "lead_source": "Citinewsroom - Comprehensive News In Ghana",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC15",
+     "url": "https://www.citinewsroom.com/2026/12/gpha-local-unions-welcome-new-acting-director-general-raise-workers-concerns/",
+     "title": "GPHA local unions welcome new Acting Director-General, raise workers\u2019 concerns",
+     "description": "The four local unions of the Ghana Ports and Harbours Authority (GPHA) have urged newly appointed Acting Director-General Tebon Zuma to address outstanding",
+     "source": "Citinewsroom - Comprehensive News In Ghana",
+     "publishedAt": "",
+     "domain": "citinewsroom.com",
+     "category": "unclassified",
+     "origin": "citinewsroom.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 31.2,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.0,
+    "severity": 0.5
+   },
+   "latest": null,
+   "rank": 75,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-4e8cf0e5",
+   "home": "SC06",
+   "topics": {
+    "SC06": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.zerohedge.com/geopolitical/all-nonsense-south-africas-ambassador-trashes-white-genocide-claims-days-after",
+   "lead_title": "\"All This Is Nonsense\": South Africa's Ambassador Trashes White Genocide Claims Days After Unapproved Minerals Offer To Trump",
+   "lead_source": "Zerohedge.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC06",
+     "url": "https://www.zerohedge.com/geopolitical/all-nonsense-south-africas-ambassador-trashes-white-genocide-claims-days-after",
+     "title": "\"All This Is Nonsense\": South Africa's Ambassador Trashes White Genocide Claims Days After Unapproved Minerals Offer To Trump",
+     "description": "\"All This Is Nonsense\": South Africa's Ambassador Trashes White Genocide Claims Days After Unapproved Minerals Offer To Trump\n\n South Africa's ambassador in Washington says President Trump's claims of a white genocide back home are \"fictitious,\" and he is off\u2026",
+     "source": "Zerohedge.com",
+     "publishedAt": "2026-12-23T07:45:00Z",
+     "domain": "zerohedge.com",
+     "category": "unclassified",
+     "origin": "zerohedge.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 30.5,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.321,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T07:45:00+00:00",
+   "rank": 76,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-96030e80",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/why-are-intel-amd-shares-falling/slideshow/136973794.cms",
+   "lead_title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+   "lead_source": "Economictimes.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/intel-amd-shares-tumble-up-to-8-whats-behind-the-sell-off/why-are-intel-amd-shares-falling/slideshow/136973794.cms",
+     "title": "Intel, AMD shares tumble up to 8%: What's behind the sell-off?",
+     "description": "Intel and Advanced Micro Devices (AMD) shares come under heavy selling pressure as fresh US restrictions on semiconductor exports to China trigger a broader sell-off in technology stocks. Concerns over tighter regulations, geopolitical tensions and uncertaint\u2026",
+     "source": "Economictimes.com",
+     "publishedAt": "2026-12-23T06:23:42Z",
+     "domain": "economictimes.com",
+     "category": "unclassified",
+     "origin": "economictimes.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 30.3,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.305,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T06:23:42+00:00",
+   "rank": 77,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6b258645",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://wwd.com/sourcing-journal/trade/us-india-trade-agreement-growth-catalyst-group-supply-chain-conveyor-belt-1239510470/",
+   "lead_title": "Following US-India Trade Agreement, Growth Catalyst Group Launches Supply Chain \u2018Conveyor\u00a0Belt\u2019",
+   "lead_source": "WWD",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://wwd.com/sourcing-journal/trade/us-india-trade-agreement-growth-catalyst-group-supply-chain-conveyor-belt-1239510470/",
+     "title": "Following US-India Trade Agreement, Growth Catalyst Group Launches Supply Chain \u2018Conveyor\u00a0Belt\u2019",
+     "description": "Growth Catalyst Group announced its intention to leverage its existing logistics network to connect producers and manufacturers in India with North American buyers and businesses.",
+     "source": "WWD",
+     "publishedAt": "2026-12-23T13:00:00Z",
+     "domain": "wwd.com",
+     "category": "unclassified",
+     "origin": "wwd.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 29.6,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.393,
+    "escalation": 0.0,
+    "severity": 0.5
+   },
+   "latest": "2026-12-23T13:00:00+00:00",
+   "rank": 78,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-9b15b500",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.lewrockwell.com/2026/12/no_author/fergusons-law-when-debt-costs-more-than-defense/",
+   "lead_title": "Ferguson\u2019s Law \u2013 When Debt Costs More Than Defense",
+   "lead_source": "Lewrockwell.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.lewrockwell.com/2026/12/no_author/fergusons-law-when-debt-costs-more-than-defense/",
+     "title": "Ferguson\u2019s Law \u2013 When Debt Costs More Than Defense",
+     "description": "On December 9, Washington asked shipowners to take on more risk by sending more oil tankers through the Strait of Hormuz without additional naval escorts, in a bid to bring down energy prices. That same day, the Financial Times also reported that the United S\u2026",
+     "source": "Lewrockwell.com",
+     "publishedAt": "2026-12-23T05:01:00Z",
+     "domain": "lewrockwell.com",
+     "category": "advocacy_opinion",
+     "origin": "lewrockwell.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 29.0,
+   "n_independent": 1,
+   "best_tier_weight": 0.3,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.3,
+    "recency": 0.289,
+    "escalation": 0.0,
+    "severity": 0.8
+   },
+   "latest": "2026-12-23T05:01:00+00:00",
+   "rank": 79,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-e7858050",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.zerohedge.com/technology/count-your-scanners-beijing-summons-chinas-memory-champions-find-out-how-long-they-can",
+   "lead_title": "Count Your Scanners: Beijing Summons China's Memory Champions To Find Out How Long They Can Last Without ASML",
+   "lead_source": "Zerohedge.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.zerohedge.com/technology/count-your-scanners-beijing-summons-chinas-memory-champions-find-out-how-long-they-can",
+     "title": "Count Your Scanners: Beijing Summons China's Memory Champions To Find Out How Long They Can Last Without ASML",
+     "description": "Count Your Scanners: Beijing Summons China's Memory Champions To Find Out How Long They Can Last Without ASML\n\n When a government starts counting spare parts, it's preparing for a long siege.\r\nAs we noted in this morning's wrap, China's Commerce Ministry has \u2026",
+     "source": "Zerohedge.com",
+     "publishedAt": "2026-12-22T21:40:00Z",
+     "domain": "zerohedge.com",
+     "category": "unclassified",
+     "origin": "zerohedge.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 29.0,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.218,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-22T21:40:00+00:00",
+   "rank": 80,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-06775be5",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
+   "lead_title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
+   "lead_source": "Zerohedge.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.zerohedge.com/markets/futures-slide-congress-slams-door-china-chips-nvidia-tumbles-and-oil-jumps",
+     "title": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps",
+     "description": "Futures Slide As Congress Slams The Door On China Chips, Nvidia Tumbles And Oil Jumps\n\n US futures are lower as the semiconductor complex takes another hit after Congress sent President Trump a sweeping package of AI chip export curbs aimed at China, which Be\u2026",
+     "source": "Zerohedge.com",
+     "publishedAt": "2026-12-22T13:27:25Z",
+     "domain": "zerohedge.com",
+     "category": "unclassified",
+     "origin": "zerohedge.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 28.1,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.159,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-22T13:27:25+00:00",
+   "rank": 81,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-4226ba67",
+   "home": "SC10",
+   "topics": {
+    "SC10": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/f0b7d0b98020d80e",
+   "lead_title": "Death toll from Serbian factory explosion rises to 20",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC10",
+     "url": "https://biztoc.com/x/f0b7d0b98020d80e",
+     "title": "Death toll from Serbian factory explosion rises to 20",
+     "description": "Serbia's Interior Minister Ivica Dacic confirmed on Tuesday that the death toll from a series of explosions at an arms factory in Baric, near the capital of Belgrade, has climbed from 16 to 20. More t...",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-22T12:15:36Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 25.5,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.152,
+    "escalation": 0.528,
+    "severity": 0.7
+   },
+   "latest": "2026-12-22T12:15:36+00:00",
+   "rank": 82,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-48b26c38",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/1e5773535028fb87",
+   "lead_title": "David Sacks Slams 'Misleading' Nvidia-Iran Drone Report, Says 'Mass-Market' Jetson Chips Are Available on\u2026",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/1e5773535028fb87",
+     "title": "David Sacks Slams 'Misleading' Nvidia-Iran Drone Report, Says 'Mass-Market' Jetson Chips Are Available on\u2026",
+     "description": "David Sacks disputes reports of Nvidia chips in Iranian drones, arguing the products are not covered by advanced-chip export controls.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T11:26:50Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 24.6,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.37,
+    "escalation": 0.362,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T11:26:50+00:00",
+   "rank": 83,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-72afb002",
+   "home": "SC01",
+   "topics": {
+    "SC01": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/",
+   "lead_title": "Clean Tanker Freight Remains Elevated On Fragile Foundations",
+   "lead_source": "Hellenicshippingnews",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC01",
+     "url": "https://www.hellenicshippingnews.com/clean-tanker-freight-remains-elevated-on-fragile-foundations/",
+     "title": "Clean Tanker Freight Remains Elevated On Fragile Foundations",
+     "description": "The refined products tanker market is closing 2026 with a firmer undertone, but the apparent strength is uneven and does not necessarily signal a synchronized recovery. The Platts Clean Tanker Global Index stood above $155,000/day in mid-December \u2014 nearly five times its year-ago level in the low-$30",
+     "source": "Hellenicshippingnews",
+     "publishedAt": "",
+     "domain": "hellenicshippingnews.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 22.0,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.5,
+    "escalation": 0.139,
+    "severity": 0.8
+   },
+   "latest": null,
+   "rank": 84,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-94400f00",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/d933d522ed39ad37",
+   "lead_title": "\u2018So Laughable\u2019: Bill Gates Says US Policy Let China Have \u2018Massive Access\u2019 to Nvidia Chips Despite Official\u2026",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/d933d522ed39ad37",
+     "title": "\u2018So Laughable\u2019: Bill Gates Says US Policy Let China Have \u2018Massive Access\u2019 to Nvidia Chips Despite Official\u2026",
+     "description": "Bill Gates called U.S. China chip controls \u201claughable,\u201d citing loopholes, as Congress moves to tighten Nvidia AI chip export restrictions.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T14:47:53Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 20.9,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.421,
+    "escalation": 0.181,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T14:47:53+00:00",
+   "rank": 85,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-8a427d8c",
+   "home": "SC04",
+   "topics": {
+    "SC04": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://www.newser.com/story/402169/commerce-put-off-blacklisting-china-tied-firms-report.html",
+   "lead_title": "Commerce Put Off Blacklisting China-Tied Firms: Report",
+   "lead_source": "Newser",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://www.newser.com/story/402169/commerce-put-off-blacklisting-china-tied-firms-report.html",
+     "title": "Commerce Put Off Blacklisting China-Tied Firms: Report",
+     "description": "The US Commerce Department sat on recommendations to blacklist dozens of companies flagged over export-control concerns for more than a year, even as worries about China's access to advanced chips mounted. An interagency panel urged adding 20 to 30 firms to t\u2026",
+     "source": "Newser",
+     "publishedAt": "2026-12-23T14:40:00Z",
+     "domain": "newser.com",
+     "category": "aggregator",
+     "origin": null
+    },
+    {
+     "topic": "SC04",
+     "url": "https://slashdot.org/firehose.pl?op=view&id=187135284",
+     "title": "Exclusive | Commerce Balked on Blacklisting Dozens of Firms Including Megaspeed - WSJ",
+     "description": "Exclusive | Commerce Balked on Blacklisting Dozens of Firms Including MegaspeedWSJ A Kill Switch for AI Chips Is a Security NightmareWIRED Lutnick must goThe Hill Lawmakers still dubious about Lutnick's testimonyPolitico Stalled rule at secretive export contr\u2026",
+     "source": "Slashdot.org",
+     "publishedAt": "2026-12-23T11:13:16Z",
+     "domain": "slashdot.org",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 19.8,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.419,
+    "escalation": 0.139,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T14:40:00+00:00",
+   "rank": 86,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-175e5120",
+   "home": "SC04",
+   "topics": {
+    "SC04": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/189752fd0189039b",
+   "lead_title": "Chamath Palihapitiya Says Washington\u2019s \u2018Flurry of Bills\u2019 on AI and Chips Risks Trade War With China: Investor\u2026",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC04",
+     "url": "https://biztoc.com/x/189752fd0189039b",
+     "title": "Chamath Palihapitiya Says Washington\u2019s \u2018Flurry of Bills\u2019 on AI and Chips Risks Trade War With China: Investor\u2026",
+     "description": "Investors warn US chip export restrictions could spark a China trade or military conflict, while boosting Huawei and hurting Nvidia.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T08:37:11Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 19.5,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.332,
+    "escalation": 0.181,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T08:37:11+00:00",
+   "rank": 87,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-5f3a6b7a",
+   "home": "SC13",
+   "topics": {
+    "SC13": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/11119394d15147b4",
+   "lead_title": "First new EU pharma rules unpacked for Christmas",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC13",
+     "url": "https://biztoc.com/x/11119394d15147b4",
+     "title": "First new EU pharma rules unpacked for Christmas",
+     "description": "Measures to tackle medicine shortages and incentives to develop new antimicrobials are among the first provisions to apply",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T03:28:21Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 17.6,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.272,
+    "escalation": 0.181,
+    "severity": 0.6
+   },
+   "latest": "2026-12-23T03:28:21+00:00",
+   "rank": 88,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-2a600430",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/d61b8d22852dddfc",
+   "lead_title": "Tariff thaw: electric SUVs spearhead Geely\u2019s foray into Canada amid China\u2019s go-global push",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://biztoc.com/x/d61b8d22852dddfc",
+     "title": "Tariff thaw: electric SUVs spearhead Geely\u2019s foray into Canada amid China\u2019s go-global push",
+     "description": "Geely Auto, China\u2019s second-largest carmaker by sales volume, has taken a significant step towards tapping into the Canadian market with its first shipment of 1,000 intelligent electric vehicles, accelerating its go-global push following a trade agreement betw\u2026",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T07:04:27Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 17.2,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.313,
+    "escalation": 0.181,
+    "severity": 0.5
+   },
+   "latest": "2026-12-23T07:04:27+00:00",
+   "rank": 89,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-730043ee",
+   "home": "SC05",
+   "topics": {
+    "SC05": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/654c3b4f3a985253",
+   "lead_title": "Canada diversifies trade in tariff-free sectors while manufacturers struggle",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC05",
+     "url": "https://biztoc.com/x/654c3b4f3a985253",
+     "title": "Canada diversifies trade in tariff-free sectors while manufacturers struggle",
+     "description": "Integrated supply chains, factories built for U.S. demand, logistics costs and regulations make decoupling from the U.S. tough for value-added goods.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T03:12:57Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 16.6,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.27,
+    "escalation": 0.181,
+    "severity": 0.5
+   },
+   "latest": "2026-12-23T03:12:57+00:00",
+   "rank": 90,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6ece788f",
+   "home": "SC06",
+   "topics": {
+    "SC06": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://biztoc.com/x/13a5961eb2af8f0e",
+   "lead_title": "Why Is Energy Fuels Stock Trading Higher Wednesday?",
+   "lead_source": "Biztoc.com",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC06",
+     "url": "https://biztoc.com/x/13a5961eb2af8f0e",
+     "title": "Why Is Energy Fuels Stock Trading Higher Wednesday?",
+     "description": "gains 5% premarket after a rare earth supply deal in Australia. Get the latest price action and targets.",
+     "source": "Biztoc.com",
+     "publishedAt": "2026-12-23T14:17:08Z",
+     "domain": "biztoc.com",
+     "category": "aggregator",
+     "origin": null
+    }
+   ],
+   "contradictions": [],
+   "score": 16.2,
+   "n_independent": 0,
+   "best_tier_weight": 0.15,
+   "components": {
+    "corroboration": 0.0,
+    "quality": 0.15,
+    "recency": 0.413,
+    "escalation": 0.0,
+    "severity": 0.7
+   },
+   "latest": "2026-12-23T14:17:08+00:00",
+   "rank": 91,
+   "top_rank": null,
+   "related": []
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+  "groups": {
+    "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/": "a",
+    "https://gcaptain.com/woodside-ships-first-lng-cargo-from-12-5-billion-scarborough-project-to-japan/": "b",
+    "https://www.cbc.ca/news/canada/british-columbia/surrey-langley-delta-oil-pipeline-9.7472269": "c",
+    "https://oilprice.com/Latest-Energy-News/World-News/Woodside-Ships-First-LNG-From-125-Billion-Scarborough-Project.html": "b",
+    "https://www.bloomberg.com/news/articles/2026-12-22/european-gas-edges-higher-as-traders-weigh-mideast-developments": "d",
+    "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html": "e",
+    "https://sputniknews.in/20261223/russian-forces-strike-kiev-hydroelectric-power-plant-supplying-ukraines-military-industry-mod-13296265.html": "f",
+    "https://www.pravda.com.ua/eng/news/2026/12/23/8069096/": "f"
+  },
+  "contradictions": [
+    {
+      "group": "f",
+      "claim_type": "outcome",
+      "summary": "Russia's MoD says it struck the Kyiv hydroelectric plant, while Ukraine's foreign minister describes only an attempted strike on the plant's dam.",
+      "sources": [
+        {
+          "source": "Sputnik News India",
+          "url": "https://sputniknews.in/20261223/russian-forces-strike-kiev-hydroelectric-power-plant-supplying-ukraines-military-industry-mod-13296265.html",
+          "says": "Russian forces struck a Kyiv hydroelectric power plant that supplied Ukrainian military industry."
+        },
+        {
+          "source": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0430 \u041f\u0440\u0430\u0432\u0434\u0430",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069096/",
+          "says": "Russia attempted to strike the Kyiv Hydroelectric Power Plant dam in an overnight attack."
+        }
+      ]
+    }
+  ]
+}
