@@ -1,0 +1,481 @@
+{
+  "status": "success",
+  "totalResults": 26,
+  "results": [
+    {
+      "article_id": "01456ebb103fb76d269d3b17da9d8555",
+      "link": "https://www.israelnationalnews.com/news/439519",
+      "title": "Iran denies cyberattacks on France after Macron confrontation",
+      "description": "Iranian President Masoud Pezeshkian denies responsibility for cyberattacks targeting France after Macron demands an immediate end to Tehran's hostile actions.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "emmanuel macron",
+        "iran",
+        "cyberattack",
+        "france",
+        "masoud pezeshkian"
+      ],
+      "creator": [
+        "elad benari"
+      ],
+      "language": "english",
+      "country": [
+        "israel"
+      ],
+      "category": [
+        "politics",
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 02:55:15",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 03:01:48",
+      "image_url": "https://www.israelnationalnews.com/files/pictures/0/1212829.jpg",
+      "video_url": null,
+      "source_id": "israelnationalnews",
+      "source_name": "Israelnationalnews",
+      "source_priority": 10196,
+      "source_url": "https://www.israelnationalnews.com",
+      "source_icon": "https://i.newsdata.io/israelnationalnews.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 4.36,
+        "neutral": 94.71,
+        "positive": 0.93
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "government"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "a86fd2659ee5b8962a94a442667c5f52",
+      "link": "https://www.cp24.com/news/canada/2026/12/24/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/",
+      "title": "Here\u2019s what Canada\u2019s big banks say after reports of banks running low on cash",
+      "description": "The Bank of Canada says demand for bank notes from financial institutions is \u201cover and above regular holiday demand\u201d \u2014 and some Canadians say they\u2019re having trouble withdrawing cash ahead of Christmas.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "apple-news"
+      ],
+      "creator": [
+        "kamil karamali"
+      ],
+      "language": "english",
+      "country": [
+        "canada"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 00:49:03",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 01:06:23",
+      "image_url": "https://www.cp24.com/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&smart=true&width=1400&height=877",
+      "video_url": null,
+      "source_id": "cp24",
+      "source_name": "Cp24",
+      "source_priority": 109908,
+      "source_url": "https://www.cp24.com",
+      "source_icon": "https://i.newsdata.io/cp24.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 9.04,
+        "neutral": 81.19,
+        "positive": 9.77
+      },
+      "ai_tag": [
+        "banking and finance"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "add636cd93b4772f915c452e63a3a76e",
+      "link": "https://www.mdpi.com/1999-5903/19/1/14",
+      "title": "Future Internet, Vol. 19, Pages 14: Machine-Learning Intrusion Detection in IoMT: A Systematic Mapping of SDN Integration",
+      "description": "Software-defined networking (SDN) can turn intrusion detection into a network action, making it attractive for the Internet of Medical Things (IoMT), yet how often IoMT detection studies evaluate a detector inside an SDN control loop is unknown. This systematic mapping study (PRISMA 2020), registered retrospectively on the Open Science Framework, searched IEEE Xplore, Scopus and PubMed on 11 June 2026. Main database searches contributed 274 studies from 2035 screened records, other methods contributed eight and an alternative-vocabulary search contributed one: 283 studies (2020\u20132026), mapped against five research questions. Deep models appear in 194 (68.6%) and federated training in 36 (12.7%); CICIoMT2024 or WUSTL-EHMS-2020 supports 206 (72.8%), and none of the five most used medical datasets is distributed as SDN controller data. Six studies (2.1%) have an SDN controller in the evaluated system and four close the loop with a network action; only one does so on confirmed medical-device traffic, replayed from consumer monitoring devices in simulation, with features from mirrored packets. No detector meeting the four SDN-native conditions (C1\u2013C4) was identified among the retrieved eligible studies; one detector remains undetermined. No network action is reported in 266 studies, and nine run on edge hardware, none with an SDN controller.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "software-defined networking",
+        "internet of medical things",
+        "machine learning",
+        "deep learning",
+        "network traffic analysis",
+        "systematic mapping study",
+        "edge computing",
+        "intrusion detection"
+      ],
+      "creator": [
+        "raul rivera-rodriguez",
+        "jose e. lozano-rizk",
+        "joan d. gonzalez-franco"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-25 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 13:03:29",
+      "image_url": "https://mdpi-res.com/img/journals/futureinternet-logo-social.png?b610a2d0ecd6f882",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 1.43,
+        "neutral": 20.02,
+        "positive": 78.55
+      },
+      "ai_tag": [
+        "technology",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "dda2095c23c2e3e71d8b023ed7718595",
+      "link": "https://www.ctvnews.ca/business/article/are-banks-running-out-of-cash-bank-of-canada-says-cash-withdrawals-over-and-above-regular-holiday-demand/",
+      "title": "Are banks running out of cash? Bank of Canada says cash withdrawals \u2018over and above regular holiday demand\u2019",
+      "description": "The Bank of Canada says demand for bank notes from financial institutions is \u201cover and above regular holiday demand\u201d \u2014 and some Canadians say they\u2019re having trouble withdrawing cash ahead of Christmas.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "apple-news"
+      ],
+      "creator": [
+        "kamil karamali"
+      ],
+      "language": "english",
+      "country": [
+        "canada"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-24 23:46:31",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 00:00:50",
+      "image_url": "https://www.ctvnews.ca/resizer/v2/BU3U2WWRPYUZEDPGPPPJJLGXPU.jpg?auth=37b1c57a433751bde72f5065fbccacfa3899ec88cbee45297e7a47c11ff7f2ac&smart=true&width=1400&height=877",
+      "video_url": null,
+      "source_id": "ctvnews",
+      "source_name": "Ctv News",
+      "source_priority": 5458,
+      "source_url": "https://regina.ctvnews.ca",
+      "source_icon": "https://i.newsdata.io/ctvnews.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 9.47,
+        "neutral": 86.39,
+        "positive": 4.14
+      },
+      "ai_tag": [
+        "banking and finance"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "6104664375125005d3f8358cd57b74dc",
+      "link": "https://www.tekedia.com/ai-powered-cyberattacks-set-to-become-more-destructive-in-2027-experts-warn/",
+      "title": "AI-Powered Cyberattacks Set to Become More Destructive in 2027, Experts Warn",
+      "description": "Artificial intelligence is accelerating the frequency, speed and scale of cyberattacks, exposing weaknesses across corporate networks, financial institutions and critical infrastructure. Cybersecurity experts cited by CNBC warn that the threat could become more damaging in 2027 as malicious actors gain access to cheaper AI models and increasingly sophisticated automation tools. The surge in cybercrime during [\u2026] The post AI-Powered Cyberattacks Set to Become More Destructive in 2027, Experts Warn appeared first on Tekedia.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "latest insights | news"
+      ],
+      "creator": [
+        "samuel nwite"
+      ],
+      "language": "english",
+      "country": [
+        "nigeria"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-24 20:17:28",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-24 20:38:42",
+      "image_url": "https://www.tekedia.com/wp-content/uploads/2024/06/lock-cybersecurity.jpg",
+      "video_url": null,
+      "source_id": "tekedia",
+      "source_name": "Tekedia",
+      "source_priority": 237107,
+      "source_url": "https://www.tekedia.com",
+      "source_icon": "https://i.newsdata.io/tekedia.jpg",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.42,
+        "neutral": 1.87,
+        "positive": 0.71
+      },
+      "ai_tag": [
+        "artificial intelligence",
+        "cybercrime and cybersecurity"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "37081b2bffc9a62a9256b29ca8a2afa4",
+      "link": "https://digg.com/world-business/ta63g0zr",
+      "title": "Bank of Canada says cash demand surge has left some branches short",
+      "description": "Banks are reassuring customers as emergency-cash advice and insurance confusion fuel demand for small bills at some Canadian branches.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "digg"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-24 19:34:48",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-24 20:00:39",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "digg",
+      "source_name": "Digg",
+      "source_priority": 2555,
+      "source_url": "https://digg.com",
+      "source_icon": "https://i.newsdata.io/digg.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.41,
+        "neutral": 91.23,
+        "positive": 6.36
+      },
+      "ai_tag": [
+        "insurance",
+        "banking and finance"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "62e3b373cbe315797a733b344659094d",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "description": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "ana faguy"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-24 19:16:27",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-24 19:31:22",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+      "video_url": null,
+      "source_id": "bbc",
+      "source_name": "The Bbc",
+      "source_priority": 1781,
+      "source_url": "http://www.bbc.com",
+      "source_icon": "https://i.newsdata.io/bbc.jpg",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 9.02,
+        "neutral": 89.66,
+        "positive": 1.32
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "banking and finance"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "dd0c72574c13a826ba43cc76a8972559",
+      "link": "https://www.bundle.app/en/breaking-news/demand-for-cash-jumps-in-canada-after-cyber-attack-warning-263768FB-FF0F-50D0-A36C-BD7E54C67D3B",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "description": "Demand for cash jumps in Canada after cyber-attack warning Bbc News . 8 Saat \u00d6nce Demand for cash jumps in Canada after cyber-attack warning Bbc News . 8 Saat \u00d6",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "bbc news"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-24 19:16:27",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 04:17:29",
+      "image_url": "https://static.bundle.app/news/e55596ed-f973-564f-a568-d6ff009a2735.jpg",
+      "video_url": null,
+      "source_id": "bundle_app",
+      "source_name": "Bundle",
+      "source_priority": 1204723,
+      "source_url": "https://www.bundle.app/tr",
+      "source_icon": "https://i.newsdata.io/bundle_app.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.4,
+        "neutral": 92.27,
+        "positive": 5.33
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "ac8b3fbaf14642bff09c118487e14edb",
+      "link": "https://www.itsecuritynews.info/it-security-news-roundup-2026-12-24-ivanti-itsm-shutdown-artex-ai-attack-shinyhunters-charges/",
+      "title": "IT Security News Roundup: 2026-12-24 \u2013 Ivanti ITSM Shutdown, ARTEX AI Attack, ShinyHunters Charges",
+      "description": "This period was dominated by AI-assisted attacks. Ivanti took its cloud ITSM platform offline after an AI-driven intrusion exposed a credentials database\u2026",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "crowdstrike",
+        "ai-driven attacks",
+        "demon cookies",
+        "breachforums",
+        "ai synthesis",
+        "ivanti",
+        "papercut",
+        "2026-12-24",
+        "shinyhunters",
+        "daily roundup",
+        "artex"
+      ],
+      "creator": [
+        "it security news bot"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-24 17:06:09",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-24 17:19:06",
+      "image_url": "https://www.itsecuritynews.info/wp-content/uploads/2023/12/itsecuritynews-512x512-1.webp",
+      "video_url": null,
+      "source_id": "itsecuritynews_info",
+      "source_name": "It Security News",
+      "source_priority": 99999999,
+      "source_url": "https://www.itsecuritynews.info",
+      "source_icon": "https://i.newsdata.io/itsecuritynews_info.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 10.56,
+        "neutral": 87.01,
+        "positive": 2.43
+      },
+      "ai_tag": [
+        "artificial intelligence",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "a895608c8e03eedb39cd1e89743e6204",
+      "link": "https://express-press-release.net/news/2026/12/24/1794803",
+      "title": "IoT Device Management Market Forecast and Industry Outlook Through 2033",
+      "description": "The rapid expansion of connected devices is transforming how businesses monitor, control, and maintain their digital infrastructure. From smart manufacturing facilities and healthcare equipment to [read full press release...]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "internet & online"
+      ],
+      "creator": [
+        "researchinsights"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-24 15:46:56",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-24 15:48:54",
+      "image_url": "http://express-press-release.net/news/wp-content/uploads/2015/11/epr-network-big-logo.jpg",
+      "video_url": null,
+      "source_id": "express_press_release_net",
+      "source_name": "Express-press-release",
+      "source_priority": 99999999,
+      "source_url": "https://express-press-release.net",
+      "source_icon": "https://i.newsdata.io/express_press_release_net.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.74,
+        "neutral": 3.46,
+        "positive": 95.8
+      },
+      "ai_tag": [
+        "technology",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798127216756307166"
+}
