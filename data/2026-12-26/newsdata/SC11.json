@@ -1,0 +1,495 @@
+{
+  "status": "success",
+  "totalResults": 25,
+  "results": [
+    {
+      "article_id": "a1895907196f11ec60140339d05beadc",
+      "link": "http://www.bernama.com/en/news.php?id=2652001",
+      "title": "World : Top News Headlines In Indonesia, Philippines & Thailand : Dec 26, 2026",
+      "description": null,
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "asean",
+        "headlines",
+        "news",
+        "news malaysia"
+      ],
+      "creator": null,
+      "language": "english",
+      "country": [
+        "malaysia"
+      ],
+      "category": [
+        "politics",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-26 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 02:04:27",
+      "image_url": "https://www.bernama.com/storage/photos/cbd7310027cfa338d1da59efbf0278d96aff9ff24f715-medium",
+      "video_url": null,
+      "source_id": "bernama",
+      "source_name": "Bernama",
+      "source_priority": 39871,
+      "source_url": "https://bernama.com",
+      "source_icon": "https://i.newsdata.io/bernama.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.72,
+        "neutral": 95.62,
+        "positive": 2.66
+      },
+      "ai_tag": [
+        "government",
+        "politics"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "79b5314dc9c33a0a7c6c1a3ad8b76599",
+      "link": "https://www.mdpi.com/2079-9292/16/1/115",
+      "title": "Electronics, Vol. 16, Pages 115: Attack-Specific Generalization in Network Intrusion Detection: A Multi-Dataset Analysis of Distribution Shift and Feature Reliance",
+      "description": "A network intrusion detection system (NIDS) may obtain a high score on a benchmark dataset and still fail to detect certain attacks. In this work, we examine how the detection of individual attacks is affected by the division of network traffic into training and testing sets and by the features used for classification. We compare the distributions of individual features between the training and testing sets. We use CICIDS2017 and TON_IoT and compare Random Forest (RF), XGBoost, and a multilayer perceptron (MLP). Across repeated experiments, the mean macro F1 of each classifier was lower when the records were divided by class and source-row order (CICIDS2017) or by class and timestamp (TON_IoT) than when they were divided randomly. We also evaluate the classifiers on later capture days and using common timestamp boundaries. At the TON_IoT 90:10 global cutoff, accuracy was below 25% for all three classifiers, although 98.8% of the test records belonged to classes available during training. In the held-out record experiment, removing the source and destination ports increased RF macro F1 from 0.8324 to 0.9161, but the F1-scores of six of the eight tested classes decreased. The same removal reduced macro F1 for XGBoost and MLP. The results show the need to verify the ordering of records, examine class support and individual F1-scores, and evaluate feature removal separately for each classifier.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "attack-specific generalization",
+        "feature stability",
+        "distribution shift",
+        "network intrusion detection",
+        "machine learning"
+      ],
+      "creator": [
+        "malik al-essa",
+        "hadeel alazzam",
+        "hebah alquran",
+        "orieb abualghanam"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-26 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 08:03:38",
+      "image_url": "https://mdpi-res.com/img/journals/electronics-logo-social.png?627c4593cae3bd63",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.44,
+        "neutral": 96.77,
+        "positive": 1.79
+      },
+      "ai_tag": [
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "22cc534848b0670832ce34329e3eafb1",
+      "link": "https://newsonjapan.com/article/151851.php",
+      "title": "Japan Unveils 151.7 Trillion Yen Budget Friday as Stocks Retreat",
+      "description": "The Nikkei Stock Average fell 370.35 points, or 0.61%, to close at 60,245.04 at 3:30 p.m. on Friday, December 25, as Japan approved its largest-ever national budget, Tokyo inflation accelerated, and major companies reported record winter bonuses. Prime Minister Sanae Takaichi's Cabinet approved a record 151.66 trillion yen budget for fiscal 2027, representing an increase of approximately 24% from the initial budget for the current fiscal year. The spending package reflects the government's expansionary fiscal policy, with substantial allocations for economic growth, industrial investment, national security and measures to ease the financial burden on households. Tax revenue is projected to reach a record 99.76 trillion yen, supported by rising corporate earnings, higher wages and inflation. New government bond issuance is projected at 39.51 trillion yen, accounting for 26.1% of the budget. However, spending on government debt servicing is expected to reach a record 34.67 trillion yen as rising interest rates increase the cost of financing Japan's enormous public debt. The Cabinet also approved a second supplementary budget for fiscal 2026 worth approximately 14.1 trillion yen, bringing the combined value of the two spending packages to more than 165 trillion yen. The government formally adopted its new economic growth strategy, targeting approximately 160 trillion yen in combined public and private investment over five years through March 2032. Investment will focus on 17 strategic fields, including artificial intelligence, semiconductors and industries considered critical to Japan's economic security. The government's wider industrial strategy envisages more than 370 trillion yen in investment through fiscal 2040. Consumer price figures released Friday showed that core inflation in Tokyo accelerated to 3.1% in December from 2.8% in November, marking the fastest increase in 18 months. Energy prices surged 12.9% from a year earlier, reflecting elevated international energy costs and changes to government subsidies. Restaurant prices increased 4.5%, transportation costs rose 4.9%, and hotel accommodation charges climbed 4.1%. Inflation excluding both fresh food and energy reached 2.6%, up from 2.5% in November, indicating that price increases are spreading beyond fuel and electricity. The figures are expected to factor into the Bank of Japan's next monetary policy meeting on January 21 and 22. The central bank raised its benchmark interest rate from 1.25% to 1.5% on December 18, bringing borrowing costs to their highest level in around 31 years. The yen traded at approximately 161.97 against the U.S. dollar and 173.26 against the euro in late afternoon. The benchmark 10-year Japanese government bond yield declined by 0.015 percentage points to 2.715%. On the employment front, Japan's unemployment rate increased to 2.5% in November from 2.4% in October. The ratio of job openings to applicants improved slightly to 1.20, meaning there were 120 available positions for every 100 job seekers. Preliminary government data showed that the average monthly salary of full-time workers reached a record 348,500 yen in 2026, an increase of 2.3% from the previous year. Employees with three to four years of service recorded the strongest wage growth at 4.7%, reflecting efforts by companies to attract and retain younger workers. The Japan Business Federation, known as Keidanren, announced that winter bonuses at major companies averaged a record 1,049,991 yen, up 4.49% from a year earlier and marking the fifth consecutive annual increase. The survey covered 170 major companies employing approximately 946,000 workers. Manufacturing companies paid an average of around 1.08 million yen, while bonuses in nonmanufacturing industries increased 10.75% to approximately 993,000 yen. Construction companies recorded particularly strong results, with average winter bonuses exceeding 2.15 million yen among the surveyed firms in the sector. Combined summer and winter bonuses at major companies exceeded 2 million yen for the first time. Meanwhile, nationwide department store sales declined 1.0% in November to 508.5 billion yen, marking the first year-on-year decrease in 11 months. Tax-free sales to overseas visitors plunged 17.8% to 41.8 billion yen, while the number of overseas shoppers fell 15.3%. The decline followed the introduction in November of a new tax refund system requiring foreign tourists to pay consumption tax when purchasing goods and receive refunds after customs clearance upon departure. Domestic department store sales increased 0.9%, supported by demand for luxury watches, jewelry and other high-end products. Households are set to receive some relief from rising living costs in the new year. Japan's 10 major electricity suppliers announced that charges for electricity used in January would decline by between 713 yen and 910 yen for standard households, reflecting increased government subsidies. The four major city gas suppliers also announced reductions of between 179 yen and 236 yen. The government plans to continue electricity and gas subsidies through March 2027. A temporary reduction in the consumption tax rate on eligible food and beverage products from 8% to 1% is scheduled to take effect on April 1, 2027, and remain in place for two years. The Ministry of Agriculture, Forestry and Fisheries announced that the average retail price of five kilograms of rice fell by seven yen to 2,727 yen during the week ending December 20. Branded rice averaged 2,783 yen, while blended rice and private-label products averaged 2,476 yen. Japan's agricultural output reached a record 12.39 trillion yen in 2025, rising 14.9% from the previous year. Higher rice and egg prices contributed significantly to the increase. The value of rice production surged 57.7% to approximately 4.02 trillion yen, while egg production increased in value by 36.3%. Tea production rose 88.2% in value to 83.2 billion yen, supported by strong demand for matcha and other Japanese teas. In the housing sector, new residential construction starts increased 4.9% in November from a year earlier, following a 10.0% decline in October. In the automotive industry, Honda is considering acquiring a stake of several percent in Nissan as the struggling automaker seeks financial support and closer cooperation with its domestic rivals. Nissan has also been exploring cooperation with Toyota in engine development and hybrid technology as Japanese manufacturers face growing competition from Chinese electric vehicle producers and rising investment costs associated with software development. Economy, Trade and Industry Minister Ryosei Akazawa welcomed Friday's developments, indicating that stronger cooperation among Japanese automakers could help the industry respond to changes in the global automotive market. No definitive capital agreement has been announced. In the technology sector, the government announced plans to provide up to 22 billion yen in research and development support to Tokyo-based artificial intelligence startup Sakana AI over two years. The project aims to develop more efficient and less expensive AI models, with potential applications in robotics, manufacturing and industrial automation. The government also announced plans to launch a carbon emissions trading market in December 2027. Approximately 262 major companies are expected to fall under mandatory participation requirements, including electricity generators and steelmakers. The participating companies account for around 60% of Japan's carbon dioxide emissions. In the logistics sector, Japan Post and Sakai Moving Service announced a business partnership under which the companies will share transportation networks, vehicles and facilities. A new delivery service targeting students and people moving into single-person households is expected to begin trials in spring 2027. In the banking sector, Japan Post Bank disclosed a cyberattack targeting its online international remittance service, potentially exposing information belonging to approximately 45,000 customers who sent money through the service. The bank temporarily suspended the service and said no unauthorized transfers had been identified at the time of the announcement. On the Tokyo Stock Exchange, concerns over tighter U.S. restrictions on exports of advanced semiconductors and chipmaking equipment to China weighed on technology shares. Advantest, Tokyo Electron, Kioxia and SoftBank Group declined, while Nintendo, Fast Retailing, NTT, Nippon Steel and Japan Tobacco advanced. The broader Topix index fell 14.37 points, or 0.37%, to 3,910.96. Among stocks listed on the Prime Market, 705 advanced, 773 declined and 65 remained unchanged. Trading value fell to an estimated 4.33 trillion yen, the lowest level of 2026, as many overseas investors were absent for the Christmas holiday. Japanese financial markets are approaching the end of the year against a backdrop of record government spending, rising wages, persistent inflation, higher borrowing costs and a weak yen. The ability of wage growth to outpace rising living costs remains a central challenge for Japan's economy heading into 2027. (News On Japan)",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "japan tokyo osaka kyoto tokyo business"
+      ],
+      "creator": null,
+      "language": "english",
+      "country": [
+        "japan"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 23:17:37",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 23:38:29",
+      "image_url": "https://i2.ytimg.com/vi/GGjnBKLDLkw/maxresdefault.jpg",
+      "video_url": null,
+      "source_id": "newsonjapan",
+      "source_name": "News On Japan",
+      "source_priority": 259827,
+      "source_url": "https://newsonjapan.com",
+      "source_icon": null,
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 44.69,
+        "neutral": 54.32,
+        "positive": 0.99
+      },
+      "ai_tag": [
+        "financial markets"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "95e575d61f63e3d269b24b4e69da6708",
+      "link": "https://www.channelnews.com.au/electrolux-australia-hit-by-cyberattack-five-appliance-websites-compromised-as-earlier-ransomware-claims-emerge/",
+      "title": "Electrolux Australia Hit By Cyberattack, Five Appliance Websites Compromised As Earlier Ransomware Claims Emerge",
+      "description": "Swedish appliance giant Electrolux has been forced to suspend online payments across five of its Australian websites after cybersecurity investigators discovered malicious software designed to steal customers\u2019 credit card details had potentially been operating for nearly four weeks. The attack on the Australian operation, which generates more than $830 million in annual sales, comes just [\u2026]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "beefeater",
+        "latest news",
+        "electrolux",
+        "electrolux hacked",
+        "westinghouse",
+        "vintec",
+        "aeg"
+      ],
+      "creator": [
+        "david richards"
+      ],
+      "language": "english",
+      "country": [
+        "australia"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 21:58:01",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 22:11:38",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "channelnews",
+      "source_name": "Channel News",
+      "source_priority": 574390,
+      "source_url": "https://www.channelnews.com.au",
+      "source_icon": "https://i.newsdata.io/channelnews.jpg",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.49,
+        "neutral": 1.83,
+        "positive": 0.68
+      },
+      "ai_tag": [
+        "telecom",
+        "e-commerce"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "416ab71b8ca59d4c5e8daa9daa923f64",
+      "link": "https://www.business-standard.com/technology/tech-news/criminal-mastermind-or-maths-whizz-how-ai-confounded-us-all-in-2026-126122600011_1.html",
+      "title": "Criminal mastermind or maths whizz? How AI confounded us all in 2026",
+      "description": "From autonomous AI agents and cybersecurity risks to indigenous foundation models, 2026 marked a major turning point in the global and Indian AI landscape",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "technology",
+        "tech news"
+      ],
+      "creator": [
+        "aashish aryan"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 19:07:02",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 19:32:25",
+      "image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/26/full/1798225473-5011.jpg",
+      "video_url": null,
+      "source_id": "business-standard",
+      "source_name": "Business Standard",
+      "source_priority": 9158,
+      "source_url": "https://www.business-standard.com",
+      "source_icon": "https://i.newsdata.io/business-standard.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 86.57,
+        "neutral": 11.15,
+        "positive": 2.28
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "91ef34fcaeffd0929c9d65a519485ece",
+      "link": "https://moderndiplomacy.eu/2026/12/25/five-books-to-understand-cyberwarfare-the-new-battlefield/",
+      "title": "Five Books to Understand Cyberwarfare: The New Battlefield",
+      "description": "When does a hack become an act of war? On 14 December the British government named the culprit in a cyberattack on the country\u2019s energy sector six months earlier. A unit of Russia\u2019s Federal Security Service was \u201calmost certainly\u201d responsible, it said. The lights had stayed on. London answered with sanctions. Two months before that, [\u2026] The post Five Books to Understand Cyberwarfare: The New Battlefield appeared first on Modern Diplomacy.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "books",
+        "cybersecurity",
+        "cyber warfare",
+        "hybrid warfare"
+      ],
+      "creator": [
+        "md signal editorial"
+      ],
+      "language": "english",
+      "country": [
+        "iran",
+        "united states of america",
+        "brazil",
+        "israel",
+        "russia",
+        "china",
+        "italy"
+      ],
+      "category": [
+        "politics",
+        "world"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 18:27:05",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 20:34:24",
+      "image_url": "https://moderndiplomacy.eu/wp-content/uploads/2024/09/data-cybersecurity.jpg",
+      "video_url": null,
+      "source_id": "moderndiplomacy",
+      "source_name": "Modern Diplomacy",
+      "source_priority": 43975,
+      "source_url": "https://moderndiplomacy.eu",
+      "source_icon": "https://i.newsdata.io/moderndiplomacy.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 5.34,
+        "neutral": 93.18,
+        "positive": 1.48
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "b69d607c4b5e97c021e78e731465ae69",
+      "link": "https://www.bundle.app/en/technology/canadian-banks-face-a-cash-shortage-after-cyberattack-warning-AD1985D8-39FB-5DF8-A05F-C1C0ACD0F8FC",
+      "title": "Canadian banks face a cash shortage after cyberattack warning",
+      "description": "Canadian banks face a cash shortage after cyberattack warning The Next Web . 14 Saat \u00d6nce Canadian banks face a cash shortage after cyberattack warning The Next",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "the next web"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "business",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 13:09:44",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 03:47:40",
+      "image_url": "https://static.bundle.app/news/11983edc-ca78-5f04-b779-e98d9d144f76.jpg",
+      "video_url": null,
+      "source_id": "bundle_app",
+      "source_name": "Bundle",
+      "source_priority": 1204723,
+      "source_url": "https://www.bundle.app/tr",
+      "source_icon": "https://i.newsdata.io/bundle_app.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 96.54,
+        "neutral": 2.85,
+        "positive": 0.61
+      },
+      "ai_tag": [
+        "banking and finance",
+        "cybercrime and cybersecurity"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "2b3f297e8387a064aeea4327bc741357",
+      "link": "https://thenextweb.com/news/canadian-banks-cash-shortage-cyberattack-warning",
+      "title": "Canadians stock up on cash over cyberattack risk, and some branches run out",
+      "description": "Canadians are withdrawing more cash than usual after the government told them to prepare for cyberattacks, and some bank branches have run short. The Bank of Canada says it is meeting the extra demand. \u201cWhile we are seeing an increase in demand for bank notes from financial institutions over and above regular holiday demand, the [\u2026] This story continues at The Next Web",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "government and policy",
+        "fintech and ecommerce",
+        "security",
+        "finance",
+        "canada"
+      ],
+      "creator": [
+        "ana maria constantin"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "top",
+        "business",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 13:09:44",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 13:34:38",
+      "image_url": "https://media.thenextweb.com/2026/12/atm-sign-lit-at-night-dark-street.avif",
+      "video_url": null,
+      "source_id": "thenextweb",
+      "source_name": "Tnw",
+      "source_priority": 55704,
+      "source_url": "https://thenextweb.com/uk",
+      "source_icon": "https://i.newsdata.io/thenextweb.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 83.8,
+        "neutral": 15.23,
+        "positive": 0.97
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "banking and finance"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "be1339e3faebab4f04375a810e56c4eb",
+      "link": "https://newsghana.com.gh/canada-cash-shortage-small-notes/",
+      "title": "Canadian cash machines run short of small notes",
+      "description": "Some Canadian bank branches and cash machines have run short of small banknotes after the federal government advised households to keep a \u201cmodest\u201d amount of cash at home in case\u2026",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "cash withdrawals",
+        "developed economies",
+        "bank of canada",
+        "canada",
+        "cyberattack"
+      ],
+      "creator": [
+        "newsghana"
+      ],
+      "language": "english",
+      "country": [
+        "ghana"
+      ],
+      "category": [
+        "world"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 13:05:37",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 13:08:19",
+      "image_url": "https://newsghana.com.gh/wp-content/uploads/2026/12/canada-exempts-four-student-groups-from-the-2027-attestation-letter-no.webp",
+      "video_url": null,
+      "source_id": "newsghana",
+      "source_name": "News Ghana",
+      "source_priority": 177556,
+      "source_url": "https://newsghana.com.gh",
+      "source_icon": "https://i.newsdata.io/newsghana.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 7.83,
+        "neutral": 91.32,
+        "positive": 0.85
+      },
+      "ai_tag": [
+        "banking and finance"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "9565ad19491373b6b9b50472e9e3c36d",
+      "link": "https://www.citizen.co.za/lifestyle/technology/sa-ramps-up-cybersecurity-defences-ai-threats-cyberattacks-surge/",
+      "title": "SA ramps up cybersecurity defences as AI threats and cyberattacks surge",
+      "description": "It comes amid growing concerns over cybercrime following major security breaches affecting businesses and state institutions.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "hackers",
+        "cybersecurity",
+        "tech and science",
+        "government",
+        "hacking",
+        "cyberattack"
+      ],
+      "creator": [
+        "faizel patel"
+      ],
+      "language": "english",
+      "country": [
+        "south africa"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 10:36:54",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 11:03:19",
+      "image_url": "https://media.citizen.co.za/wp-content/uploads/2026/12/William-Baloyi-2.jpg",
+      "video_url": null,
+      "source_id": "citizen",
+      "source_name": "The Citizen",
+      "source_priority": 25825,
+      "source_url": "https://www.citizen.co.za",
+      "source_icon": "https://i.newsdata.io/citizen.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 44.58,
+        "neutral": 39.65,
+        "positive": 15.77
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798195014532816980"
+}

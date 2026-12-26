@@ -1,0 +1,483 @@
+{
+  "status": "success",
+  "totalResults": 63,
+  "results": [
+    {
+      "article_id": "9088c6959e4cc53e2a79b052bc7db582",
+      "link": "https://www.cbr.com/underrated-ps2-games-list/",
+      "title": "10 Lesser-Known PS2 Games That Deserve a Second Look",
+      "description": "PS2 games like Shadow Hearts are 10/10 masterpieces but never get the credit they deserve.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "playstation 2",
+        "games"
+      ],
+      "creator": [
+        "mandi odoerfer"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "entertainment",
+        "sports"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-26 01:00:12",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 01:01:58",
+      "image_url": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/11/shadow-hearts-on-the-ps2.jpg",
+      "video_url": null,
+      "source_id": "cbr",
+      "source_name": "Cbr",
+      "source_priority": 13013,
+      "source_url": "https://www.cbr.com",
+      "source_icon": "https://i.newsdata.io/cbr.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 92.51,
+        "neutral": 5.96,
+        "positive": 1.53
+      },
+      "ai_tag": [
+        "entertainment",
+        "gaming"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "79b5314dc9c33a0a7c6c1a3ad8b76599",
+      "link": "https://www.mdpi.com/2079-9292/16/1/115",
+      "title": "Electronics, Vol. 16, Pages 115: Attack-Specific Generalization in Network Intrusion Detection: A Multi-Dataset Analysis of Distribution Shift and Feature Reliance",
+      "description": "A network intrusion detection system (NIDS) may obtain a high score on a benchmark dataset and still fail to detect certain attacks. In this work, we examine how the detection of individual attacks is affected by the division of network traffic into training and testing sets and by the features used for classification. We compare the distributions of individual features between the training and testing sets. We use CICIDS2017 and TON_IoT and compare Random Forest (RF), XGBoost, and a multilayer perceptron (MLP). Across repeated experiments, the mean macro F1 of each classifier was lower when the records were divided by class and source-row order (CICIDS2017) or by class and timestamp (TON_IoT) than when they were divided randomly. We also evaluate the classifiers on later capture days and using common timestamp boundaries. At the TON_IoT 90:10 global cutoff, accuracy was below 25% for all three classifiers, although 98.8% of the test records belonged to classes available during training. In the held-out record experiment, removing the source and destination ports increased RF macro F1 from 0.8324 to 0.9161, but the F1-scores of six of the eight tested classes decreased. The same removal reduced macro F1 for XGBoost and MLP. The results show the need to verify the ordering of records, examine class support and individual F1-scores, and evaluate feature removal separately for each classifier.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "attack-specific generalization",
+        "feature stability",
+        "distribution shift",
+        "network intrusion detection",
+        "machine learning"
+      ],
+      "creator": [
+        "malik al-essa",
+        "hadeel alazzam",
+        "hebah alquran",
+        "orieb abualghanam"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-26 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 08:03:38",
+      "image_url": "https://mdpi-res.com/img/journals/electronics-logo-social.png?627c4593cae3bd63",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.44,
+        "neutral": 96.77,
+        "positive": 1.79
+      },
+      "ai_tag": [
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "897e06874e2add2f66232500728624fd",
+      "link": "https://thethaiger.com/news/phuket/thailand-2004-tsunami-22nd-anniversary-andaman-warning-buoy",
+      "title": "Thailand to honour 2004 tsunami victims on 22nd anniversary",
+      "description": "Patong Municipality will hold a tsunami memorial at Loma Public Park on the beachfront on Saturday, December 26, marking 22 years since the 2004 tsunami reached Thailand\u2019s Andaman coast without warning and killed more than 5,000 people. Residents and visitors are invited to the service from 8am to noon, while communities in Phang Nga and \u2026 The story Thailand to honour 2004 tsunami victims on 22nd anniversary as seen on Thaiger News.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "phuket news"
+      ],
+      "creator": [
+        "ryan turner"
+      ],
+      "language": "english",
+      "country": [
+        "thailand"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 23:40:27",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 00:03:43",
+      "image_url": "https://thethaiger.com/wp-content/uploads/2026/12/2004-tsunami-2.jpg",
+      "video_url": null,
+      "source_id": "thethaiger",
+      "source_name": "Thaiger",
+      "source_priority": 30903,
+      "source_url": "https://thethaiger.com",
+      "source_icon": "https://i.newsdata.io/thethaiger.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.65,
+        "neutral": 7.62,
+        "positive": 91.73
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "652c665480b744da6959a9119946ea04",
+      "link": "https://www.galvnews.com/news/one-final-look-at-the-year-that-was-2026/article_33746af8-010a-4aa2-bc34-4cbcb5e1f055.html",
+      "title": "One final look at the year that was 2026",
+      "description": null,
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "galveston county",
+        "texas",
+        "galveston"
+      ],
+      "creator": [
+        "staff reports"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "sports",
+        "crime"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 23:30:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-26 00:12:09",
+      "image_url": "https://bloximages.newyork1.vip.townnews.com/galvnews.com/content/tncms/assets/v3/editorial/b/c5/bc5a27f1-f547-59d4-a144-f9a4a4c288d9/69a787ab71ff9.image.jpg?crop=1800%2C946%2C0%2C102&resize=1200%2C631&order=crop%2Cresize",
+      "video_url": null,
+      "source_id": "galvnews",
+      "source_name": "The Daily News",
+      "source_priority": 828491,
+      "source_url": "https://www.galvnews.com",
+      "source_icon": "https://i.newsdata.io/galvnews.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 10.07,
+        "neutral": 85.6,
+        "positive": 4.33
+      },
+      "ai_tag": [
+        "accidents",
+        "motorsports"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "5fca57eb5cbbb2e33a3dacf9beb88809",
+      "link": "https://www.newcastleherald.com.au/story/9414125/newcastle-christmas-day-floods-prompt-checks-on-properties/?src=rss",
+      "title": "Clean-up begins after Christmas flash floods swamp Newcastle homes",
+      "description": "NSW SES is urging holidaymakers, campers and coastal communities to remain vigilant",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "news",
+        "weather-and-environment",
+        "daily-newsletter-list"
+      ],
+      "creator": [
+        "dylan nicholson"
+      ],
+      "language": "english",
+      "country": [
+        "australia"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 23:30:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 23:39:46",
+      "image_url": "https://www.newcastleherald.com.au/images/transform/v1/crop/frm/255383944/17e88adc-1ecc-4033-8c29-e082559575ef.jpg/r4_312_5995_3687_w600_h338_fmax.jpg",
+      "video_url": null,
+      "source_id": "newcastleherald",
+      "source_name": "Newcastle Herald",
+      "source_priority": 398569,
+      "source_url": "https://www.newcastleherald.com.au",
+      "source_icon": "https://i.newsdata.io/newcastleherald.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.45,
+        "neutral": 92.91,
+        "positive": 4.64
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "418b7c018e1563a5b096efc2f64c4951",
+      "link": "https://cedarnews.net/newstasks/1343043/coastal-flood-warning-issued-for-northern-coastal-humboldt-california-2/",
+      "title": "Coastal flood warning issued for Northern Coastal Humboldt, California",
+      "description": "\u0646\u064f\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u0645\u0642\u0627\u0644 \u0623\u0648\u0644\u0627\u064b \u0639\u0628\u0631 Cedarnews.net. \u0644\u0645\u062a\u0627\u0628\u0639\u0629 \u0627\u0644\u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0646\u0627 \u0639\u0644\u0649 \u0645\u0648\u0642\u0639\u0646\u0627. NWS Eureka CA issued a coastal flood warning at Dec 25, 2026 23:16 UTC for Northern Coastal Humboldt. At issuance, the alert was scheduled to end at Dec 26, 2026 23:00 UTC. Conditions can change. Check the National Weather Service for current instructions. National Weather Service bulletin * WHAT\u2026For the Coastal Flood Warning, High astronomical \u2026 \u062a\u0645 \u0646\u0634\u0631 \u0647\u0630\u0627 \u0627\u0644\u062e\u0628\u0631 \u0639\u0628\u0631 \u0645\u0648\u0642\u0639 Cedarnews \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a. \u0644\u0644\u0627\u0637\u0644\u0627\u0639 \u0639\u0644\u0649 \u0645\u0632\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u062e\u0628\u0627\u0631 \u0627\u0644\u0639\u0627\u062c\u0644\u0629 \u0648\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u062d\u0635\u0631\u064a\u0629\u060c \u0632\u0648\u0631\u0648\u0627 \u0645\u0648\u0642\u0639\u0646\u0627 \u0627\u0644\u0631\u0633\u0645\u064a.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "english"
+      ],
+      "creator": [
+        "cedar news"
+      ],
+      "language": "english",
+      "country": [
+        "lebanon"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 23:18:02",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 23:40:34",
+      "image_url": "https://cedarnews.net/wp-content/uploads/2026/12/coastal-flood-warning-issued-for-northern-coastal-humboldt-california-1343043.jpg",
+      "video_url": null,
+      "source_id": "cedarnews_net",
+      "source_name": "Cedar News",
+      "source_priority": 506805,
+      "source_url": "https://cedarnews.net",
+      "source_icon": "https://i.newsdata.io/cedarnews_net.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 14.59,
+        "neutral": 83.99,
+        "positive": 1.42
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "63bbd86dfb077e369086fc4fb2a9274f",
+      "link": "https://hoodline.com/2026/12/bill-would-authorize-37m-for-east-palo-alto-water-fixes-awaits-trump-s-signature/",
+      "title": "Bill Would Authorize $37M for East Palo Alto Water Fixes, Awaits Trump's Signature",
+      "description": "Congressional Bill Would Authorize $37M for East Palo Alto Water Infrastructure",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "bay area",
+        "san jose"
+      ],
+      "creator": [
+        "nina singh-hudson"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "business",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 23:11:30",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 23:32:35",
+      "image_url": "https://img.hoodline.com/2026/12/bill-would-authorize-37m-for-east-palo-alto-water-fixes-awaits-trump-s-signature.webp",
+      "video_url": null,
+      "source_id": "hoodline",
+      "source_name": "Hoodline",
+      "source_priority": 18806,
+      "source_url": "https://hoodline.com",
+      "source_icon": "https://i.newsdata.io/hoodline.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.05,
+        "neutral": 89.85,
+        "positive": 8.1
+      },
+      "ai_tag": [
+        "energy",
+        "renewable energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "25224ba5884ee62069bd264ce295e82e",
+      "link": "https://thenightly.com.au/australia/western-australia/queensland-cyclone-watch-boxing-day-storms-hit-sydney-melbourne-as-perth-adelaide-enjoy-sunny-forecasts-c-23341560",
+      "title": "Queensland cyclone watch: Boxing Day storms hit Sydney, Melbourne as Perth, Adelaide enjoy sunny forecasts",
+      "description": "Boxing Day shoppers are being warned to exercise caution as unseasonably cold weather hits several states across the festive period, including a cyclone watch in Queensland. Here\u2019s a wrap up.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "australia",
+        "western australia",
+        "tasmania",
+        "act",
+        "victoria",
+        "south australia",
+        "queensland",
+        "northern territory"
+      ],
+      "creator": [
+        "anna beisser"
+      ],
+      "language": "english",
+      "country": [
+        "australia"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 22:35:19",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 23:06:01",
+      "image_url": "https://images.thenightly.com.au/publication/C-23341560/7f2a4e04c4da2b26dbe29f09b64e5d1c80d2e673-16x9-x0y97w1024h576.webp",
+      "video_url": null,
+      "source_id": "thenightly_au",
+      "source_name": "The Nightly",
+      "source_priority": 98849,
+      "source_url": "https://thenightly.com.au",
+      "source_icon": "https://i.newsdata.io/thenightly_au.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.96,
+        "neutral": 97.32,
+        "positive": 0.72
+      },
+      "ai_tag": [
+        "climate and weather",
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "56d255a2e8f435ea1c210b78fc543474",
+      "link": "https://www.caclubindia.com/judiciary/service-tax-classification-of-street-light-and-cable-work-orders-remanded-no-suppression-where-classification-doubtful-cestat-new-delhi-14038.asp",
+      "title": "Service Tax: Classification of street light and cable work orders remanded; no suppression where classification doubtful - CESTAT New Delhi",
+      "description": "CESTAT New Delhi remands service tax classification for street light and cable work orders. No suppression found where classification was doubtful. Learn more.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "cci team"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 22:27:54",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 22:41:35",
+      "image_url": "https://www.caclubindia.com/img/preview/judiciary/6.jpg?imgver=14038",
+      "video_url": null,
+      "source_id": "caclubindia",
+      "source_name": "Caclubindia",
+      "source_priority": 580622,
+      "source_url": "https://www.caclubindia.com",
+      "source_icon": "https://i.newsdata.io/caclubindia.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.37,
+        "neutral": 91.99,
+        "positive": 6.64
+      },
+      "ai_tag": [
+        "economy",
+        "supply chain and logistics"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "86de7a99d05c173889fc835448c80b1a",
+      "link": "https://www.perthnow.com.au/news/developing-tropical-cyclone-threatens-fnq-as-severe-floods-hit-eastern-states-c-23341600",
+      "title": "Developing tropical cyclone threatens FNQ as severe floods hit eastern states",
+      "description": "A cyclone watch has been issued with gusts up to 130km/h as NSW emergency services continue battling the aftermath of Christmas Day\u2019s devastating storms.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "news"
+      ],
+      "creator": [
+        "will seitam"
+      ],
+      "language": "english",
+      "country": [
+        "australia"
+      ],
+      "category": [
+        "top",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-25 22:08:37",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-25 22:34:28",
+      "image_url": "https://images.perthnow.com.au/publication/C-23341600/3d688ce371092e91d5c48a9751403a079683fbb9-16x9-x0y97w1024h576.jpg",
+      "video_url": null,
+      "source_id": "perthnow",
+      "source_name": "Perthnow",
+      "source_priority": 49457,
+      "source_url": "https://www.perthnow.com.au",
+      "source_icon": "https://i.newsdata.io/perthnow.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 97.59,
+        "neutral": 1.77,
+        "positive": 0.64
+      },
+      "ai_tag": [
+        "natural disasters"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798236517126507540"
+}
