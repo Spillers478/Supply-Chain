@@ -101,11 +101,11 @@
   },
   "SC08": {
    "home": [
-    "th-f0820a2a",
     "th-f4a2e0ca",
     "th-35cd0932",
     "th-9f147261",
     "th-5b60422b",
+    "th-f0820a2a",
     "th-9a20cae5",
     "th-c5fa005f",
     "th-f5246bf9",
@@ -144,11 +144,10 @@
   },
   "SC13": {
    "home": [
+    "th-1345c1d7",
     "th-2a838e00"
    ],
-   "linked": [
-    "th-f0820a2a"
-   ]
+   "linked": []
   },
   "SC14": {
    "home": [
@@ -158,7 +157,11 @@
    "linked": []
   },
   "SC15": {
-   "home": [],
+   "home": [
+    "th-986690a7",
+    "th-6f6d1f2f",
+    "th-cbecd826"
+   ],
    "linked": []
   }
  },
@@ -371,7 +374,7 @@
     }
    ],
    "contradictions": [],
-   "score": 62.5,
+   "score": 62.4,
    "n_independent": 2,
    "best_tier_weight": 0.7,
    "components": {
@@ -483,7 +486,7 @@
    "components": {
     "corroboration": 1.0,
     "quality": 0.4,
-    "recency": 0.383,
+    "recency": 0.382,
     "escalation": 0.423,
     "severity": 0.7
    },
@@ -523,7 +526,7 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 0.99,
+    "recency": 0.988,
     "escalation": 0.478,
     "severity": 0.8
    },
@@ -668,58 +671,6 @@
    "related": []
   },
   {
-   "id": "th-f0820a2a",
-   "home": "SC08",
-   "topics": {
-    "SC08": 1,
-    "SC13": 1
-   },
-   "n_articles": 2,
-   "lead_url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
-   "lead_title": "How Trump\u2019s fuel embargo is devastating healthcare in Cuba",
-   "lead_source": "Al Jazeera",
-   "bluf_eligible": true,
-   "articles": [
-    {
-     "topic": "SC13",
-     "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
-     "title": "How Trump\u2019s fuel embargo is devastating healthcare in Cuba",
-     "description": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
-     "source": "Al Jazeera",
-     "publishedAt": "",
-     "domain": "aljazeera.com",
-     "category": "wire_primary",
-     "origin": "aljazeera.com"
-    },
-    {
-     "topic": "SC08",
-     "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
-     "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
-     "description": "By Manuela Tobias Dec 26, 2026 (Bloomberg) \u2013The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
-     "source": "gCaptain",
-     "publishedAt": "2026-12-27T01:25:47Z",
-     "domain": "gcaptain.com",
-     "category": "established",
-     "origin": "gcaptain.com"
-    }
-   ],
-   "contradictions": [],
-   "score": 56.5,
-   "n_independent": 2,
-   "best_tier_weight": 1.0,
-   "components": {
-    "corroboration": 0.565,
-    "quality": 0.94,
-    "recency": 0.229,
-    "escalation": 0.451,
-    "severity": 0.6
-   },
-   "latest": "2026-12-27T01:25:47+00:00",
-   "rank": 8,
-   "top_rank": 4,
-   "related": []
-  },
-  {
    "id": "th-87b3cc40",
    "home": "SC06",
    "topics": {
@@ -766,11 +717,62 @@
     "severity": 0.7
    },
    "latest": "2026-12-27T08:50:48+00:00",
-   "rank": 9,
-   "top_rank": 5,
+   "rank": 8,
+   "top_rank": 4,
    "related": [
     "th-d46119c7"
    ]
+  },
+  {
+   "id": "th-986690a7",
+   "home": "SC15",
+   "topics": {
+    "SC15": 2
+   },
+   "n_articles": 2,
+   "lead_url": "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/",
+   "lead_title": "U.S. Strikes Cuban Naval Shipyard in Major Escalation Against Havana",
+   "lead_source": "gCaptain",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC15",
+     "url": "https://gcaptain.com/u-s-strikes-cuban-naval-shipyard-in-major-escalation-against-havana/",
+     "title": "U.S. Strikes Cuban Naval Shipyard in Major Escalation Against Havana",
+     "description": "US warplanes bombed military facilities in Cuba's capital Havana in the early hours of Monday to destroy drones and other weapons, President Donald Trump said, after long threatening to bring down the nearby island's communist leadership.",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-28T15:42:46Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    },
+    {
+     "topic": "SC15",
+     "url": "https://gcaptain.com/us-launches-precision-strike-on-cuba-in-dramatic-escalation/",
+     "title": "US Launches \u2018Precision Strike\u2019 On Cuba in Dramatic Escalation",
+     "description": "The US launched airstrikes on a Cuban naval shipyard that officials said was producing attack drones, a major escalation in the Trump administration\u2019s push to weaken \u2014 and potentially topple \u2014 the country\u2019s Communist regime.",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-28T09:23:38Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 56.0,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 1.0,
+    "escalation": 0.451,
+    "severity": 0.5
+   },
+   "latest": "2026-12-28T15:42:46+00:00",
+   "rank": 9,
+   "top_rank": 5,
+   "related": []
   },
   {
    "id": "th-f4a2e0ca",
@@ -808,18 +810,58 @@
     }
    ],
    "contradictions": [],
-   "score": 55.8,
+   "score": 55.7,
    "n_independent": 1,
    "best_tier_weight": 0.7,
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 0.792,
+    "recency": 0.791,
     "escalation": 0.528,
     "severity": 0.6
    },
    "latest": "2026-12-28T09:37:21+00:00",
    "rank": 10,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-1345c1d7",
+   "home": "SC13",
+   "topics": {
+    "SC13": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
+   "lead_title": "How Trump\u2019s fuel embargo is devastating healthcare in Cuba",
+   "lead_source": "Al Jazeera",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC13",
+     "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba",
+     "title": "How Trump\u2019s fuel embargo is devastating healthcare in Cuba",
+     "description": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+     "source": "Al Jazeera",
+     "publishedAt": "",
+     "domain": "aljazeera.com",
+     "category": "wire_primary",
+     "origin": "aljazeera.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 55.5,
+   "n_independent": 1,
+   "best_tier_weight": 1.0,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 1.0,
+    "recency": 0.5,
+    "escalation": 0.451,
+    "severity": 0.6
+   },
+   "latest": null,
+   "rank": 11,
    "top_rank": null,
    "related": []
   },
@@ -876,12 +918,12 @@
    "components": {
     "corroboration": 0.565,
     "quality": 0.4,
-    "recency": 0.09,
+    "recency": 0.089,
     "escalation": 0.898,
     "severity": 0.6
    },
    "latest": "2026-12-26T01:01:27+00:00",
-   "rank": 11,
+   "rank": 12,
    "top_rank": null,
    "related": []
   },
@@ -943,7 +985,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 12,
+   "rank": 13,
    "top_rank": null,
    "related": []
   },
@@ -983,7 +1025,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-27T15:06:02+00:00",
-   "rank": 13,
+   "rank": 14,
    "top_rank": null,
    "related": []
   },
@@ -1034,7 +1076,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 14,
+   "rank": 15,
    "top_rank": null,
    "related": []
   },
@@ -1069,12 +1111,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 0.439,
+    "recency": 0.438,
     "escalation": 0.528,
     "severity": 0.8
    },
    "latest": "2026-12-27T18:17:16+00:00",
-   "rank": 15,
+   "rank": 16,
    "top_rank": null,
    "related": []
   },
@@ -1114,7 +1156,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-27T08:09:26+00:00",
-   "rank": 16,
+   "rank": 17,
    "top_rank": null,
    "related": []
   },
@@ -1165,7 +1207,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 17,
+   "rank": 18,
    "top_rank": null,
    "related": []
   },
@@ -1216,7 +1258,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 18,
+   "rank": 19,
    "top_rank": null,
    "related": []
   },
@@ -1251,12 +1293,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 1.0,
+    "recency": 0.998,
     "escalation": 0.0,
     "severity": 0.8
    },
    "latest": "2026-12-28T15:40:13+00:00",
-   "rank": 19,
+   "rank": 20,
    "top_rank": null,
    "related": []
   },
@@ -1296,7 +1338,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 20,
+   "rank": 21,
    "top_rank": null,
    "related": []
   },
@@ -1347,7 +1389,47 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 21,
+   "rank": 22,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-6f6d1f2f",
+   "home": "SC15",
+   "topics": {
+    "SC15": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://3news.com/news/world/beirut-blasts-shoe-factory-fire-hezbollah-israel",
+   "lead_title": "Beirut blasts came from a shoe factory fire, Hezbollah says, as Israel denies a strike",
+   "lead_source": "3news",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC15",
+     "url": "https://3news.com/news/world/beirut-blasts-shoe-factory-fire-hezbollah-israel",
+     "title": "Beirut blasts came from a shoe factory fire, Hezbollah says, as Israel denies a strike",
+     "description": "Three explosions shook the city's southern suburbs overnight, two days after an Israeli strike killed Hezbollah's military chief.",
+     "source": "3news",
+     "publishedAt": "",
+     "domain": "3news.com",
+     "category": "unclassified",
+     "origin": "3news.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 45.8,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.583,
+    "severity": 0.5
+   },
+   "latest": null,
+   "rank": 23,
    "top_rank": null,
    "related": []
   },
@@ -1382,12 +1464,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 0.44,
+    "recency": 0.439,
     "escalation": 0.259,
     "severity": 0.8
    },
    "latest": "2026-12-27T18:21:24+00:00",
-   "rank": 22,
+   "rank": 24,
    "top_rank": null,
    "related": []
   },
@@ -1427,7 +1509,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 23,
+   "rank": 25,
    "top_rank": null,
    "related": []
   },
@@ -1467,7 +1549,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-26T19:04:00+00:00",
-   "rank": 24,
+   "rank": 26,
    "top_rank": null,
    "related": []
   },
@@ -1496,18 +1578,18 @@
     }
    ],
    "contradictions": [],
-   "score": 44.9,
+   "score": 44.8,
    "n_independent": 1,
    "best_tier_weight": 0.7,
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 0.946,
+    "recency": 0.944,
     "escalation": 0.0,
     "severity": 0.6
    },
    "latest": "2026-12-28T14:12:55+00:00",
-   "rank": 25,
+   "rank": 27,
    "top_rank": null,
    "related": []
   },
@@ -1558,7 +1640,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-27T06:15:39+00:00",
-   "rank": 26,
+   "rank": 28,
    "top_rank": null,
    "related": []
   },
@@ -1598,7 +1680,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 27,
+   "rank": 29,
    "top_rank": null,
    "related": []
   },
@@ -1633,12 +1715,52 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 0.883,
+    "recency": 0.882,
     "escalation": 0.0,
     "severity": 0.6
    },
    "latest": "2026-12-28T12:27:00+00:00",
-   "rank": 28,
+   "rank": 30,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-cbecd826",
+   "home": "SC15",
+   "topics": {
+    "SC15": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://independent.ng/ssanu-lasu-our-strike-continues-despite-jac-suspension-union-directs-members-to-stay-off-duty/",
+   "lead_title": "SSANU-LASU: \u2018Our Strike Continues Despite JAC Suspension\u2019, Union Directs Members To Stay Off Duty",
+   "lead_source": "Independentng",
+   "bluf_eligible": false,
+   "articles": [
+    {
+     "topic": "SC15",
+     "url": "https://independent.ng/ssanu-lasu-our-strike-continues-despite-jac-suspension-union-directs-members-to-stay-off-duty/",
+     "title": "SSANU-LASU: \u2018Our Strike Continues Despite JAC Suspension\u2019, Union Directs Members To Stay Off Duty",
+     "description": "The Senior Staff Association of Nigerian Universities (SSANU), Lagos State University (LASU) Branch, has declared that its industrial action remains ongoing despite the suspension of the joint strike by staff\u2026",
+     "source": "Independentng",
+     "publishedAt": "",
+     "domain": "independent.ng",
+     "category": "unclassified",
+     "origin": "independent.ng"
+    }
+   ],
+   "contradictions": [],
+   "score": 43.1,
+   "n_independent": 1,
+   "best_tier_weight": 0.4,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.4,
+    "recency": 0.5,
+    "escalation": 0.478,
+    "severity": 0.5
+   },
+   "latest": null,
+   "rank": 31,
    "top_rank": null,
    "related": []
   },
@@ -1689,7 +1811,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-26T17:09:31+00:00",
-   "rank": 29,
+   "rank": 32,
    "top_rank": null,
    "related": []
   },
@@ -1724,12 +1846,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 1.0,
-    "recency": 0.183,
+    "recency": 0.182,
     "escalation": 0.181,
     "severity": 0.5
    },
    "latest": "2026-12-26T19:31:30+00:00",
-   "rank": 30,
+   "rank": 33,
    "top_rank": null,
    "related": []
   },
@@ -1775,12 +1897,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 0.417,
+    "recency": 0.416,
     "escalation": 0.261,
     "severity": 0.5
    },
    "latest": "2026-12-27T16:56:35+00:00",
-   "rank": 31,
+   "rank": 34,
    "top_rank": null,
    "related": []
   },
@@ -1826,12 +1948,52 @@
    "components": {
     "corroboration": 0.565,
     "quality": 0.64,
-    "recency": 0.346,
+    "recency": 0.345,
     "escalation": 0.0,
     "severity": 0.7
    },
    "latest": "2026-12-27T12:05:00+00:00",
-   "rank": 32,
+   "rank": 35,
+   "top_rank": null,
+   "related": []
+  },
+  {
+   "id": "th-f0820a2a",
+   "home": "SC08",
+   "topics": {
+    "SC08": 1
+   },
+   "n_articles": 1,
+   "lead_url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+   "lead_title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+   "lead_source": "gCaptain",
+   "bluf_eligible": true,
+   "articles": [
+    {
+     "topic": "SC08",
+     "url": "https://gcaptain.com/dominican-republic-says-it-seized-diesel-fuel-headed-for-cuba/",
+     "title": "Dominican Republic Says It Seized Diesel Fuel Headed For Cuba",
+     "description": "By Manuela Tobias Dec 26, 2026 (Bloomberg) \u2013The Dominican Republic said it seized a shipment of diesel fuel heading to Cuba Saturday as the US ramps up pressure on Havana. Read...",
+     "source": "gCaptain",
+     "publishedAt": "2026-12-27T01:25:47Z",
+     "domain": "gcaptain.com",
+     "category": "established",
+     "origin": "gcaptain.com"
+    }
+   ],
+   "contradictions": [],
+   "score": 41.5,
+   "n_independent": 1,
+   "best_tier_weight": 0.7,
+   "components": {
+    "corroboration": 0.356,
+    "quality": 0.7,
+    "recency": 0.229,
+    "escalation": 0.295,
+    "severity": 0.6
+   },
+   "latest": "2026-12-27T01:25:47+00:00",
+   "rank": 36,
    "top_rank": null,
    "related": []
   },
@@ -1871,7 +2033,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 33,
+   "rank": 37,
    "top_rank": null,
    "related": []
   },
@@ -1906,12 +2068,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.7,
-    "recency": 0.378,
+    "recency": 0.377,
     "escalation": 0.095,
     "severity": 0.8
    },
    "latest": "2026-12-27T14:23:13+00:00",
-   "rank": 34,
+   "rank": 38,
    "top_rank": null,
    "related": []
   },
@@ -1951,7 +2113,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 35,
+   "rank": 39,
    "top_rank": null,
    "related": []
   },
@@ -1991,7 +2153,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 36,
+   "rank": 40,
    "top_rank": null,
    "related": []
   },
@@ -2042,7 +2204,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 37,
+   "rank": 41,
    "top_rank": null,
    "related": []
   },
@@ -2082,7 +2244,7 @@
     "severity": 0.8
    },
    "latest": "2026-12-26T05:08:32+00:00",
-   "rank": 38,
+   "rank": 42,
    "top_rank": null,
    "related": []
   },
@@ -2122,7 +2284,7 @@
     "severity": 0.7
    },
    "latest": null,
-   "rank": 39,
+   "rank": 43,
    "top_rank": null,
    "related": []
   },
@@ -2162,7 +2324,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 40,
+   "rank": 44,
    "top_rank": null,
    "related": []
   },
@@ -2202,7 +2364,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 41,
+   "rank": 45,
    "top_rank": null,
    "related": []
   },
@@ -2242,7 +2404,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-26T03:20:55+00:00",
-   "rank": 42,
+   "rank": 46,
    "top_rank": null,
    "related": []
   },
@@ -2288,12 +2450,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.3,
-    "recency": 0.114,
+    "recency": 0.113,
     "escalation": 0.481,
     "severity": 0.5
    },
    "latest": "2026-12-26T07:10:14+00:00",
-   "rank": 43,
+   "rank": 47,
    "top_rank": null,
    "related": []
   },
@@ -2333,7 +2495,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 44,
+   "rank": 48,
    "top_rank": null,
    "related": []
   },
@@ -2373,7 +2535,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-26T08:26:43+00:00",
-   "rank": 45,
+   "rank": 49,
    "top_rank": null,
    "related": []
   },
@@ -2413,7 +2575,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 46,
+   "rank": 50,
    "top_rank": null,
    "related": []
   },
@@ -2453,7 +2615,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-26T05:14:42+00:00",
-   "rank": 47,
+   "rank": 51,
    "top_rank": null,
    "related": []
   },
@@ -2493,7 +2655,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 48,
+   "rank": 52,
    "top_rank": null,
    "related": []
   },
@@ -2533,7 +2695,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 49,
+   "rank": 53,
    "top_rank": null,
    "related": []
   },
@@ -2573,7 +2735,7 @@
     "severity": 0.6
    },
    "latest": null,
-   "rank": 50,
+   "rank": 54,
    "top_rank": null,
    "related": []
   },
@@ -2613,7 +2775,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 51,
+   "rank": 55,
    "top_rank": null,
    "related": []
   },
@@ -2653,7 +2815,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 52,
+   "rank": 56,
    "top_rank": null,
    "related": []
   },
@@ -2688,12 +2850,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.4,
-    "recency": 0.338,
+    "recency": 0.337,
     "escalation": 0.049,
     "severity": 0.6
    },
    "latest": "2026-12-27T11:30:00+00:00",
-   "rank": 53,
+   "rank": 57,
    "top_rank": null,
    "related": []
   },
@@ -2733,7 +2895,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-26T10:35:15+00:00",
-   "rank": 54,
+   "rank": 58,
    "top_rank": null,
    "related": []
   },
@@ -2779,12 +2941,12 @@
    "components": {
     "corroboration": 0.0,
     "quality": 0.15,
-    "recency": 0.421,
+    "recency": 0.42,
     "escalation": 0.481,
     "severity": 0.7
    },
    "latest": "2026-12-27T17:12:12+00:00",
-   "rank": 55,
+   "rank": 59,
    "top_rank": null,
    "related": []
   },
@@ -2824,7 +2986,7 @@
     "severity": 0.7
    },
    "latest": "2026-12-27T06:00:00+00:00",
-   "rank": 56,
+   "rank": 60,
    "top_rank": null,
    "related": []
   },
@@ -2859,12 +3021,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.4,
-    "recency": 0.19,
+    "recency": 0.189,
     "escalation": 0.0,
     "severity": 0.6
    },
    "latest": "2026-12-26T20:30:00+00:00",
-   "rank": 57,
+   "rank": 61,
    "top_rank": null,
    "related": []
   },
@@ -2904,7 +3066,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-27T00:00:05+00:00",
-   "rank": 58,
+   "rank": 62,
    "top_rank": null,
    "related": []
   },
@@ -2944,7 +3106,7 @@
     "severity": 0.5
    },
    "latest": null,
-   "rank": 59,
+   "rank": 63,
    "top_rank": null,
    "related": []
   },
@@ -2979,12 +3141,12 @@
    "components": {
     "corroboration": 0.356,
     "quality": 0.4,
-    "recency": 0.105,
+    "recency": 0.104,
     "escalation": 0.0,
     "severity": 0.5
    },
    "latest": "2026-12-26T05:03:13+00:00",
-   "rank": 60,
+   "rank": 64,
    "top_rank": null,
    "related": []
   },
@@ -3024,7 +3186,7 @@
     "severity": 0.8
    },
    "latest": null,
-   "rank": 61,
+   "rank": 65,
    "top_rank": null,
    "related": []
   },
@@ -3059,12 +3221,12 @@
    "components": {
     "corroboration": 0.0,
     "quality": 0.15,
-    "recency": 0.15,
+    "recency": 0.149,
     "escalation": 0.393,
     "severity": 0.7
    },
    "latest": "2026-12-26T14:20:05+00:00",
-   "rank": 62,
+   "rank": 66,
    "top_rank": null,
    "related": []
   },
@@ -3104,7 +3266,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-26T16:54:02+00:00",
-   "rank": 63,
+   "rank": 67,
    "top_rank": null,
    "related": []
   },
@@ -3144,7 +3306,7 @@
     "severity": 0.6
    },
    "latest": "2026-12-26T13:34:11+00:00",
-   "rank": 64,
+   "rank": 68,
    "top_rank": null,
    "related": []
   },
@@ -3179,12 +3341,12 @@
    "components": {
     "corroboration": 0.0,
     "quality": 0.15,
-    "recency": 0.405,
+    "recency": 0.404,
     "escalation": 0.181,
     "severity": 0.5
    },
    "latest": "2026-12-27T16:10:42+00:00",
-   "rank": 65,
+   "rank": 69,
    "top_rank": null,
    "related": []
   },
@@ -3219,12 +3381,12 @@
    "components": {
     "corroboration": 0.0,
     "quality": 0.15,
-    "recency": 0.434,
+    "recency": 0.433,
     "escalation": 0.049,
     "severity": 0.6
    },
    "latest": "2026-12-27T17:58:08+00:00",
-   "rank": 66,
+   "rank": 70,
    "top_rank": null,
    "related": []
   },
@@ -3264,7 +3426,7 @@
     "severity": 0.5
    },
    "latest": "2026-12-26T12:02:10+00:00",
-   "rank": 67,
+   "rank": 71,
    "top_rank": null,
    "related": []
   }
