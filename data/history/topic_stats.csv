@@ -389,3 +389,18 @@ date,topic_id,topic_label,retrieved,kept_here,moved_out,discarded,unclassified,d
 2026-12-28,SC13,Pharmaceutical & Medical Supply,10,0,0,0,0,2,0,failed
 2026-12-28,SC14,Supplier & Carrier Insolvency,10,0,0,0,0,3,0,failed
 2026-12-28,SC15,Industrial Labor Actions,15,0,0,0,0,15,0,failed
+2026-12-29,SC01,Shipping Chokepoints & Maritime Disruption,25,16,2,7,0,24,1,ok
+2026-12-29,SC02,Disasters Hitting Production & Logistics,11,5,2,4,0,5,1,ok
+2026-12-29,SC03,"Ports, Rail & Trucking Disruption",17,4,8,5,0,6,1,ok
+2026-12-29,SC04,"Sanctions, Export Controls & Entity Listings",25,16,2,7,0,31,1,ok
+2026-12-29,SC05,Tariffs & Trade Policy,25,18,0,7,0,25,1,ok
+2026-12-29,SC06,Critical Minerals & Rare Earths,25,12,9,4,0,14,1,ok
+2026-12-29,SC07,Semiconductors & Electronics,25,5,13,7,0,6,1,ok
+2026-12-29,SC08,Energy & Fuel Supply,21,4,2,15,0,10,1,ok
+2026-12-29,SC09,"Food, Fertilizer & Agricultural Supply",10,5,2,3,0,5,1,ok
+2026-12-29,SC10,Plant Incidents & Force Majeure,14,2,2,10,0,3,1,ok
+2026-12-29,SC11,Cyberattacks on Logistics & Manufacturing,14,0,2,12,0,0,1,ok
+2026-12-29,SC12,Defense Industrial Base,17,5,4,8,0,9,1,ok
+2026-12-29,SC13,Pharmaceutical & Medical Supply,11,2,3,6,0,2,1,ok
+2026-12-29,SC14,Supplier & Carrier Insolvency,10,8,0,2,0,8,1,ok
+2026-12-29,SC15,Industrial Labor Actions,17,0,7,10,0,0,1,ok

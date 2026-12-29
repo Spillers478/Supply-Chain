@@ -1,0 +1,520 @@
+{
+  "status": "success",
+  "totalResults": 57,
+  "results": [
+    {
+      "article_id": "b0762b3c059145bc96d8b58dc3d99fed",
+      "link": "https://clearwatertimes.com/2026/12/28/a-year-in-review-for-the-north-thompson-valley/",
+      "title": "A Year in Review for the North Thompson Valley",
+      "description": "Here are some of the events that made the headlines in the last year",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "community",
+        "top news"
+      ],
+      "creator": [
+        "josh fischlin"
+      ],
+      "language": "english",
+      "country": [
+        "canada"
+      ],
+      "category": [
+        "top",
+        "environment",
+        "lifestyle"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-29 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 00:14:09",
+      "image_url": "https://clearwatertimes.com/wp-content/uploads/sites/29/2026/12/New20Project20-202026-12-28T145443.332.jpg",
+      "video_url": null,
+      "source_id": "clearwatertimes",
+      "source_name": "Clearwater Times",
+      "source_priority": 1308426,
+      "source_url": "https://clearwatertimes.com",
+      "source_icon": "https://i.newsdata.io/clearwatertimes.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.81,
+        "neutral": 93.32,
+        "positive": 5.87
+      },
+      "ai_tag": [
+        "awards and recognitions",
+        "climate and weather"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "17437d311f3da149063e2a75c80a73c5",
+      "link": "https://www.mdpi.com/2504-446X/11/1/19",
+      "title": "Drones, Vol. 11, Pages 19: ScalLoc: Continuous Oblique Thermal UAV Geo-Localization with a 2D Satellite Map",
+      "description": "Cross-modal thermal geo-localization enables illumination-robust positioning for Unmanned Aerial Vehicles (UAVs) in Global Navigation Satellite System (GNSS)-denied environments. However, existing methods mainly target near-nadir views or rely on map-side elevation priors, leaving continuous oblique localization with only geo-referenced 2D satellite maps underexplored. We propose ScalLoc, a scale-aligned local-to-map framework for continuous oblique thermal UAV geo-localization using a 2D satellite map as its sole map reference. ScalLoc follows a reconstruction\u2013refinement\u2013anchoring\u2013propagation design: it reconstructs local window geometry using the Visual Geometry Grounded Transformer (VGGT) and refines camera poses using track-based optimization with fixed intrinsics. Motion-adaptive anchoring selects direct or Bird\u2019s-Eye-View (BEV) satellite alignment, supported by geometric validation and conditional BEV rescue. Validated states are propagated across windows to recover frame-level global trajectories. We construct Thermal-Oblique, a real thermal UAV sequence dataset containing 216 urban and rural day\u2013night trajectories and 28,112 frames with frame-level annotations. Across all 216 trajectories, ScalLoc reduces the frame-weighted mean horizontal position error from 112.69 m to 26.97 m relative to the VGGT-only baseline. Without requiring map-side elevation data or preconstructed 3D models, it achieves the lowest mean error among the compared methods.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "unmanned aerial vehicles",
+        "3d vision foundation models",
+        "thermal geo-localization",
+        "cross-view image matching"
+      ],
+      "creator": [
+        "xiaoran zhang",
+        "huaxin xiao",
+        "yu liu",
+        "chen liu",
+        "jinyu liang"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology",
+        "science"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-29 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 14:03:28",
+      "image_url": "https://mdpi-res.com/img/journals/drones-logo-social.png?7d8906730931ecdd",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.76,
+        "neutral": 4.53,
+        "positive": 94.71
+      },
+      "ai_tag": [
+        "technology",
+        "science and innovations"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "36bbeba1f0cf6ccffe54ecaa0e86a6ad",
+      "link": "https://www.mdpi.com/1996-1073/20/1/154",
+      "title": "Energies, Vol. 20, Pages 154: Coordinated Renewable Energy and Hydrogen\u2013Ammonia Management for Smart Cities: Reliability-Constrained Design and Hourly Dispatch Optimization",
+      "description": "Smart cities require reliable electricity supply alongside sustainable hydrogen and ammonia production. A renewable energy management and optimization framework integrates solar photovoltaic (PV) systems, wind energy conversion systems (WECSs), battery energy storage systems (BESSs), hydrogen energy storage systems (HESSs), electrolyzers, fuel cells and flexible ammonia synthesis. It optimizes capacities and hourly dispatch while coordinating hydrogen allocation between urban electricity generation and ammonia production. Four methods are compared under equal evaluation budgets: the multi-objective weighted average algorithm (MOWAA), Morabaraba optimization algorithm (MOA), particle swarm optimization (PSO) and genetic algorithm (GA). In the 2023 reference simulation, the system achieves 100% urban electricity demand coverage and fulfills 100% of contracted ammonia delivery. Solar and wind generation directly supply 60.26% of urban electricity demand, with battery discharge and fuel cells supplying most of the remainder. Hydrogen utilization is distributed between ammonia synthesis at 48.09% and fuel-cell electricity generation at 51.91%. With zero curtailment, PSO reduces mean annualized system costs by 6.37\u20138.96% compared with competing methods. Allowing up to 1% curtailment lowers the mean cost of MOWAA by 9.21%, with a Holm-adjusted p-value of 0.841 for the cost comparison with PSO, while the MOA design reduces the annual ammonia inventory swing by 32.88% relative to PSO. The designs remain feasible for all weather years from 2015 to 2025 without re-sizing.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "green ammonia",
+        "renewable energy dispatch",
+        "green hydrogen",
+        "techno-economic optimization",
+        "energy storage",
+        "smart cities",
+        "hydrogen allocation"
+      ],
+      "creator": [
+        "sahar m. abd elazim",
+        "mohammed elsayed lotfy",
+        "emad s. hassan",
+        "ehab s. ali",
+        "m. h. elkholy"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "environment",
+        "business"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-29 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 14:03:28",
+      "image_url": "https://mdpi-res.com/img/journals/energies-logo-social.png?4acb609819f4b6c3",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.96,
+        "neutral": 5.86,
+        "positive": 93.18
+      },
+      "ai_tag": [
+        "energy",
+        "renewable energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "e434d0f2b849675b3ad48f411fcccdd4",
+      "link": "https://www.mdpi.com/2073-8994/19/1/38",
+      "title": "Symmetry, Vol. 19, Pages 38: A Lightweight YOLO26 with Dynamic Snake Convolution and Wavelet Downsampling for Insulator Defect Detection in UAV Aerial Images",
+      "description": "Insulator strings exhibit repetitive shed patterns and elongated geometry, whereas local defects such as broken sheds and missing caps disrupt these patterns. Detecting such defects in uncrewed aerial vehicle (UAV) imagery remains challenging because of complex backgrounds, geometric variation, and detail loss during downsampling. This study proposes a lightweight YOLO26-based detector that combines structure-guided feature extraction with frequency-aware downsampling. Dynamic Snake Convolution (DSConv) adapts backbone and neck feature sampling to elongated, potentially curved insulator strings, reducing background interference. Haar Wavelet Downsampling (HWD) retains low- and high-frequency components to preserve localized defect details. The design treats structural regularity and local defect-induced irregularities as cues for feature extraction. On the Chinese Power Line Insulator Dataset (CPLID) and the Insulator Defect Image Dataset (IDID), mean average precision (mAP) reached 84.1% at an intersection over union threshold of 0.5 and 58.9% across thresholds from 0.5 to 0.95. The gains over YOLO26n were 3.3 and 3.7 percentage points, respectively. Throughput reached 128 frames per second (FPS) on an NVIDIA RTX 3090 and 111 FPS in the Jetson Orin Nano board-level benchmark. These results support combining spatial and spectral cues for lightweight UAV-based defect detection.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "haar wavelet downsampling",
+        "structural regularity",
+        "uav inspection",
+        "dynamic snake convolution",
+        "yolo26",
+        "insulator defect detection",
+        "industrial defect detection",
+        "local asymmetry"
+      ],
+      "creator": [
+        "jiayi wang",
+        "enze sun",
+        "xianli zhou",
+        "yang xiong",
+        "bozhen zhang",
+        "yiping ma",
+        "yichen wang",
+        "yijie yin",
+        "jianjie wang",
+        "maoyuan sun"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology",
+        "science"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-29 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 08:33:48",
+      "image_url": "https://mdpi-res.com/img/journals/symmetry-logo-social.png?5790e180d12080d7",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.26,
+        "neutral": 91.95,
+        "positive": 6.79
+      },
+      "ai_tag": [
+        "science and innovations",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "513f1a80af86caff1c13bd237b643c37",
+      "link": "https://www.qatar-tribune.com/article/271851/nation/building-resilience-and-strengthening-local-capabilities-amid-market-shifts",
+      "title": "Building resilience and strengthening local capabilities amid market shifts",
+      "description": "Enzo DellesiteIn the energy industry, a delayed shipment is rarely just a logistics problem. When equipment arrives weeks behind schedule, installation programmes are disrupted, sp...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "nation"
+      ],
+      "creator": [
+        "qatar tribune"
+      ],
+      "language": "english",
+      "country": [
+        "qatar"
+      ],
+      "category": [
+        "politics"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-28 21:27:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-28 21:44:24",
+      "image_url": "https://www.qatar-tribune.com/watanqatartribune/uploads/images/2026/12/29/415047.jpg",
+      "video_url": null,
+      "source_id": "qatartribune",
+      "source_name": "Qatar Tribune",
+      "source_priority": 1200410,
+      "source_url": "https://www.qatar-tribune.com",
+      "source_icon": "https://i.newsdata.io/qatartribune.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.63,
+        "neutral": 5.08,
+        "positive": 94.29
+      },
+      "ai_tag": [
+        "energy",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "d9cc4994d94129882243fe119a9e23b4",
+      "link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4845863/trump-cuba-strikes-energy-security/",
+      "title": "Cuba strikes have nothing to do with energy security",
+      "description": "The U.S. strikes on Cuba had nothing to do with protecting LNG energy exports. Cuba wouldn't threaten those exports outside of war.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "military",
+        "cuba",
+        "donald trump",
+        "energy"
+      ],
+      "creator": [
+        "tom rogan"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "politics"
+      ],
+      "datatype": "opinion",
+      "pubDate": "2026-12-28 21:06:36",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-28 21:31:21",
+      "image_url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/cuba-port.jpg",
+      "video_url": null,
+      "source_id": "washingtonexaminer",
+      "source_name": "Washington Examiner",
+      "source_priority": 7802,
+      "source_url": "https://www.washingtonexaminer.com",
+      "source_icon": "https://i.newsdata.io/washingtonexaminer.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.5,
+        "neutral": 95.83,
+        "positive": 1.67
+      },
+      "ai_tag": [
+        "national security",
+        "energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "61c4b0c5381e85ebcd0df7eaada5e7dc",
+      "link": "https://www.riotimesonline.com/canacol-gas-deals-corex-petromil-holdouts-colombia/",
+      "title": "Canacol Misses Deal With Two Gas Buyers",
+      "description": "Canacol Energy has new gas terms with most customers but not Corex and Petromil, and Colombia\u2019s regulator must now decide on both contracts. The post Canacol Misses Deal With Two Gas Buyers appeared first on The Rio Times.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "petromil",
+        "canacol",
+        "cerro matoso",
+        "insolvency",
+        "superintendencia de sociedades",
+        "colombia",
+        "latin america",
+        "natural gas",
+        "corex"
+      ],
+      "creator": [
+        "luc\u00eda mart\u00ednez"
+      ],
+      "language": "english",
+      "country": [
+        "brazil"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-28 20:50:50",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-28 22:17:33",
+      "image_url": "https://www.riotimesonline.com/wp-content/uploads/2026/12/ecopetrol-pumpjack-bogota-inline.jpg",
+      "video_url": null,
+      "source_id": "riotimesonline",
+      "source_name": "The Rio Times",
+      "source_priority": 5591919,
+      "source_url": "https://www.riotimesonline.com",
+      "source_icon": "https://i.newsdata.io/riotimesonline.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.12,
+        "neutral": 96.88,
+        "positive": 1.0
+      },
+      "ai_tag": [
+        "energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "50c431c58d48ca3ce9b09e46b91a9f62",
+      "link": "https://www.bundle.app/en/technology/confluent-on-kubernetes-5-fixes-D1A4EB24-1513-57B4-A4DA-8C999688525C",
+      "title": "Confluent on Kubernetes: 5 Fixes",
+      "description": "Confluent on Kubernetes: 5 Fixes Dzone . 7 Saat \u00d6nce Post an Article Manage My Drafts 5 Silent Deployment F",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "dzone"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-28 20:17:28",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 03:22:02",
+      "image_url": "https://static.bundle.app/news/3760a861-ff32-5c4d-a5bd-6c2d50d91b1b.jpg",
+      "video_url": null,
+      "source_id": "bundle_app",
+      "source_name": "Bundle",
+      "source_priority": 1204723,
+      "source_url": "https://www.bundle.app/tr",
+      "source_icon": "https://i.newsdata.io/bundle_app.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 4.65,
+        "neutral": 92.98,
+        "positive": 2.37
+      },
+      "ai_tag": [
+        "social media and internet",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "2ccef116781d6fcecf775dfe429e4f41",
+      "link": "https://hoodline.com/2026/12/philly-parking-authority-payments-frozen-after-alert-involving-another-duncan-solutions-client/",
+      "title": "Philly Parking Authority Payments Frozen After Alert Involving Another Duncan Solutions Client",
+      "description": "Philadelphia Parking Authority Payments Down After Alert Involving Another Duncan Solutions Client",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "philadelphia"
+      ],
+      "creator": [
+        "david rosen"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "business",
+        "crime"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-28 19:07:22",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-28 19:32:46",
+      "image_url": "https://img.hoodline.com/2026/12/philly-parking-authority-payments-frozen-after-alert-involving-another-duncan-solutions-client.webp",
+      "video_url": null,
+      "source_id": "hoodline",
+      "source_name": "Hoodline",
+      "source_priority": 18806,
+      "source_url": "https://hoodline.com",
+      "source_icon": "https://i.newsdata.io/hoodline.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 91.2,
+        "neutral": 7.94,
+        "positive": 0.86
+      },
+      "ai_tag": [
+        "corporate news",
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "4a268dcd4144cb596de538e78317a758",
+      "link": "https://dzone.com/articles/confluent-kubernetes-fixes",
+      "title": "5 Silent Deployment Failures When Running Confluent Platform on Kubernetes",
+      "description": "Running Confluent Platform on Kubernetes looks straightforward on paper. Both ecosystems are mature, well-documented, and widely adopted. But the integration surface hides a set of deployment failures that only surface at runtime, after your CI pipeline has passed and your pod is crashing in the middle of the night. I hit each of the five failures below while running Schema Registry and Kafka on Kubernetes 1.31 in two environments: a local kind cluster on a resource-constrained WSL2 laptop, with Kafka running in the cluster, and AWS EKS with Amazon MSK Serverless and IAM authentication. None of them produced an error message that pointed to the real root cause.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "schema",
+        "aws",
+        "kubernetes",
+        "java virtual machine",
+        "docker",
+        "error message",
+        "jar",
+        "kafka",
+        "identity and access management",
+        "pods"
+      ],
+      "creator": [
+        "ramesh yara"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-28 17:30:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-28 18:01:58",
+      "image_url": "https://dz2cdn1.dzone.com/storage/article-thumb/19365109-thumb.jpg",
+      "video_url": null,
+      "source_id": "dzone",
+      "source_name": "Dzone",
+      "source_priority": 11274,
+      "source_url": "https://dzone.com",
+      "source_icon": "https://i.newsdata.io/dzone.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 3.49,
+        "neutral": 93.13,
+        "positive": 3.38
+      },
+      "ai_tag": [
+        "technology",
+        "social media and internet"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798479000451211235"
+}
