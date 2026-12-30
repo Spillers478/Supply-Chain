@@ -1,0 +1,33 @@
+{
+  "articles": [
+    {
+      "source": {
+        "id": null,
+        "name": "Digitimes"
+      },
+      "author": "Eifeh Strom",
+      "title": "Taiwan memory firms Winbond, ESMT, Innodisk report cyber incidents",
+      "description": "Three companies in Taiwan's memory supply chain have disclosed cybersecurity incidents within a week, with one confirming a data leak and another reporting unauthorized access to employee information. Winbond Electronics, Elite Semiconductor Microelectronics \u2026",
+      "url": "https://www.digitimes.com/news/a20261228PD234/taiwan-cybersecurity-supply-chain-esmt-innodisk.html",
+      "urlToImage": "https://www.digitimes.com/newsshow/20261228PD234_files/1_b.jpg",
+      "publishedAt": "2026-12-28T23:59:49Z",
+      "content": "Keep me signed in\r\nSome subscribers prefer to save their log-in information so they do not have to enter their User ID and Password each time they visit the site. To activate this function, check the\u2026 [+288 chars]",
+      "region": "EAS",
+      "sector": "SEMIS",
+      "_original_topic_id": "SC07"
+    },
+    {
+      "title": "Sharp Data Breach Exposes Personal Information of Nearly 200,000 People",
+      "url": "https://newsonjapan.com/article/151889.php",
+      "description": "Sharp announced on December 29 that its official online shopping platform had suffered a cyberattack, resulting in the leak of personal information belonging to 198,466 people. The electronics manufacturer said unauthorized access to a system used by its COCORO STORE online shopping platform was detected on December 27. The compromised data included names, addresses and telephone numbers of customers and people who had responded to questionnaires. Sharp said credit card information and passwords were not among the leaked data. The company has suspended operations of its online store to prevent further damage. It said it would announce when the service would resume after confirming the security of its systems. (News On Japan)",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "News On Japan"
+      },
+      "_provider": "newsdata.io",
+      "region": "EAS",
+      "sector": "SEMIS"
+    }
+  ]
+}

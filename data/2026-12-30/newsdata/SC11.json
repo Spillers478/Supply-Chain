@@ -1,0 +1,518 @@
+{
+  "status": "success",
+  "totalResults": 32,
+  "results": [
+    {
+      "article_id": "859109e46d2b4d552b9635cd1c120450",
+      "link": "https://inc42.com/buzz/end-of-the-road-for-minus-zero-fareye-files-drhp-more/",
+      "title": "End Of The Road For Minus Zero, FarEye Files DRHP & More",
+      "description": "Another Startup Bites The Dust It is the end of the road for Minus Zero. Five years after setting out\u2026",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "news",
+        "inc42 daily brief"
+      ],
+      "creator": [
+        "team inc42"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "top",
+        "technology",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-30 02:30:51",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-30 03:03:46",
+      "image_url": "https://inc42.com/cdn-cgi/image/quality=90/https://asset.inc42.com/2026/12/FTR-Daily-Brief-77.png",
+      "video_url": null,
+      "source_id": "inc42",
+      "source_name": "Inc42",
+      "source_priority": 33695,
+      "source_url": "https://inc42.com",
+      "source_icon": "https://i.newsdata.io/inc42.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 53.36,
+        "neutral": 41.23,
+        "positive": 5.41
+      },
+      "ai_tag": [
+        "startups & entrepreneurship",
+        "social media and internet"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "1ec2ffcae41a5bb5750235576883692b",
+      "link": "https://www.mdpi.com/2078-2489/18/1/27",
+      "title": "Information, Vol. 18, Pages 27: Passive Security Monitoring in OT Networks: A Critical Review of Detector Evidence, Observation Points and Reporting Gaps",
+      "description": "Passive network monitoring is widely proposed for operational technology (OT) security; yet, reported classifier accuracy is often read as evidence of what a sensor can observe and how it will perform in operation. This review examines how passive operation, network observability and deployment conditions are evidenced in OT detection research. Following PRISMA 2020 reporting items, the original search of Scopus, IEEE Xplore and Web of Science (2019\u20132026) yielded a primary synthesis of 50 detector-related reports appraised with QUADAS-2-OT. A separate December search extension referred 1717 records for full-text assessment; only a targeted subset was assessed, yielding 22 eligible reports used to test three focal gaps, not added to the primary synthesis; the extended search remains incomplete. Evaluations relied mainly on physical laboratory equipment (20), offline benchmarks (15) and simulated or generated data (13); only two were field pilots. Initial random-sample domain agreement across 12 reports was 77.1% (\u03ba = 0.36); a later availability-selected sample of ten reports yielded 84.0% question agreement (\u03ba = 0.74) and 80.0% domain agreement (\u03ba = 0.65). Consensus-only reassessment increased High domain judgements from 23 to 31 of 200, while Unclear remained predominant. Both reviewers identified a prespecified threshold in two reports. One laboratory study reported no alarms during a 19-h cycle. A one-sided 95% upper bound of 3.8 alarms per day assumes continuous monitoring and a stationary Poisson process. Actual exposure was unverified. Preliminary, independently unverified candidate ATT&CK for ICS v20.1 mappings covered 26 of 104 identifiers and 45 cells; restriction to scenarios supported by rechecked passages retained 12 identifiers and 22 cells, with no confirmed off-path capture in the assessed corpus for Program Download (T0843), Modify Parameter (T0836) or Unauthorized Message: Reporting Message (T1692.002); these are gaps in the assessed corpus rather than in the field. The review also proposes a taxonomy of observation points and discusses public documentation from three industrial platforms as context. Detector studies should report capture location, decision unit, benign observation period, data partitioning, threshold selection and the assumed adversary model; without them, laboratory accuracy cannot be converted into an operational alarm burden.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "operational technology",
+        "risk of bias",
+        "passive monitoring",
+        "network observability",
+        "att&ck for ics",
+        "industrial control systems",
+        "intrusion detection",
+        "evidence and gap map"
+      ],
+      "creator": [
+        "yernat atanbayev",
+        "gulsipat abisheva",
+        "maxim gaifullin",
+        "igor seniushin",
+        "tolegen aidynov",
+        "olzhas satiyev",
+        "sergey mashkov"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-30 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-30 08:33:19",
+      "image_url": "https://mdpi-res.com/img/journals/information-logo-social.png?4243fe4e28d8bb32",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.96,
+        "neutral": 94.25,
+        "positive": 4.79
+      },
+      "ai_tag": [
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "c151766e8bbae4b7d1e665205292a963",
+      "link": "https://www.mdpi.com/2504-2289/11/1/9",
+      "title": "BDCC, Vol. 11, Pages 9: SOHO Cybersecurity at the Edge of the Enterprise: A Narrative Review and Design Requirements for a Micro-SOC",
+      "description": "Small Office/Home Office (SOHO) networks connect professional activity to consumer routers, heterogeneous devices and privacy-sensitive household traffic. This narrative review examines router security, network intrusion detection, security operations, small-business readiness and privacy and derives a bounded micro-SOC requirement model. The synthesis identifies an operational mismatch: router controls and intrusion detection studies provide useful capabilities, while their integration, maintenance and interpretation remain demanding for a site without security staff. Managed services and consumer appliances cover parts of this problem, so the contribution is a traceable combination of requirements rather than a claim that no alternative exists. Twelve author-derived baseline requirements specify boundary control, lifecycle visibility, metadata processing, rule-based analysis, local retention, guided triage, safeguards for optional incident export, response authority, maintenance, accountability and visibility gap handling. Six analytical scenarios connect adversaries to telemetry, detection hypotheses, guided responses and explicit blind spots. A versioned supplement provides synthetic event and incident package fixtures and executable checks of their structural and decision consistency. These checks do not measure intrusion detection effectiveness, hardware performance, usability or resilience. The resulting model makes local processing the baseline and provider export disabled by default; deployment and stakeholder evaluation remain necessary before operational benefits can be established.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "security operations center",
+        "network security monitoring",
+        "soc-as-a-service",
+        "soho cybersecurity",
+        "cybersecurity readiness",
+        "micro-soc",
+        "smart home privacy",
+        "home router security"
+      ],
+      "creator": [
+        "dan candea",
+        "oana-adriana ticleanu"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-30 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-30 08:03:52",
+      "image_url": "https://mdpi-res.com/img/journals/BDCC-logo-social.png?5ee0202f38c63c57",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 1.07,
+        "neutral": 28.87,
+        "positive": 70.06
+      },
+      "ai_tag": [
+        "telecom",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "4e4637d2358624c13ecebb1470f0871d",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "ai",
+        "exclusive",
+        "venture",
+        "startups",
+        "transportation"
+      ],
+      "creator": [
+        "zack whittaker",
+        "kirsten korosec"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-29 23:23:56",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 23:30:23",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg",
+      "video_url": null,
+      "source_id": "techcrunch",
+      "source_name": "Tech Crunch",
+      "source_priority": 1756,
+      "source_url": "http://www.techcrunch.com",
+      "source_icon": "https://i.newsdata.io/techcrunch.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.83,
+        "neutral": 16.85,
+        "positive": 82.32
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "1ae3e77d42187fe780786dcfe5ae2b79",
+      "link": "https://newsonjapan.com/article/151889.php",
+      "title": "Sharp Data Breach Exposes Personal Information of Nearly 200,000 People",
+      "description": "Sharp announced on December 29 that its official online shopping platform had suffered a cyberattack, resulting in the leak of personal information belonging to 198,466 people. The electronics manufacturer said unauthorized access to a system used by its COCORO STORE online shopping platform was detected on December 27. The compromised data included names, addresses and telephone numbers of customers and people who had responded to questionnaires. Sharp said credit card information and passwords were not among the leaked data. The company has suspended operations of its online store to prevent further damage. It said it would announce when the service would resume after confirming the security of its systems. (News On Japan)",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "japan tokyo osaka kyoto tokyo business"
+      ],
+      "creator": null,
+      "language": "english",
+      "country": [
+        "japan"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-29 23:07:21",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 23:38:56",
+      "image_url": "https://i2.ytimg.com/vi/qmw3BghDwQk/maxresdefault.jpg",
+      "video_url": null,
+      "source_id": "newsonjapan",
+      "source_name": "News On Japan",
+      "source_priority": 259827,
+      "source_url": "https://newsonjapan.com",
+      "source_icon": null,
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 93.41,
+        "neutral": 5.59,
+        "positive": 1.0
+      },
+      "ai_tag": [
+        "e-commerce",
+        "social media and internet"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "9d11ef9150f6451990cee694e69663c9",
+      "link": "https://www.invenglobal.com/articles/30618/deeply-shaken-microsoft-ai-ceo-mustafa-suleyman-says-ai-will-outsmart-any-human-by-end-of-2027",
+      "title": "\"Deeply shaken\": Microsoft AI CEO Mustafa Suleyman says AI will outsmart any human by end of 2027",
+      "description": "Microsoft AI CEO Mustafa Suleyman says AI is \"on track to be far smarter and more capable than any human by the end of 2027,\" and that he feels \"deeply shaken by what we're seeing,\" in a list of 15 pr...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "walkthroughs",
+        "discussions",
+        "strategies",
+        "videos",
+        "news",
+        "reviews",
+        "xbox one",
+        "league of legends",
+        "lol",
+        "overwatch",
+        "esports",
+        "interview",
+        "trailers",
+        "previews",
+        "mobile",
+        "ps4",
+        "pc",
+        "guides",
+        "entertainments"
+      ],
+      "creator": [
+        "vito oh"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-29 21:19:12",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 21:35:26",
+      "image_url": "https://static.invenglobal.com/upload/image/2026/12/29/i1798579150272051.jpeg",
+      "video_url": null,
+      "source_id": "invenglobal",
+      "source_name": "Inven Global",
+      "source_priority": 73235,
+      "source_url": "https://www.invenglobal.com",
+      "source_icon": "https://i.newsdata.io/invenglobal.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 18.29,
+        "neutral": 4.7,
+        "positive": 77.01
+      },
+      "ai_tag": [
+        "artificial intelligence"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "659dedbb5a6a16711b523cf338c2c9c4",
+      "link": "https://www.dailysabah.com/opinion/op-ed/digital-pearl-harbor-has-begun",
+      "title": "Digital Pearl Harbor has begun",
+      "description": "On the night of Oct. 11, fridges in hundreds of French supermarkets unexpectedly began heating up. It was revealed that the attackers broke into the controllers of the fridges remo...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "opinion - op-ed"
+      ],
+      "creator": [
+        "kamil tarhan"
+      ],
+      "language": "english",
+      "country": [
+        "turkey"
+      ],
+      "category": [
+        "top",
+        "crime"
+      ],
+      "datatype": "opinion",
+      "pubDate": "2026-12-29 21:05:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 21:09:42",
+      "image_url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/29/477076.jpg",
+      "video_url": null,
+      "source_id": "dailysabah",
+      "source_name": "Daily Sabah",
+      "source_priority": 265067,
+      "source_url": "https://www.dailysabah.com",
+      "source_icon": "https://i.newsdata.io/dailysabah.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 60.2,
+        "neutral": 37.67,
+        "positive": 2.13
+      },
+      "ai_tag": [
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "d88d01e512c18866613e8c487db5ae57",
+      "link": "https://www.thoroldtoday.ca/local-news/year-in-review-part-2-ugulinis-retirement-smaller-thorold-council-mark-spring-of-change-13174958",
+      "title": "Year in review, Part 2: Ugulini's retirement, smaller Thorold council mark spring of change",
+      "description": "An iconic music venue closes its doors, council downsizes and Mayor Terry Ugulini announces his retirement",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "year in review",
+        "thorold"
+      ],
+      "creator": [
+        "thoroldtoday staff"
+      ],
+      "language": "english",
+      "country": [
+        "canada"
+      ],
+      "category": [
+        "domestic"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-29 19:30:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 19:40:35",
+      "image_url": "https://www.vmcdn.ca/f/files/thoroldnews/yir-1.jpg",
+      "video_url": null,
+      "source_id": "thoroldtoday",
+      "source_name": "Thorold Today",
+      "source_priority": 440590,
+      "source_url": "https://www.thoroldtoday.ca",
+      "source_icon": "https://i.newsdata.io/thoroldtoday.jpeg",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 4.71,
+        "neutral": 87.52,
+        "positive": 7.77
+      },
+      "ai_tag": [
+        "real estate",
+        "politics"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "98a04320585a3c9ffaa0d6c7d6d8cedf",
+      "link": "https://www.dailystar.co.uk/news/latest-news/black-sky-attack-uk-would-38021175",
+      "title": "'Black Sky' attack on UK would target one area first, expert claims",
+      "description": "A cybersecurity expert has warned that in the event of a nation-state hostile attack on UK critical infrastructure, banks would very likely be the first targets",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "world war 3",
+        "latest news",
+        "crime",
+        "russia",
+        "science"
+      ],
+      "creator": [
+        "maria leticia gomes"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "world"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-29 16:18:45",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 16:30:29",
+      "image_url": "https://i2-prod.dailystar.co.uk/incoming/article38021360.ece/ALTERNATES/s615/1_GettyImages-817486028.jpg",
+      "video_url": null,
+      "source_id": "dailystar",
+      "source_name": "Dailystar Co Uk",
+      "source_priority": 3076,
+      "source_url": "https://www.dailystar.co.uk",
+      "source_icon": "https://i.newsdata.io/dailystar.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 85.26,
+        "neutral": 13.81,
+        "positive": 0.93
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "national security"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "0b3e2baac460310f5155321aa6da4bc7",
+      "link": "https://www.express.co.uk/news/uk/2277711/first-target-attack-against-uk",
+      "title": "'First target' in attack against UK revealed in terrifying 'Black Sky' scenario",
+      "description": "In the digital age, warfare is likely to grow digital - and an expert has said that, in the event of a hostile attack, one system would be the first target",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "cyber attack",
+        "uk (section)",
+        "banking disruption",
+        "uk cyber security",
+        "uk",
+        "black sky scenario",
+        "defence",
+        "critical infrastructure attacks",
+        "cybersecurity"
+      ],
+      "creator": [
+        "maria leticia gomes"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-29 14:23:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-29 14:31:49",
+      "image_url": "https://cdn.images.express.co.uk/img/dynamic/1/237x141/2277711_1.jpg",
+      "video_url": null,
+      "source_id": "expresscouk",
+      "source_name": "Express",
+      "source_priority": 1139,
+      "source_url": "https://www.express.co.uk",
+      "source_icon": "https://i.newsdata.io/expresscouk.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 92.96,
+        "neutral": 5.74,
+        "positive": 1.3
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "social media and internet"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798554180316002094"
+}
