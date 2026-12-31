@@ -1,0 +1,53 @@
+{
+  "groups": {
+    "https://www.zerohedge.com/energy/wti-extends-slide-after-biggest-crude-build-august-spr-ends-2026-down-157-million-barrels": "a",
+    "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html": "b",
+    "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html": "c",
+    "https://biztoc.com/x/39e73962752a74ce": "c",
+    "https://www.ibtimes.com.au/another-tanker-struck-strait-hormuz-shipping-disruption-1882348": "d",
+    "https://www.naturalnews.com/2026-12-30-tankers-take-fire-while-traders-shrug-the-fragile-story-behind-89-oil.html": "e",
+    "https://www.hurriyetdailynews.com/trump-says-iran-desperate-for-deal-as-us-israel-weigh-next-steps-231173": "f",
+    "https://biztoc.com/x/c3611f3e44deca22": "c",
+    "https://www.israelnationalnews.com/flashes/701954": "b",
+    "https://www.israelnationalnews.com/news/439936": "b",
+    "https://biztoc.com/x/6e067c4e25759b2b": "d",
+    "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz": "g",
+    "https://www.theamericanconservative.com/iran-war-day-305-vance-to-meet-israeli-national-security-advisor/": "h",
+    "https://biztoc.com/x/68f5f65947f1f616": "i",
+    "https://gcaptain.com/qatars-lng-fleet-comes-under-mounting-attack-as-hormuz-shipping-crisis-deepens/": "j",
+    "https://www.huffpost.com/entry/oil-prices-steady-traders-weigh-attacks-tankers-in-strait-of-hormuz_n_6b33ab9ee4b08ac8409652d5": "k",
+    "https://www.zerohedge.com/energy/even-if-you-asked-somebody-write-fiction-tanker-boss-marvels-hormuz-crisis-doubles-profits": "l",
+    "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html": "l",
+    "https://biztoc.com/x/6fc140bd6dcb2cfe": "l",
+    "https://investinglive.com/education/how-do-oil-traders-make-money-if-they-don-t-bet-on-price-three-ways-to-profit/": "m",
+    "https://investinglive.com/commodities/tankers-are-being-hit-in-the-gulf-so-why-is-oil-falling/": "n",
+    "https://www.hellenicshippingnews.com/containers-strong-freight-rates-and-rising-newbuilding-activity-fuel-oversupply-concerns/": "o",
+    "https://www.hellenicshippingnews.com/from-hormuz-to-houston-embedded-volatility-shapes-dirty-tanker-freight/": "p",
+    "https://www.zerohedge.com/energy/forget-hormuz-trumps-cuba-strikes-put-caribbean-chokepoints-map": "q",
+    "https://gcaptain.com/10-things-were-watching-in-maritime-heading-into-2027/": "r"
+  },
+  "contradictions": [
+    {
+      "group": "c",
+      "claim_type": "figures",
+      "summary": "Reports of the Wednesday Iranian announcement differ on how many tankers were hit and where: two (one east, one west of Hormuz) versus three, all east of the strait.",
+      "sources": [
+        {
+          "source": "OilPrice.com",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+          "says": "Two tankers that used an unauthorized route exploded, one near Oman's Musandam Peninsula to the east"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/c3611f3e44deca22",
+          "says": "Two tankers exploded and caught fire, one east and the other west of the strait"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/39e73962752a74ce",
+          "says": "Three tankers traveling through the restricted zone east of Hormuz struck mines and caught fire"
+        }
+      ]
+    }
+  ]
+}

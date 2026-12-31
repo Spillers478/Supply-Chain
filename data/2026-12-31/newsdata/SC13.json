@@ -1,0 +1,505 @@
+{
+  "status": "success",
+  "totalResults": 51,
+  "results": [
+    {
+      "article_id": "2a19e4ffbb83da44c361e77f37552c72",
+      "link": "https://www.industrialinfo.com/news/article/five-firms-dominate-latin-american-2027-pharmaceutical-outlook--365887",
+      "title": "Five Firms Dominate Latin American 2027 Pharmaceutical Outlook",
+      "description": "The Final Formulation and API sectors dominate by investment type, with Mexico and Brazil leading by total investment value",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "industrial info resources"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "health",
+        "business",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-31 03:00:25",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 10:12:35",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "industrialinfo",
+      "source_name": "Industrial Info Resources",
+      "source_priority": 853929,
+      "source_url": "https://www.industrialinfo.com",
+      "source_icon": "https://i.newsdata.io/industrialinfo.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.76,
+        "neutral": 14.96,
+        "positive": 84.28
+      },
+      "ai_tag": [
+        "pharma and healthcare",
+        "financial markets"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "ca02f95e0f12fcc2f6a1281bb7e43758",
+      "link": "https://tribuneonlineng.com/local-drug-production-could-cut-cost-of-hypertension-medicines-from-n30000-to-below-n2000-may-baker-ceo/",
+      "title": "Local drug production could cut cost of hypertension medicines from N30,000 to below N2,000 \u2014 May & Baker CEO",
+      "description": "The Managing Director and Chief Executive Officer of May & Baker Nigeria Plc, Pharmacist Patrick Ajaj, speaks with Sade Oguntola about efforts to keep essential medicines affordable The post Local drug production could cut cost of hypertension medicines from N30,000 to below N2,000 \u2014 May & Baker CEO appeared first on Tribune Online.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "hypertension",
+        "health",
+        "local drug production"
+      ],
+      "creator": [
+        "sade oguntola"
+      ],
+      "language": "english",
+      "country": [
+        "nigeria"
+      ],
+      "category": [
+        "health",
+        "business",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-31 00:35:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 01:35:22",
+      "image_url": "https://tribuneonlineng.com/wp-content/uploads/2026/12/Patrick-Ajaj.jpg",
+      "video_url": null,
+      "source_id": "tribuneonlineng",
+      "source_name": "Tribune",
+      "source_priority": 84500,
+      "source_url": "https://tribuneonlineng.com",
+      "source_icon": "https://i.newsdata.io/tribuneonlineng.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.9,
+        "neutral": 2.08,
+        "positive": 97.02
+      },
+      "ai_tag": [
+        "pharma and healthcare",
+        "corporate news"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "5b9a5a2c3c8025fffd2905d10acb1b74",
+      "link": "https://www.qub.ac.uk/courses/postgraduate-research/phd-opportunities/",
+      "title": "PhD Opportunities",
+      "description": "Apply for your research degree at Queen's University Belfast, Russell Group university. Find out more about funded and unfunded PhD projects.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": null,
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "top",
+        "education",
+        "science"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-31 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 01:38:45",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "qub_ac_uk",
+      "source_name": "Queen's University Belfast",
+      "source_priority": 14543,
+      "source_url": "https://www.qub.ac.uk",
+      "source_icon": "https://i.newsdata.io/qub_ac_uk.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.97,
+        "neutral": 90.45,
+        "positive": 6.58
+      },
+      "ai_tag": [
+        "education",
+        "research"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "0d8ffa19767fbdede8aac91f093be0e6",
+      "link": "https://www.mdpi.com/2076-3417/17/1/334",
+      "title": "Applied Sciences, Vol. 17, Pages 334: When Can Analytical Fingerprinting Support Quality Decisions in Pharmaceuticals and Natural Products?",
+      "description": "Analytical fingerprinting provides complementary evidence for pharmaceutical and natural-product authentication, compositional characterization, and quality assessment. However, its suitability for routine quality control depends on the intended analytical decision, representativeness of reference materials, and strength of validation evidence. This critical narrative review examines chromatographic, spectroscopic, mass spectrometric, nuclear magnetic resonance, and DNA-based fingerprinting technologies, emphasizing their analytical capabilities, methodological limitations, and integration with chemometrics and machine learning. Representative experimental studies and regulatory guidance were evaluated according to sample characteristics, reference-population diversity, analytical standardization, validation independence, chemical interpretability, and intended application. Available evidence demonstrates that fingerprinting can support identity screening, adulteration detection, structural characterization, and batch-consistency assessment. Nevertheless, reported classification performance remains dependent on sampling design, sample preparation, instrumental conditions, data preprocessing, and model applicability. High global fingerprint similarity may obscure quantitative differences in quality-relevant constituents, while conventional classifiers may incorrectly accept previously unseen adulterants. Furthermore, statistically discriminating features do not necessarily represent identified compounds or validated quantitative markers. A decision-oriented framework is proposed to distinguish preliminary identity screening, adulteration screening, batch-consistency assessment, and specification-based acceptance. Principles from ICH Q2(R2) and Q14 are mapped onto intended-use validation, including analytical performance characteristics, independent challenge testing, predefined acceptance criteria, method transfer, and lifecycle management. Reliable implementation requires traceable reference materials, standardized analytical procedures, chemically interpretable models, and decision rules reflecting the consequences of false acceptance and false rejection. Fingerprinting should therefore complement established pharmaceutical quality-control procedures rather than independently establish product quality, safety, or therapeutic equivalence. Its transition from exploratory research to routine implementation requires prospective validation, integration with applicable product specifications, confirmatory testing, and sustained performance monitoring within a regulated quality management system.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "analytical fingerprinting",
+        "pharmaceutical quality control",
+        "analytical validation",
+        "natural-product authentication",
+        "machine learning",
+        "risk-based decision-making",
+        "chemometrics",
+        "regulatory implementation"
+      ],
+      "creator": [
+        "aliya nur hasanah",
+        "abdul rohman",
+        "shela salsabila",
+        "muchtaridi muchtaridi",
+        "srie rezeki nur endah",
+        "nur kusaira khairul ikram"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology",
+        "science"
+      ],
+      "datatype": "research",
+      "pubDate": "2026-12-31 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 06:33:43",
+      "image_url": "https://mdpi-res.com/img/journals/applsci-logo-social.png?c706cab522490ca4",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.76,
+        "neutral": 81.14,
+        "positive": 18.1
+      },
+      "ai_tag": [
+        "research",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "6c50f3435f694d57088e4124649c4597",
+      "link": "https://www.bwhealthcareworld.com/article/why-preventive-healthcare-is-the-future-407755",
+      "title": "Why Preventive Healthcare Is The Future - BW Healthcare World",
+      "description": "Tell us about yourself and Dr Trust. My foray into healthcare and life sciences began in 2005, right after I completed my bachelor\u2019s degree in chemical engineering from Purdue University, USA. By 2017, I was ready to fuel my entrepreneurial passion and as a result, started Dr Trust, Nureca. In less than five years, my company has become a leader in the digital healthcare devices. Nureca is a healthcare and wellness company with a product range of over 140 SKUs across different categories. Nureca\u2019s flagship brand is Dr Trust. Our products comply with USFDA, European CE, ROHS and ISO standards and the company has more than 100 design patents. Nureca is a digital first. B2C company and sells through all major ecommerce channels and our website drtrust.in. Dr Trust is a pioneer in health and wellness with patented technologies and innovative solutions, helping users monitor chronic ailments. The company is committed to creating products that support diagnosis, treatment and prevention of illness through monitoring and analysis of health data. According to you, what are the issues and challenges in the current healthcare and pharmaceutical industry in India? Well, the biggest challenges we currently face are in the financial and innovation spheres in India. We lack an environment that allows for stability in terms of prices as well as policies. The constant and sometimes unexpected changes in these two factors hinder potential growth in terms of investment and upcoming innovations that can be game-changing for the industry. It is essential for the government to invest more in India\u2019s talent, manpower and research initiatives to further grow India\u2019s innovative capabilities. Without strong support from the government, it becomes difficult to make significant progress. Another challenge is that the focus on preventive care in India is negligible, and one of the key reasons for this is lack of awareness. Preventive care can be the solution to a lot of issues like financial losses to patients and shorter treatment durations. It has the potential to immensely reduce the burden on the healthcare system in the country, which has quite a limited infrastructure. Lack of awareness further extends to diagnosis, resulting in delayed diagnosis and prolonged treatment processes, adding to the burden on healthcare infrastructure. Despite such an unstable and unregulated environment in the this domain, Dr Trust manages to surpass obsolete medical devices with innovative technology backed by advanced research and manufactured as per stringent USFDA and CE guidelines. This has been made possible by real-world application of extensive R&D and our razor-sharp focus on consistently making available new, ground-breaking technologies and devices for a wider audience. The government recently instructed to bring most commonly used drugs under price control. Do you agree to this price control mechanism? To be perfectly candid, there are both pros and cons to this policy. The high price ranges of cutting-edge medications and often unexplained price hikes in existing drugs have raised concerns over a period of time. With many such treatments, the hike in retail price seems to be governed by existing external market conditions, rather than the cost and resources it took to make improvements to these. In an environment where such concerns are being voiced, it is important to measure a price hike based on increased value offered to a patient or consumer in terms of improved medical outcomes as opposed to external factors. However, one of the major negative consequences is the stagnation of pharmaceutical R&D. And as I already mentioned above, research and innovation is crucial in pharmaceutical advancements, but is also an expensive and time-consuming process that plays a major factor in the resulting higher retail costs, especially of branded medicines. So essentially, price control takes away capital from areas of growth and development of some higher priced novel treatment options and devices that could potentially offer greater benefits over existing drugs. Do you think cost cutting in medical equipment and pharma has a potential effect on the quality of trained human resources? Of course, to a certain extent it does affect the quality of trained human resources. India is rich in both capable, innovative talent that can bring leading-edge changes in the treatments and technology available in the industry, as well as the manpower it would take to execute these new technologies. As cost cutting distracts capital away from critical R&D required to make such progress, it also takes away a chunk of financial capital that can be used to efficiently train essential human resources as well as to introduce newer revolutionary technologies that would reduce the dependency on human resources - like AI and Big Data Analytics. Technologies like this could be used for advanced research, maintaining records, epidemic predictions and even remote monitoring - which would prove to be ground-breaking in today\u2019s pandemic scenario. Better human resources management are essential to achieve better access to healthcare, but obstacles like constraints on budgets because of cost-cutting affects the quality of available trained personnel. During COVID, we got to know about India's dependency on China for API and in 2014 India's national security advisor Ajit Doval had also warned calling it national security threat - what suggestions would you give regarding this so that India is able to reduce the dependency? Almost 70 per cent of our imported Active Pharmaceutical Ingredients are from China, and from an economic and political standpoint, it is not in India\u2019s national interest to continue seeking this kind of crucial support from China. Two factors could potentially reduce this dependency significantly - the first being to develop and strengthen domestic resources to sustain the unstable healthcare environment of our country. As stated earlier, government support could prove to be significantly helpful in terms of utility costs like water, power, steam, land and finance. Simplifying regulations and policies could also aid tremendously in companies being allowed to produce APIs, without having to procure the key starting materials from China. Secondly, dispersing the imported APIs and procuring from several other countries as opposed to majorly from China is another key factor that could help redirect complete dependence on China, especially in the pandemic situation where efforts are consistently being made to halt or reduce any imports from there. What is your forecast regarding India's healthcare system in the near future? What kind of improvements do you expect to see in the healthcare functionality? The Indian healthcare industry is one of the fastest growing and largest in the global markets. It is expected to reach 132 billion US dollars by 2023 and this growth will be driven by increasing economic growth in India, a strong upward trend in the US market, an increase in the introduction of innovative yet cost-efficient products as well as an increased grasp on other international consumer markets. India's healthcare market will evolve and the focus will shift from curative to preventative and pre-diagnostic healthcare. This growth period will also see a significant expansion of miniaturised diagnostics and home-testing in addition to diagnostic centres and testing facilities, in the medical services and equipment segment. The government also aims to increase healthcare spending to 3 per cent of the GDP by then, and is also taking certain initiatives to promote the Indian healthcare industry, creating opportunities for players like us in the medical devices industry. While these significant shifts take place, Dr Trust will continue to work tirelessly on bringing newer, accessible and innovative medical devices and technologies to our platform, and work towards expanding the existing company\u2019s portfolio. Future outlook for Dr Trust. We believe that as a company we have the responsibility to make positive, meaningful impact in the industries we serve and to the communities in which we operate. One of our products Dr Trust - Pulse oximeter was of tremendous importance as our country and the world fought the pandemic. We are humbled to be able to do our bit in supporting the efforts towards recovery. We have tried our best to ensure availability and accessibility of our products during the pandemic. In future, we envisage enabling our customers to monitor chronic and acute ailments in real time from the convenience of their home. Today, our flagship brands offer over 150 SKUs in different categories via online channel partners. At present, we hold over 100 design patents. As we move into a future where healthcare and its management will be more crucial than ever, we are poised to become a leading, trusted partner through our hero portfolio brands \u2013 Dr Trust, Dr Physio and Trumom. Our growing range of connected devices is well entrenched in IoT and easy to sync with smart devices, while our health app provides secure consolidation of data. We are moving towards creating a safe digital ecosystem for our users that will be well integrated to manage our customers\u2019 needs at the click of a button. Our ecosystem will encompass real time monitoring, doctors on standby, along with nudges from Dr Trust that remind customers about the importance of diet, supplements, and fitness. It also includes timely reminders for taking medications, and a huge library of content educating our customers on diseases as well as providing general awareness about health and fitness. The entire digital integration is backed by exclusive Dr Trust, Dr Physio and Trumom products as well as our next-generation AI platform. Our platform will have more partners over the period which will make it a one-stop,\u2026",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": null,
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "health",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-30 22:56:11",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 14:33:00",
+      "image_url": "https://static.businessworld.in/1633602209_URLU19_AG.jpg",
+      "video_url": null,
+      "source_id": "bwhealthcareworld",
+      "source_name": "Businessworld Healthcare World",
+      "source_priority": 99999999,
+      "source_url": "https://www.bwhealthcareworld.com",
+      "source_icon": "https://i.newsdata.io/bwhealthcareworld.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.78,
+        "neutral": 1.4,
+        "positive": 97.82
+      },
+      "ai_tag": [
+        "pharma and healthcare"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "ace5552e171c6f977918d75f9362de87",
+      "link": "https://kmph.com/news/nation-world/covid-19-tripledemic-indoor-masking-flu-rsv-hospitalizations-rising-pandemic-coronavirus-season-influenza-winter-booster-shots-vaccines-emergency-rooms-overwhelmed-drug-cold-medicine-shortage-dmv",
+      "title": "Health officials considering revisit of indoor masking due to 'tripledemic'",
+      "description": "Public health officials are once again considering a revisit of indoor masking, as three highly contagious respiratory viruses dangerously pick up steam.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "influenza vaccine",
+        "united states",
+        "news",
+        "influenza",
+        "root",
+        "the american nurses association",
+        "health",
+        "flu pandemic",
+        "inc.",
+        "local",
+        "vaccines",
+        "newsletter daily",
+        "deprecated coronavirus",
+        "features",
+        "rtt",
+        "flu season",
+        "deprecated  coronavirus",
+        "nation & world",
+        "medicine",
+        "medical specialties"
+      ],
+      "creator": [
+        "john gonzalez | 7news staff"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "health",
+        "environment",
+        "top"
+      ],
+      "datatype": "multimedia",
+      "pubDate": "2026-12-30 22:13:04",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-30 22:40:06",
+      "image_url": "https://kmph.com/resources/media/812cdc01-e81c-46d3-b765-9b197bec233f-jumbo16x9_c03d905360f94f2c9a65f7cc0ca818f3large16x9_AP21272690295261.jpg?1670834939232",
+      "video_url": "https://sinclair-vod-assets.sinclairstoryline.com/b61fa16c5d064a75813c9d087925d0f1/b61fa16c5d064a75813c9d087925d0f1.mp4",
+      "source_id": "kmph",
+      "source_name": "Kmph News",
+      "source_priority": 110762,
+      "source_url": "https://kmph.com",
+      "source_icon": "https://i.newsdata.io/kmph.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 24.62,
+        "neutral": 74.08,
+        "positive": 1.3
+      },
+      "ai_tag": [
+        "diseases",
+        "pollution"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "e84cbb8c69f54ad2bac0cc41e8d37c5e",
+      "link": "https://en.sedaily.com/world/2026/12/31/chinese-expert-sees-drug-ingredients-as-stronger-card-than",
+      "title": "Chinese Expert Sees Drug Ingredients as Stronger Card Than Rare Earths",
+      "description": "A Chinese expert says pharmaceutical ingredients and transformers, not rare earths, are Beijing's strongest cards against U.S. chip export controls.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "world"
+      ],
+      "creator": [
+        "park yoon-sun"
+      ],
+      "language": "english",
+      "country": [
+        "south korea"
+      ],
+      "category": [
+        "health",
+        "top"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-30 21:06:17",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-30 21:43:25",
+      "image_url": "https://wimg.sedaily.com/news/cms/2026/12/30/news-p.v1.20261230.57a0ecd819b74e9ba60df177c46a22c0_P1.png",
+      "video_url": null,
+      "source_id": "sedaily",
+      "source_name": "\uc11c\uc6b8\uacbd\uc81c",
+      "source_priority": 991635,
+      "source_url": "https://www.sedaily.com",
+      "source_icon": "https://i.newsdata.io/sedaily.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 8.99,
+        "neutral": 35.28,
+        "positive": 55.73
+      },
+      "ai_tag": [
+        "pharma and healthcare"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "6e155e6e6fb731e5e22bcddd828c85ea",
+      "link": "https://www.abnewswire.com/pressreleases/seven-key-tips-help-buyers-make-informed-bulk-turmeric-curcumin-purchases_858996.html",
+      "title": "Seven Key Tips Help Buyers Make Informed Bulk Turmeric Curcumin Purchases",
+      "description": null,
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "admin"
+      ],
+      "language": "english",
+      "country": [
+        "germany",
+        "india",
+        "australia",
+        "france",
+        "united states of america",
+        "china",
+        "canada",
+        "united kingdom"
+      ],
+      "category": [
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-30 20:51:04",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-30 22:16:39",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "abnewswire",
+      "source_name": "Abnewswire",
+      "source_priority": 2344368,
+      "source_url": "https://www.abnewswire.com",
+      "source_icon": "https://i.newsdata.io/abnewswire.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.97,
+        "neutral": 17.24,
+        "positive": 81.79
+      },
+      "ai_tag": [
+        "fmcg",
+        "cryptocurrencies"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "242624fd85ff2e1d41e27a91c2ff7ee2",
+      "link": "https://www.abnewswire.com/pressreleases/certified-nanosuspension-company-overcoming-bcs-class-ii-and-iv-barriers_858957.html",
+      "title": "Certified Nanosuspension Company Overcoming BCS Class II and IV Barriers",
+      "description": null,
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "admin"
+      ],
+      "language": "english",
+      "country": [
+        "germany",
+        "australia",
+        "canada",
+        "india",
+        "united states of america",
+        "france",
+        "china",
+        "united kingdom"
+      ],
+      "category": [
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-30 20:08:01",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-30 21:15:30",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "abnewswire",
+      "source_name": "Abnewswire",
+      "source_priority": 2344368,
+      "source_url": "https://www.abnewswire.com",
+      "source_icon": "https://i.newsdata.io/abnewswire.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 3.78,
+        "neutral": 11.83,
+        "positive": 84.39
+      },
+      "ai_tag": [
+        "pollution",
+        "health and fitness"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "48f24f622ee1be80e9415c06ca4f42c4",
+      "link": "https://www.abnewswire.com/pressreleases/selecting-a-high-quality-analytical-services-solutions-provider_858955.html",
+      "title": "Selecting a High Quality Analytical Services Solutions Provider",
+      "description": null,
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "admin"
+      ],
+      "language": "english",
+      "country": [
+        "germany",
+        "australia",
+        "canada",
+        "india",
+        "united states of america",
+        "france",
+        "china",
+        "united kingdom"
+      ],
+      "category": [
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-30 20:07:03",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-30 21:15:30",
+      "image_url": null,
+      "video_url": null,
+      "source_id": "abnewswire",
+      "source_name": "Abnewswire",
+      "source_priority": 2344368,
+      "source_url": "https://www.abnewswire.com",
+      "source_icon": "https://i.newsdata.io/abnewswire.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 2.25,
+        "neutral": 32.28,
+        "positive": 65.47
+      },
+      "ai_tag": [
+        "research",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798661223009127755"
+}
