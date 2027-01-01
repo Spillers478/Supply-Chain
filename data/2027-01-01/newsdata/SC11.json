@@ -1,0 +1,527 @@
+{
+  "status": "success",
+  "totalResults": 42,
+  "results": [
+    {
+      "article_id": "991500c70d0e1e787e9bb87754ece30f",
+      "link": "https://hackernoon.com/learn-ai-agent-308-blog-posts-ranked-by-reader-interest",
+      "title": "Learn AI Agent: 308 Blog Posts Ranked by Reader Interest",
+      "description": "Learn everything you need to know about AI Agent via these 308 free HackerNoon blog posts, ranked by reader interest.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "ai-agent",
+        "learn",
+        "learn-ai-agent"
+      ],
+      "creator": [
+        "learn repo"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "blog",
+      "pubDate": "2027-01-01 03:00:09",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 11:01:36",
+      "image_url": "https://cdn.hackernoon.com/images/github/ai-agent-803.png",
+      "video_url": null,
+      "source_id": "hackernoon",
+      "source_name": "Hackernoon",
+      "source_priority": 9198,
+      "source_url": "https://hackernoon.com",
+      "source_icon": "https://i.newsdata.io/hackernoon.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.98,
+        "neutral": 58.69,
+        "positive": 40.33
+      },
+      "ai_tag": [
+        "artificial intelligence",
+        "social media and internet"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "f8ae8f3f291ab380a11f93abbeb3a3e0",
+      "link": "https://dev.to/_eb0609572b9efcf27472066/public-origin-vs-restricted-origin-reverse-proxy-waf-triage-for-support-portals-4cdm",
+      "title": "Public Origin vs Restricted Origin: Reverse Proxy WAF Triage for Support Portals",
+      "description": "An exposed support portal deserves immediate attention during ransomware initial-access triage. It combines internet reachability, authenticated workflows, and potentially sensitive attachments. An attacker may probe vulnerable application routes, try stolen credentials, or abuse an upload feature. If access succeeds, the portal can become a starting point for further compromise. The first configuration decision is whether the application server remains publicly reachable after a WAF is introduced. Both arrangements can make the normal portal URL work. Only one establishes a network boundary that requires public requests to pass through inspection. SafeLine documents its application protection model as an HTTP/HTTPS reverse proxy: it receives requests and forwards traffic to the configured upstream application. Its application setup uses a domain, listening port, and upstream address, followed by resolving the application domain to the SafeLine server. These are routing settings; the documented setup should not be treated as proof that every alternative route to the origin has been closed. Source: SafeLine application configuration Choice A: Route the hostname through the WAF but keep the origin public In this arrangement, visitors using the expected hostname reach the WAF, while the original application address remains accessible from the internet. This can be a temporary migration state, especially when an owner has not finished identifying integrations or changing network rules. Its weakness is incomplete coverage. An attacker who discovers another reachable application address may send requests through a path that bypasses WAF inspection. The defender may see suspicious application requests without corresponding WAF records. That discrepancy is a reason to investigate routing, although it is not conclusive by itself: logging gaps, time differences, and retention settings can also explain missing records. Concrete checks follow: Inventory public addresses, alternate hostnames, IPv6 exposure, and application listener ports. Review firewall and cloud network rules for routes that permit direct public access. Compare application access records with WAF observations over the same time window. Verify reachability from an authorized external test location using benign requests. Do not infer complete coverage merely because the main hostname displays a WAF response. That establishes behavior for one route. Choice B: Route through the WAF and restrict origin ingress Here, network controls limit application ingress to the intended proxy path and explicitly required operational connections. The exact rules depend on the hosting environment; this is a network design recommendation, not a claim that SafeLine configures those controls automatically. This arrangement creates a clearer triage boundary. For internet traffic using that boundary, defenders can compare what reached the proxy with what reached the application. Exceptions become a finite inventory to investigate rather than an unknown set of public listeners. Before restricting ingress, identify legitimate dependencies: monitoring, identity callbacks, support integrations, and administrative access. Confirm their actual connection paths. A browser-based identity redirect, for example, does not necessarily require an identity provider to connect directly to the origin. Then validate normal support work: login, ticket submission, attachment upload, password recovery, and any documented integration callbacks. Keep a rollback procedure that restores the previous network rules without losing incident evidence. Turn observations into incident decisions A blocked request shows an attempted interaction. It does not establish successful exploitation, and it does not prove the portal was uncompromised before protection began. Build a timeline from available proxy records, application logs, authentication events, and host telemetry. Look for unexpected successful logins, new privileged users, unusual uploads, changed application files, and unexplained outbound connections. Preserve relevant evidence before making changes that could destroy it. If evidence indicates compromise, isolate affected systems and follow incident-response procedures. Adding a WAF does not remove an existing web shell or invalidate stolen sessions. Patch or otherwise remediate the vulnerable application, and address credentials and sessions according to the incident findings. SafeLine lists IP-based rate limiting, CAPTCHA challenges, and authentication challenges among its capabilities. Those controls may be relevant to repeated login attempts or automated traffic, but their suitability depends on the portal workflow. Test legitimate users and machine clients before enabling challenges. Source: SafeLine capabilities Which placement should a security owner prefer? Prefer a restricted origin when operational dependencies permit it. A publicly reachable origin can leave an inspection bypass, so document any temporary exception with an owner and a removal deadline. Does changing DNS close direct access to the application? No. DNS changes where a hostname resolves. Separate network controls determine whether the original address and application ports remain reachable. Can a quiet WAF establish that ransomware actors never gained access? No. Requests may predate deployment, use another route, or involve valid credentials. Evaluate application, identity, and host evidence alongside WAF observations. What should happen when WAF and application records disagree? Check timestamps, retention, logging coverage, and request paths first. If direct ingress is confirmed, restrict it after validating dependencies, then repeat benign reachability checks and preserve the earlier records for investigation. SafeLine has surpassed 700,000 installations worldwide as of September 30, 2026. SafeLine website: https://ly.cyberserval.tech/bvK1BAV Demo: https://demo.waf.chaitin.com:9443/statistics Official docs: https://docs.waf.chaitin.com/en/home GitHub: https://github.com/chaitin/SafeLine",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "reverseproxy",
+        "ransomware",
+        "triage",
+        "waf"
+      ],
+      "creator": [
+        "\u79be"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 02:21:56",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 02:30:33",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fr2miynlyvnrjp2jm0ysj.png",
+      "video_url": null,
+      "source_id": "devto",
+      "source_name": "Dev Community",
+      "source_priority": 3727,
+      "source_url": "https://dev.to",
+      "source_icon": "https://i.newsdata.io/devto.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 3.22,
+        "neutral": 94.56,
+        "positive": 2.22
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "c9a8351a6c52db29c4596ccfe14a1462",
+      "link": "https://www.algemeiner.com/2026/12/31/synagogues-water-utilities-10-ways-iran-waged-global-shadow-war-2026/",
+      "title": "From Synagogues to Water Utilities: 10 Ways Iran Waged a Global Shadow War in 2026",
+      "description": "From a boil-water advisory in the US state of Georgia to at least 15 fires in France and a wave...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "iranian-backed groups",
+        "iran terrorism",
+        "iran sabotage",
+        "iran",
+        "world",
+        "iranian hackers",
+        "iran cyberattacks"
+      ],
+      "creator": [
+        "debbie weiss"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "politics",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 01:15:38",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 01:16:21",
+      "image_url": "https://www.algemeiner.com/wp-content/uploads/2026/03/2026-03-25T084516Z_2_LYNXMPEM2O0CM_RTROPTP_4_BRITAIN-POLICE-1.jpg",
+      "video_url": null,
+      "source_id": "algemeiner",
+      "source_name": "The Algemeiner",
+      "source_priority": 2343735,
+      "source_url": "https://www.algemeiner.com",
+      "source_icon": "https://i.newsdata.io/algemeiner.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 52.06,
+        "neutral": 47.03,
+        "positive": 0.91
+      },
+      "ai_tag": [
+        "natural disasters",
+        "conflicts & war"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "90668ed17cdb643a97abac0458cc1c00",
+      "link": "https://completeaitraining.com/newsletter/daily-ai-for-work-pulse-1st-of-january-2/",
+      "title": "Daily 'AI for Work' Pulse: 1st of January",
+      "description": "Big Friday update! 5 new AI tools and 39 AI news articles. Wrap up your week strong with a few fresh finds and a quick look at what's been moving.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "newsletter"
+      ],
+      "creator": [
+        "jeroen erne"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 10:11:32",
+      "image_url": "https://cdn.completeaitraining.com/newsletters/newsletter_2027-01-01_ghostwebsite.png",
+      "video_url": null,
+      "source_id": "completeaitraining",
+      "source_name": "Complete Ai Training",
+      "source_priority": 489217,
+      "source_url": "https://completeaitraining.com",
+      "source_icon": "https://i.newsdata.io/completeaitraining.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.76,
+        "neutral": 12.97,
+        "positive": 86.27
+      },
+      "ai_tag": [
+        "artificial intelligence",
+        "social media and internet"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "caa1ce8e092ff0af23d4c697480e9c88",
+      "link": "https://www.mdpi.com/1424-8220/27/1/218",
+      "title": "Sensors, Vol. 27, Pages 218: Cross-Network Transfer Learning for Intrusion Detection in Heterogeneous IoT Environments",
+      "description": "Internet of Things (IoT) networks have expanded rapidly in recent years. However, this expansion introduces significant security challenges due to the use of lightweight protocols, resource-constrained devices, and heterogeneous network environments. Although Intrusion Detection Systems (IDSs) have been widely adopted to identify abnormal activities and cyberattacks in traditional networks, their performance often degrades when deployed across heterogeneous IoT environments with diverse traffic characteristics. This study proposes a cross-network transfer learning framework for IoT intrusion detection based on a hybrid Convolutional Neural Network\u2013Long Short-Term Memory (CNN-LSTM) model, which captures both spatial and temporal patterns from network flows. The framework leverages transfer learning (TL) to improve model generalization and alleviate overfitting caused by the limited availability of labeled and diverse IoT data. Specifically, the model is pretrained on the CIC-IDS2017 dataset, finetuned using four representative IoT datasets, namely MQTT-IoT, Aposemat IoT-23, CIC-IoT-2022, and ToN-IoT, and evaluated using split-at-dataset cross-validation. Experimental results for the proposed 2D-CNN-LSTM architecture demonstrate that initializing the model with pretrained weights from CIC-IDS2017, freezing the first CNN block, and finetuning the second CNN block, LSTM, and dense layers increased the average F1-score from 0.412 to 0.564 across the four target IoT datasets. This result demonstrates the potential of transferring learned representations from traditional network traffic to heterogeneous IoT environments. However, the effectiveness of transfer learning varies across target datasets and classifier architectures, with negative transfer observed in some configurations, indicating that knowledge transfer does not consistently improve detection performance.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "intrusion detection system",
+        "deep transfer learning",
+        "internet of things",
+        "anomaly detection"
+      ],
+      "creator": [
+        "murtadha d. hssayeni",
+        "imadeldin mahgoub"
+      ],
+      "language": "english",
+      "country": [
+        "switzerland"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "research",
+      "pubDate": "2027-01-01 00:00:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 05:33:29",
+      "image_url": "https://mdpi-res.com/img/journals/sensors-logo-social.png?e6c5d1b63c26048a",
+      "video_url": null,
+      "source_id": "mdpi",
+      "source_name": "Multidisciplinary Digital Publishing Institute",
+      "source_priority": 29133,
+      "source_url": "https://www.mdpi.com",
+      "source_icon": "https://i.newsdata.io/mdpi.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.04,
+        "neutral": 91.51,
+        "positive": 7.45
+      },
+      "ai_tag": [
+        "telecom",
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "d59b54c2dfadca039113fda98a578b62",
+      "link": "https://www.xda-developers.com/empty-sata-ports-old-laptop-drive-backup/",
+      "title": "Your PC's empty SATA ports can hold a whole backup system, and old laptop drives are perfect for it",
+      "description": "An old 500GB laptop drive became my free backup solution.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "storage",
+        "hard drive"
+      ],
+      "creator": [
+        "abid ahsan shanto"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-31 21:30:23",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 21:30:36",
+      "image_url": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/09/hard-drive-with-screen-in-background.jpg",
+      "video_url": null,
+      "source_id": "xda_developers",
+      "source_name": "Xda-developers",
+      "source_priority": 2528,
+      "source_url": "https://www.xda-developers.com",
+      "source_icon": "https://i.newsdata.io/xda_developers.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 1.6,
+        "neutral": 8.4,
+        "positive": 90.0
+      },
+      "ai_tag": [
+        "e-commerce",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "89c019f6d30c51f48d2620e1c582ae16",
+      "link": "https://www.news.com.au/technology/online/hacking/digital-pearl-harbor-experts-warn-catastrophic-ai-cyber-attack-could-cripple-critical-infrastructure/news-story/78a928c661c5cbb6a74454872161b344",
+      "title": "World told to prepare for \u2018digital Pearl Harbor\u2019",
+      "description": null,
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "these super-analytical bundles",
+        "the worst attack",
+        "war",
+        "malicious phishing",
+        "human overlords",
+        "our cyber force",
+        "georgetown university centre",
+        "our financial systems",
+        "its recent shareholder float prospectus",
+        "our new appwhich",
+        "a surprise.it",
+        "\u2018digital pearl harbor",
+        "the next generations",
+        "the next four to six months",
+        ".the latest evolutions",
+        "their radical new weapons",
+        "the security",
+        "unseen war",
+        "cisa",
+        "a successful 1940 surprise attack"
+      ],
+      "creator": [
+        "jamie seidel"
+      ],
+      "language": "english",
+      "country": [
+        "australia"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-31 19:07:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 10:31:05",
+      "image_url": "https://content.api.news/v3/images/bin/f6c3ee07629b63e72fd6aa8438fce887",
+      "video_url": null,
+      "source_id": "news",
+      "source_name": "News",
+      "source_priority": 3657,
+      "source_url": "https://www.news.com.au",
+      "source_icon": "https://i.newsdata.io/news.sk.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 93.5,
+        "neutral": 5.68,
+        "positive": 0.82
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity",
+        "telecom"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "4ef4c35cec98251948838089b7016689",
+      "link": "https://www.techtimes.com/articles/333212/20261231/china-publishes-spy-rules-classing-foreign-controlled-firms-overseas-organizations.htm",
+      "title": "China Publishes Spy Rules Classing Foreign-Controlled Firms as Overseas Organizations",
+      "description": "China counter-espionage law rules published December 30 will treat organizations that overseas bodies actually control as overseas organizations from February 1, 2027. The regulation also spells out data and technical help that internet and telecom providers must give investigators, names AI and drones in one clause, and sets counter-espionage duties for employers.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "legal"
+      ],
+      "creator": [
+        "terrence hill"
+      ],
+      "language": "english",
+      "country": [
+        "united kingdom"
+      ],
+      "category": [
+        "top",
+        "politics"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-31 15:02:17",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 15:05:32",
+      "image_url": "https://d.techtimes.com/en/full/427177/ai.jpg",
+      "video_url": null,
+      "source_id": "techtimes",
+      "source_name": "Techtimes",
+      "source_priority": 96186,
+      "source_url": "https://www.techtimes.com",
+      "source_icon": "https://i.newsdata.io/techtimes.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 79.4,
+        "neutral": 14.87,
+        "positive": 5.73
+      },
+      "ai_tag": [
+        "government",
+        "national security"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "f1e0fdeed1a1be47abd031824e44ff5c",
+      "link": "https://techcentral.co.za/geopolitical-risks-2027-investors-war-hacks-ai/289951/",
+      "title": "Wars, hacks and the AI race top investors\u2019 worries for 2027",
+      "description": "Investors enter 2027 worried about the Iran war, a bigger cyberattack and an AI shock.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "news",
+        "investment",
+        "dario amodei",
+        "opto investments",
+        "easterly eab",
+        "annex wealth management",
+        "brian jacobsen",
+        "jake miller",
+        "blackrock",
+        "ruffer",
+        "sections",
+        "oliver shale",
+        "donald trump",
+        "arnim holzer",
+        "sonu varghese",
+        "deutsche bank",
+        "joe zidle",
+        "anthropic",
+        "cresset",
+        "discovery"
+      ],
+      "creator": [
+        "agency staff"
+      ],
+      "language": "english",
+      "country": [
+        "south africa"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-31 11:58:21",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 12:07:34",
+      "image_url": "https://techcentral.co.za/wp-content/uploads/2026/12/re-Traders-1500x800-1.jpg",
+      "video_url": null,
+      "source_id": "techcentral_sa",
+      "source_name": "Techcentral",
+      "source_priority": 156037,
+      "source_url": "https://techcentral.co.za",
+      "source_icon": "https://i.newsdata.io/techcentral_sa.jpg",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 27.53,
+        "neutral": 71.4,
+        "positive": 1.07
+      },
+      "ai_tag": [
+        "cybercrime and cybersecurity"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "d44cf8f41a0c83b05f66abd3b857cbce",
+      "link": "https://www.ncnonline.net/year-end-special-2026-industry-leaders-reflect-on-a-year-of-innovation-transformation-opportunities-for-2027/",
+      "title": "Year-End Special 2026 \u2013 Industry Leaders Reflect on a Year of Innovation, Transformation & Opportunities for 2027",
+      "description": "As we bid farewell to 2026, the technology industry looks back at a year filled with innovation, transformation and remarkable milestones. In this special NCN Year-End Story, industry leaders share their key experiences, major achievements and valuable insights while reflecting on emerging trends and opportunities shaping the road ahead in 2027. Mr. Vijay Sharma, Managing [\u2026] The post Year-End Special 2026 \u2013 Industry Leaders Reflect on a Year of Innovation, Transformation & Opportunities for 2027 appeared first on NCN Online.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "news in brief",
+        "top 2 news",
+        "year of innovation",
+        "story",
+        "year-end special 2026",
+        "hot news",
+        "industry leaders",
+        "transformation",
+        "ncn",
+        "opportunities for 2027"
+      ],
+      "creator": [
+        "ncn online"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2026-12-31 10:00:37",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2026-12-31 13:37:14",
+      "image_url": "https://www.ncnonline.net/wp-content/uploads/2026/12/Year-End-Special-2026-Industry-Leaders-Reflect-on-a-Year-of-Innovation-Transformation-Opportunities-for-2027-1.jpg",
+      "video_url": null,
+      "source_id": "ncnonline_net",
+      "source_name": "National Catholic News",
+      "source_priority": 627672,
+      "source_url": "https://www.ncnonline.net",
+      "source_icon": "https://i.newsdata.io/ncnonline_net.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 2.12,
+        "neutral": 66.98,
+        "positive": 30.9
+      },
+      "ai_tag": [
+        "technology"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798711237641976314"
+}

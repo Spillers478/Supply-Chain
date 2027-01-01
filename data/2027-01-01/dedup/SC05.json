@@ -1,0 +1,53 @@
+{
+  "groups": {
+    "https://www.zerohedge.com/markets/futures-slide-oil-and-copper-soar-trump-rings-out-2026-iran-strike-threat-metal-tariffs": "a",
+    "https://www.tradewindsnews.com/containers/container-rates-climb-on-renewed-trade-uncertainty-after-us-china-tariff-truce/2-1-2094427": "d",
+    "https://finance.yahoo.com/economy/policy/articles/trump-signs-chinese-car-ban-040150133.html": "c",
+    "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/": "a",
+    "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/": "b",
+    "https://biztoc.com/x/633edbc438ba5971": "a",
+    "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981": "a",
+    "https://nypost.com/2026/12/31/business/trump-slaps-15-tariff-on-copper-imports-starting-new-years-day-heres-what-could-get-more-expensive/": "a",
+    "https://www.thehindubusinessline.com/economy/trump-imposes-additional-tariffs-on-refined-copper-imports-india-impact-negligible/article71877191.ece": "a",
+    "https://www.newser.com/story/402549/us-tariff-sparks-record-surge-in-copper-prices.html": "a",
+    "https://newsable.asianetnews.com/business/india-revises-customs-duties-on-uk-imports-under-new-trade-agreement-articleshow-q0bg4oy": "e",
+    "https://biztoc.com/x/f1d12e579e8e0c03": "a",
+    "https://biztoc.com/x/061ca7469dedfc6f": "a",
+    "https://biztoc.com/x/e8be7f484d17dfb2": "a",
+    "https://www.thehindubusinessline.com/economy/new-year-to-see-fresh-tariff-cuts-under-four-ftas-tighter-e-commerce-rules/article71876857.ece": "f",
+    "https://www.livemint.com/industry/manufacturing/us-copper-tariffs-may-raise-costs-for-indian-manufacturers-unsettle-supply-chains-11798706975153.html": "a",
+    "https://biztoc.com/x/b3e53dc2fabfea66": "a",
+    "https://biztoc.com/x/240c3d6885f74671": "b",
+    "https://biztoc.com/x/f321962b7da42bde": "a",
+    "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217": "a",
+    "https://www.yahoo.com/news/politics/articles/trump-signs-legislation-ban-chinese-031355373.html": "c",
+    "https://www.stcatharinesstandard.ca/politics/federal/trump-canada-tariffs-live/article_af490388-d9de-5f30-acf6-6ca33be5c5c6.html": "b",
+    "https://www.thespec.com/politics/federal/trump-canada-tariffs-live/article_90ad8f87-f62b-5a9b-a1c3-f4d73adac5c9.html": "b",
+    "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/": "b",
+    "https://vietnamnews.vn/economy/1807657/explainer-what-businesses-need-to-know-about-viet-nam-s-new-c-o-rules.html": "g"
+  },
+  "contradictions": [
+    {
+      "group": "b",
+      "claim_type": "figures",
+      "summary": "Sources disagree on the new US tariff rate on Canadian vehicles and auto parts: 35% versus 50%.",
+      "sources": [
+        {
+          "source": "Supply Chain Dive",
+          "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+          "says": "Trump signed a proclamation raising tariffs on Canadian passenger vehicles and parts to 35%"
+        },
+        {
+          "source": "Rte.ie",
+          "url": "https://www.rte.ie/news/2027/0101/1604444-canadian-vehicles/",
+          "says": "Tariffs on Canadian vehicles and auto parts are raised from 25% to 35%"
+        },
+        {
+          "source": "Biztoc.com",
+          "url": "https://biztoc.com/x/240c3d6885f74671",
+          "says": "A Friday deadline could raise US tariffs on Canadian vehicles and some auto parts to 50 percent"
+        }
+      ]
+    }
+  ]
+}

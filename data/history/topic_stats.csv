@@ -434,3 +434,18 @@ date,topic_id,topic_label,retrieved,kept_here,moved_out,discarded,unclassified,d
 2026-12-31,SC13,Pharmaceutical & Medical Supply,12,1,1,10,0,1,1,ok
 2026-12-31,SC14,Supplier & Carrier Insolvency,12,6,0,6,0,6,1,ok
 2026-12-31,SC15,Industrial Labor Actions,14,1,3,10,0,1,1,ok
+2027-01-01,SC01,Shipping Chokepoints & Maritime Disruption,25,16,5,4,0,20,1,ok
+2027-01-01,SC02,Disasters Hitting Production & Logistics,17,2,0,15,0,2,1,ok
+2027-01-01,SC03,"Ports, Rail & Trucking Disruption",11,0,4,7,0,0,1,ok
+2027-01-01,SC04,"Sanctions, Export Controls & Entity Listings",25,11,5,9,0,16,1,ok
+2027-01-01,SC05,Tariffs & Trade Policy,25,18,1,6,0,25,1,ok
+2027-01-01,SC06,Critical Minerals & Rare Earths,24,11,6,7,0,12,1,ok
+2027-01-01,SC07,Semiconductors & Electronics,25,8,9,8,0,10,1,ok
+2027-01-01,SC08,Energy & Fuel Supply,25,7,5,13,0,11,1,ok
+2027-01-01,SC09,"Food, Fertilizer & Agricultural Supply",10,1,0,9,0,2,1,ok
+2027-01-01,SC10,Plant Incidents & Force Majeure,13,3,4,6,0,3,1,ok
+2027-01-01,SC11,Cyberattacks on Logistics & Manufacturing,10,0,0,10,0,0,1,ok
+2027-01-01,SC12,Defense Industrial Base,12,4,0,8,0,4,1,ok
+2027-01-01,SC13,Pharmaceutical & Medical Supply,12,4,0,8,0,4,1,ok
+2027-01-01,SC14,Supplier & Carrier Insolvency,10,4,0,6,0,4,1,ok
+2027-01-01,SC15,Industrial Labor Actions,10,2,1,7,0,2,1,ok

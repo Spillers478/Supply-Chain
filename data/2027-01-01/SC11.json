@@ -1,0 +1,116 @@
+{
+  "status": "ok",
+  "totalResults": 0,
+  "articles": [
+    {
+      "title": "Learn AI Agent: 308 Blog Posts Ranked by Reader Interest",
+      "url": "https://hackernoon.com/learn-ai-agent-308-blog-posts-ranked-by-reader-interest",
+      "description": "Learn everything you need to know about AI Agent via these 308 free HackerNoon blog posts, ranked by reader interest.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Hackernoon"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "Public Origin vs Restricted Origin: Reverse Proxy WAF Triage for Support Portals",
+      "url": "https://dev.to/_eb0609572b9efcf27472066/public-origin-vs-restricted-origin-reverse-proxy-waf-triage-for-support-portals-4cdm",
+      "description": "An exposed support portal deserves immediate attention during ransomware initial-access triage. It combines internet reachability, authenticated workflows, and potentially sensitive attachments. An attacker may probe vulnerable application routes, try stolen credentials, or abuse an upload feature. If access succeeds, the portal can become a starting point for further compromise. The first configuration decision is whether the application server remains publicly reachable after a WAF is introduced. Both arrangements can make the normal portal URL work. Only one establishes a network boundary that requires public requests to pass through inspection. SafeLine documents its application protection model as an HTTP/HTTPS reverse proxy: it receives requests and forwards traffic to the configured upstream application. Its application setup uses a domain, listening port, and upstream address, followed by resolving the application domain to the SafeLine server. These are routing settings; the documented setup should not be treated as proof that every alternative route to the origin has been closed. Source: SafeLine application configuration Choice A: Route the hostname through the WAF but keep the origin public In this arrangement, visitors using the expected hostname reach the WAF, while the original application address remains accessible from the internet. This can be a temporary migration state, especially when an owner has not finished identifying integrations or changing network rules. Its weakness is incomplete coverage. An attacker who discovers another reachable application address may send requests through a path that bypasses WAF inspection. The defender may see suspicious application requests without corresponding WAF records. That discrepancy is a reason to investigate routing, although it is not conclusive by itself: logging gaps, time differences, and retention settings can also explain missing records. Concrete checks follow: Inventory public addresses, alternate hostnames, IPv6 exposure, and application listener ports. Review firewall and cloud network rules for routes that permit direct public access. Compare application access records with WAF observations over the same time window. Verify reachability from an authorized external test location using benign requests. Do not infer complete coverage merely because the main hostname displays a WAF response. That establishes behavior for one route. Choice B: Route through the WAF and restrict origin ingress Here, network controls limit application ingress to the intended proxy path and explicitly required operational connections. The exact rules depend on the hosting environment; this is a network design recommendation, not a claim that SafeLine configures those controls automatically. This arrangement creates a clearer triage boundary. For internet traffic using that boundary, defenders can compare what reached the proxy with what reached the application. Exceptions become a finite inventory to investigate rather than an unknown set of public listeners. Before restricting ingress, identify legitimate dependencies: monitoring, identity callbacks, support integrations, and administrative access. Confirm their actual connection paths. A browser-based identity redirect, for example, does not necessarily require an identity provider to connect directly to the origin. Then validate normal support work: login, ticket submission, attachment upload, password recovery, and any documented integration callbacks. Keep a rollback procedure that restores the previous network rules without losing incident evidence. Turn observations into incident decisions A blocked request shows an attempted interaction. It does not establish successful exploitation, and it does not prove the portal was uncompromised before protection began. Build a timeline from available proxy records, application logs, authentication events, and host telemetry. Look for unexpected successful logins, new privileged users, unusual uploads, changed application files, and unexplained outbound connections. Preserve relevant evidence before making changes that could destroy it. If evidence indicates compromise, isolate affected systems and follow incident-response procedures. Adding a WAF does not remove an existing web shell or invalidate stolen sessions. Patch or otherwise remediate the vulnerable application, and address credentials and sessions according to the incident findings. SafeLine lists IP-based rate limiting, CAPTCHA challenges, and authentication challenges among its capabilities. Those controls may be relevant to repeated login attempts or automated traffic, but their suitability depends on the portal workflow. Test legitimate users and machine clients before enabling challenges. Source: SafeLine capabilities Which placement should a security owner prefer? Prefer a restricted origin when operational dependencies permit it. A publicly reachable origin can leave an inspection bypass, so document any temporary exception with an owner and a removal deadline. Does changing DNS close direct access to the application? No. DNS changes where a hostname resolves. Separate network controls determine whether the original address and application ports remain reachable. Can a quiet WAF establish that ransomware actors never gained access? No. Requests may predate deployment, use another route, or involve valid credentials. Evaluate application, identity, and host evidence alongside WAF observations. What should happen when WAF and application records disagree? Check timestamps, retention, logging coverage, and request paths first. If direct ingress is confirmed, restrict it after validating dependencies, then repeat benign reachability checks and preserve the earlier records for investigation. SafeLine has surpassed 700,000 installations worldwide as of September 30, 2026. SafeLine website: https://ly.cyberserval.tech/bvK1BAV Demo: https://demo.waf.chaitin.com:9443/statistics Official docs: https://docs.waf.chaitin.com/en/home GitHub: https://github.com/chaitin/SafeLine",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Dev Community"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "From Synagogues to Water Utilities: 10 Ways Iran Waged a Global Shadow War in 2026",
+      "url": "https://www.algemeiner.com/2026/12/31/synagogues-water-utilities-10-ways-iran-waged-global-shadow-war-2026/",
+      "description": "From a boil-water advisory in the US state of Georgia to at least 15 fires in France and a wave...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "The Algemeiner"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "Daily 'AI for Work' Pulse: 1st of January",
+      "url": "https://completeaitraining.com/newsletter/daily-ai-for-work-pulse-1st-of-january-2/",
+      "description": "Big Friday update! 5 new AI tools and 39 AI news articles. Wrap up your week strong with a few fresh finds and a quick look at what's been moving.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Complete Ai Training"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "Sensors, Vol. 27, Pages 218: Cross-Network Transfer Learning for Intrusion Detection in Heterogeneous IoT Environments",
+      "url": "https://www.mdpi.com/1424-8220/27/1/218",
+      "description": "Internet of Things (IoT) networks have expanded rapidly in recent years. However, this expansion introduces significant security challenges due to the use of lightweight protocols, resource-constrained devices, and heterogeneous network environments. Although Intrusion Detection Systems (IDSs) have been widely adopted to identify abnormal activities and cyberattacks in traditional networks, their performance often degrades when deployed across heterogeneous IoT environments with diverse traffic characteristics. This study proposes a cross-network transfer learning framework for IoT intrusion detection based on a hybrid Convolutional Neural Network\u2013Long Short-Term Memory (CNN-LSTM) model, which captures both spatial and temporal patterns from network flows. The framework leverages transfer learning (TL) to improve model generalization and alleviate overfitting caused by the limited availability of labeled and diverse IoT data. Specifically, the model is pretrained on the CIC-IDS2017 dataset, finetuned using four representative IoT datasets, namely MQTT-IoT, Aposemat IoT-23, CIC-IoT-2022, and ToN-IoT, and evaluated using split-at-dataset cross-validation. Experimental results for the proposed 2D-CNN-LSTM architecture demonstrate that initializing the model with pretrained weights from CIC-IDS2017, freezing the first CNN block, and finetuning the second CNN block, LSTM, and dense layers increased the average F1-score from 0.412 to 0.564 across the four target IoT datasets. This result demonstrates the potential of transferring learned representations from traditional network traffic to heterogeneous IoT environments. However, the effectiveness of transfer learning varies across target datasets and classifier architectures, with negative transfer observed in some configurations, indicating that knowledge transfer does not consistently improve detection performance.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Multidisciplinary Digital Publishing Institute"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "Your PC's empty SATA ports can hold a whole backup system, and old laptop drives are perfect for it",
+      "url": "https://www.xda-developers.com/empty-sata-ports-old-laptop-drive-backup/",
+      "description": "An old 500GB laptop drive became my free backup solution.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Xda-developers"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "World told to prepare for \u2018digital Pearl Harbor\u2019",
+      "url": "https://www.news.com.au/technology/online/hacking/digital-pearl-harbor-experts-warn-catastrophic-ai-cyber-attack-could-cripple-critical-infrastructure/news-story/78a928c661c5cbb6a74454872161b344",
+      "description": null,
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "News"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "China Publishes Spy Rules Classing Foreign-Controlled Firms as Overseas Organizations",
+      "url": "https://www.techtimes.com/articles/333212/20261231/china-publishes-spy-rules-classing-foreign-controlled-firms-overseas-organizations.htm",
+      "description": "China counter-espionage law rules published December 30 will treat organizations that overseas bodies actually control as overseas organizations from February 1, 2027. The regulation also spells out data and technical help that internet and telecom providers must give investigators, names AI and drones in one clause, and sets counter-espionage duties for employers.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Techtimes"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "Wars, hacks and the AI race top investors\u2019 worries for 2027",
+      "url": "https://techcentral.co.za/geopolitical-risks-2027-investors-war-hacks-ai/289951/",
+      "description": "Investors enter 2027 worried about the Iran war, a bigger cyberattack and an AI shock.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "Techcentral"
+      },
+      "_provider": "newsdata.io"
+    },
+    {
+      "title": "Year-End Special 2026 \u2013 Industry Leaders Reflect on a Year of Innovation, Transformation & Opportunities for 2027",
+      "url": "https://www.ncnonline.net/year-end-special-2026-industry-leaders-reflect-on-a-year-of-innovation-transformation-opportunities-for-2027/",
+      "description": "As we bid farewell to 2026, the technology industry looks back at a year filled with innovation, transformation and remarkable milestones. In this special NCN Year-End Story, industry leaders share their key experiences, major achievements and valuable insights while reflecting on emerging trends and opportunities shaping the road ahead in 2027. Mr. Vijay Sharma, Managing [\u2026] The post Year-End Special 2026 \u2013 Industry Leaders Reflect on a Year of Innovation, Transformation & Opportunities for 2027 appeared first on NCN Online.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "publishedAt": "",
+      "source": {
+        "name": "National Catholic News"
+      },
+      "_provider": "newsdata.io"
+    }
+  ]
+}

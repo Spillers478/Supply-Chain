@@ -1,0 +1,505 @@
+{
+  "status": "success",
+  "totalResults": 78,
+  "results": [
+    {
+      "article_id": "ce93fdfbaa47dd7141b324f3f96e1b48",
+      "link": "https://saachibaat.com/politics/todays-top-news-01-january-2027/",
+      "title": "Today\u2019s Top News -01 January 2027",
+      "description": "*TODAYS TOP NEWS* \u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014 1. President Smt Droupadi Murmu on Thursday gave assent to the Railways (Amendment) Act, 2026, and the Law Ministry notified it, bringing it into force. The Act amends the Railways Act, 1989, and the National Investigation Agency Act, 2008, and provides a legal framework for high-speed railway systems. 2. Madhya Pradesh\u2019s [\u2026]",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "politics"
+      ],
+      "creator": [
+        "ms. pooja"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "blog",
+      "pubDate": "2027-01-01 04:00:14",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 05:42:42",
+      "image_url": "https://saachibaat.com/wp-content/uploads/2026/11/Amit-Shah-1.jpg",
+      "video_url": null,
+      "source_id": "saachibaat",
+      "source_name": "Saachi Baat",
+      "source_priority": 765004,
+      "source_url": "https://saachibaat.com",
+      "source_icon": "https://i.newsdata.io/saachibaat.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.86,
+        "neutral": 81.9,
+        "positive": 17.24
+      },
+      "ai_tag": [
+        "supply chain and logistics",
+        "corporate news"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "dd2a0ab3095b332baa0331a16d990052",
+      "link": "https://dev.to/riverbuilds/browser-native-3d-ai-game-maker-with-procedural-pbr-world-labs-marble-checklist-1m5h",
+      "title": "Browser-Native 3D AI Game Maker with Procedural PBR (+ World Labs Marble Checklist)",
+      "description": "Most browser 3D generators still fall into one of two traps: either they stream a heavy cloud video feed you can never export, or they drop untextured primitive cubes on a flat plane and call it a game. While building PlotKip 3D AI Game Maker, we wanted a third path: playable 60 FPS WebGL2 games and exportable .GLB worlds that start in the browser with no sign-up wall, no monthly subscription lock-in, and real standalone HTML5 output. Here is the architecture we landed on in V9, plus a practical migration checklist for teams affected by the upcoming World Labs Marble shutdown on January 8, 2027 (with hosted links scheduled for removal on February 28, 2027). 1. Zero-Download Procedural 128\u00d7128 PBR Runtime Shipping megabytes of external texture packs breaks cold-start playability on mobile and slows down AI-generated remix loops. Instead, our runtime generates procedural PBR materials on the fly inside the browser: Procedural 128\u00d7128 textures: albedo, roughness, and normal maps synthesized deterministically from seeded noise with world-space deduplication so repeated geometry never allocates duplicate GPU textures. PMREM IBL + Dual-Azimuth Skyboxes: prefiltered environment lighting matched to four preset LookSpecs (Golden Coast, Neon Night, Alpine Day, Moonlit Ruins) plus selective high-threshold bloom. Static Batch Merging & Dressing: terrain heightfields (76\u00d776 grids), analytic coastal water shaders, and 200+ instanced vegetation/architecture props merged to keep draw calls low enough for mobile WebGL2. The result: zero external texture downloads and consistent 60 FPS framing across desktop and mobile viewports. 2. Two-Step AI Scene Assembly (Blueprint \u2192 Validated SDK) Asking an LLM to dump arbitrary Three.js boilerplate in one shot produces broken cameras, colliding props, or black screens. We split generation into two deterministic steps: Step 1 \u2014 Whitelisted Blueprint Planning: the model outputs a structured scene spec (biome, lighting preset, spawn zones, avoidance zones, win/loss loop, and control bindings) that passes schema sanitization before any runtime code is assembled. Step 2 \u2014 Kitbash SDK Assembly & Spec Guard: a constrained runtime exposes six high-level primitives (setLookSpec, buildTerrain, dressWorld, createMaterial, addJuice, setupFollowCamera) paired with 11 CC0 .glb starter models. A static guard blocks unsafe dynamic escapes while allowing clean 2D array physics and WebAudio sound effects. Fail-Closed Credit Protection: if generation fails validation or runtime checks, credits are automatically refunded (0 credits charged on failed runs), and every project keeps a 20-step rollback history. 3. World Labs Marble Shutdown (Jan 8, 2027): Quick Migration Checklist If your team or studio has been prototyping interactive 3D scenes in World Labs Marble, here is a short checklist before the Jan 8, 2027 shutdown and Feb 28, 2027 link removal: Audit every active embed or client pitch link pointing to hosted Marble URLs and export local geometry/renders immediately. Separate Gaussian Splatting viewers from playable game engines: if you only need photorealistic walkthroughs, look at splat-native hosts; if you need playable physics, camera controls, and standalone HTML5 or .GLB exports you can host on your own domain, choose a WebGL/Three.js-native workflow. Check commercial export rights and subscription lock-in: confirm whether unused credits expire when you cancel a plan. We put together an objective 6-tool breakdown covering export formats, pricing, and honest trade-offs in our World Labs Marble alternatives comparison. Try It in the Browser Launch the browser studio (5 free credits, no sign-up required, 0 credits charged if a run fails): PlotKip 20-second V9 Golden Coast walkthrough video: https://youtu.be/yn6_GEwBE78 If you are building WebGL2/Three.js tooling or migrating Marble prototypes this week, I would love to hear which export formats (.GLB, standalone HTML5, or Godot/Unity handoff) matter most in your pipeline.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "ai"
+      ],
+      "creator": [
+        "river"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 03:57:34",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 04:00:31",
+      "image_url": "https://media2.dev.to/dynamic/image/width=1080,height=1080,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fz2p6h93mp6rvg80t0qcf.png",
+      "video_url": null,
+      "source_id": "devto",
+      "source_name": "Dev Community",
+      "source_priority": 3727,
+      "source_url": "https://dev.to",
+      "source_icon": "https://i.newsdata.io/devto.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.75,
+        "neutral": 91.32,
+        "positive": 6.93
+      },
+      "ai_tag": [
+        "technology",
+        "gaming"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "db27d8f0b7f271fbbd9ff104e4dbb57a",
+      "link": "https://www.chiangraitimes.com/tech/musk-grok-copied-anthropic/",
+      "title": "Musk Denies NY Times Report That Grok AI Copied Anthropic",
+      "description": "SAN FRANCISCO \u2014 Elon Musk launched a profanity-laced attack against The New York Times on Wednesday after the newspaper reported that SpaceX engineers spent more than a year secretly using rival Anthropic\u2019s technology to improve the Grok artificial intelligence chatbot. The dispute raises fresh questions about data theft, corporate contracts and legal exposure in the [\u2026] The post Musk Denies NY Times Report That Grok AI Copied Anthropic first appeared on Chiang Rai Times.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "tech"
+      ],
+      "creator": [
+        "thanawat chaiyaporn"
+      ],
+      "language": "english",
+      "country": [
+        "thailand"
+      ],
+      "category": [
+        "top",
+        "technology"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 03:50:17",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 04:19:48",
+      "image_url": "https://www.chiangraitimes.com/wp-content/uploads/2027/01/unblur-and-sharpen-1024x888.jpg",
+      "video_url": null,
+      "source_id": "chiangraitimes",
+      "source_name": "Ctn News - Chiang Rai Times",
+      "source_priority": 99999999,
+      "source_url": "https://www.chiangraitimes.com",
+      "source_icon": "https://i.newsdata.io/chiangraitimes.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 92.83,
+        "neutral": 6.34,
+        "positive": 0.83
+      },
+      "ai_tag": [
+        "space",
+        "social media and internet"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "52c37b64f764541cb71119f9f75d6067",
+      "link": "https://www.tbsnews.net/economy/long-road-1t-economy-1648641",
+      "title": "The long road to $1t economy",
+      "description": "To ease bottlenecks, the government is introducing a single-window clearance system, simplifying licensing and taxation, upgrading railways and ports, and reducing reliance on a single seaport, Prime Minister\u2019s Finance and Planning Adviser Rashed Al Mahmud Titumir tells TBS in exclusive interview.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": null,
+      "creator": [
+        "the business standard"
+      ],
+      "language": "english",
+      "country": [
+        "bangladesh"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 03:30:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 04:07:21",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/big_3/public/images/2027/01/01/lead_copy.png",
+      "video_url": null,
+      "source_id": "tbsnews_net",
+      "source_name": "The Business Standard",
+      "source_priority": 117950,
+      "source_url": "https://www.tbsnews.net",
+      "source_icon": "https://i.newsdata.io/tbsnews_net.png",
+      "sentiment": "positive",
+      "sentiment_stats": {
+        "negative": 0.74,
+        "neutral": 1.14,
+        "positive": 98.12
+      },
+      "ai_tag": [
+        "supply chain and logistics",
+        "economy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "68aab2b9067e886618dc3ff8e42631a1",
+      "link": "https://legaldesire.com/eu-russian-lng-ban-long-term-contracts-1-january-2027/",
+      "title": "EU Russian LNG Ban: Long-Term Contracts Are Covered From 1 January 2027",
+      "description": "The EU ban on Russian LNG now reaches long-term contracts signed before 17 June 2025. What importers, traders and lenders should check, and which cargoes are still exempt. The post EU Russian LNG Ban: Long-Term Contracts Are Covered From 1 January 2027 appeared first on Legal Desire Media and Insights.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "client alerts"
+      ],
+      "creator": [
+        "legal desire desk"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 03:22:05",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 03:42:43",
+      "image_url": "https://legaldesire.com/wp-content/uploads/2026/12/russian-lng-tanker-christophe-de-margerie.jpg",
+      "video_url": null,
+      "source_id": "legaldesire",
+      "source_name": "Legal Desire Media And Insights",
+      "source_priority": 683613,
+      "source_url": "https://legaldesire.com",
+      "source_icon": "https://i.newsdata.io/legaldesire.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 12.11,
+        "neutral": 85.35,
+        "positive": 2.54
+      },
+      "ai_tag": [
+        "supply chain and logistics",
+        "international trade"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "48c3650baa834f583de4dbc5db045ecf",
+      "link": "https://www.livemint.com/market/indian-shares-to-open-lower-as-mideast-worries-push-oil-above-90-11798771479402.html",
+      "title": "Indian shares to open lower as Mideast worries push oil above $90",
+      "description": "Tehran said it was prepared for a return to all-out warfare, dampening risk sentiment. Brent climbed 7% to $90.2 a barrel.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "oil prices",
+        "iran war",
+        "donald trump",
+        "oil prices above $90 per barrel",
+        "indian shares"
+      ],
+      "creator": [
+        "reuters"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 02:46:36",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 03:02:04",
+      "image_url": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/INDIA-BSE-10_1718252822146_1798771569752_OvvA_ca46ca98-bd73-4e91-b4db-261d08cd0a76_JcDj.jpg",
+      "video_url": null,
+      "source_id": "livemint",
+      "source_name": "Mint",
+      "source_priority": 12950,
+      "source_url": "https://www.livemint.com",
+      "source_icon": "https://i.newsdata.io/livemint.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 93.88,
+        "neutral": 5.38,
+        "positive": 0.74
+      },
+      "ai_tag": [
+        "financial markets",
+        "energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "aac754b69ac51670b0beafc6dcde146d",
+      "link": "https://www.nation.com.pk/01-Jan-2027/reforms-galore-relief-elusive-energy-prices-hit-record-highs-2026",
+      "title": "Reforms galore, relief elusive as energy prices hit record highs in 2026",
+      "description": "ISLAMABAD - Pakistan\u2019s energy sector witnessed long-awaited reforms/policy changes during 2026, but consumers remained burdened by record high petroleum, LNG and LPG prices, besides enhanced petroleum levy and fuel cost adjustments (FCAs) on electricity bills.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "newspaper",
+        "regional",
+        "islamabad"
+      ],
+      "creator": [
+        "fawad yousafzai"
+      ],
+      "language": "english",
+      "country": [
+        "pakistan"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 01:43:00",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 02:03:50",
+      "image_url": "https://www.nation.com.pk/assets/thenation_202006/images/no-image-large.jpg",
+      "video_url": null,
+      "source_id": "nation_pk",
+      "source_name": "The Nation",
+      "source_priority": 34211,
+      "source_url": "https://www.nation.com.pk",
+      "source_icon": "https://i.newsdata.io/nation_pk.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 85.72,
+        "neutral": 13.14,
+        "positive": 1.14
+      },
+      "ai_tag": [
+        "energy"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "c9a8351a6c52db29c4596ccfe14a1462",
+      "link": "https://www.algemeiner.com/2026/12/31/synagogues-water-utilities-10-ways-iran-waged-global-shadow-war-2026/",
+      "title": "From Synagogues to Water Utilities: 10 Ways Iran Waged a Global Shadow War in 2026",
+      "description": "From a boil-water advisory in the US state of Georgia to at least 15 fires in France and a wave...",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "iranian-backed groups",
+        "iran terrorism",
+        "iran sabotage",
+        "iran",
+        "world",
+        "iranian hackers",
+        "iran cyberattacks"
+      ],
+      "creator": [
+        "debbie weiss"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "politics",
+        "environment"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 01:15:38",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 01:16:21",
+      "image_url": "https://www.algemeiner.com/wp-content/uploads/2026/03/2026-03-25T084516Z_2_LYNXMPEM2O0CM_RTROPTP_4_BRITAIN-POLICE-1.jpg",
+      "video_url": null,
+      "source_id": "algemeiner",
+      "source_name": "The Algemeiner",
+      "source_priority": 2343735,
+      "source_url": "https://www.algemeiner.com",
+      "source_icon": "https://i.newsdata.io/algemeiner.png",
+      "sentiment": "negative",
+      "sentiment_stats": {
+        "negative": 52.06,
+        "neutral": 47.03,
+        "positive": 0.91
+      },
+      "ai_tag": [
+        "natural disasters",
+        "conflicts & war"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "8c3d8fc380e102237adf09ca1f74cad4",
+      "link": "https://www.etnownews.com/markets/stocks-to-watch-today-january-1-2027-spicejet-ncc-adani-energy-solutions-lupin-share-price-news-article-156746119",
+      "title": "Stocks to watch today, January 1: SpiceJet, NCC, Adani Energy Solutions & Lupin share price",
+      "description": "Stocks to watch today, January 1: SpiceJet, NCC, Lupin, Adani Energy Solutions and several other stocks are set to remain in focus as investors track major corporate developments. Here's what could drive trading action.",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "nifty 50",
+        "indian stock market today",
+        "adani energy solutions share price",
+        "l&t share price",
+        "stocks to watch today",
+        "railtel share price",
+        "rvnl share price",
+        "et now",
+        "sensex",
+        "data patterns share price",
+        "stock market news",
+        "petronet lng share price",
+        "ncc share price",
+        "stocks to watch january 1 2027",
+        "stocks to watch january 1",
+        "spicejet share price",
+        "bajel projects share price",
+        "markets news",
+        "lupin share price",
+        "ion exchange share price"
+      ],
+      "creator": [
+        "sparsh bansal"
+      ],
+      "language": "english",
+      "country": [
+        "india"
+      ],
+      "category": [
+        "top",
+        "business"
+      ],
+      "datatype": "news",
+      "pubDate": "2027-01-01 00:53:58",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 01:07:57",
+      "image_url": "https://images.etnownews.com/thumb/msid-156746119,thumbsize-32492,width-1280,height-720,resizemode-75/156746119.jpg",
+      "video_url": null,
+      "source_id": "etnownews",
+      "source_name": "Et Now",
+      "source_priority": 149507,
+      "source_url": "https://www.etnownews.com",
+      "source_icon": "https://i.newsdata.io/etnownews.png",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 0.65,
+        "neutral": 96.52,
+        "positive": 2.83
+      },
+      "ai_tag": [
+        "financial markets",
+        "chemicals"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    },
+    {
+      "article_id": "5178faab08008e31677464f19777b29d",
+      "link": "https://cbs4local.com/news/local/2026-news-wrap-these-are-some-of-the-stories-that-shaped-the-borderland",
+      "title": "2026 News Wrap: These are some of the stories that shaped the Borderland",
+      "description": "2026 News Wrap: These are some of the stories that shaped the Borderland",
+      "content": "ONLY AVAILABLE IN PAID PLANS",
+      "keywords": [
+        "el paso",
+        "local",
+        "water",
+        "el paso isd",
+        "newsletter daily",
+        "screwworm",
+        "cartel drones",
+        "marathon refinery",
+        "news",
+        "fema",
+        "faa"
+      ],
+      "creator": [
+        "stephanie muniz"
+      ],
+      "language": "english",
+      "country": [
+        "united states of america"
+      ],
+      "category": [
+        "top",
+        "environment",
+        "crime"
+      ],
+      "datatype": "multimedia",
+      "pubDate": "2027-01-01 00:47:18",
+      "pubDateTZ": "UTC",
+      "fetched_at": "2027-01-01 01:11:08",
+      "image_url": "https://cbs4local.com/resources/media2/16x9/1280/1320/center/90/c65cf0ff-f1c7-465d-bf85-53729704acef-youtubethumbnail1280x720May242024at17.31.573customyoutubethumbnail1280x72015.jpeg",
+      "video_url": "https://harvest-media-clips.sinclairstoryline.com/KFOX/2026-12-31T14:23:31.879Z/Live-DVR/056be78f-42ae-4f9a-9c5e-94928aa59157/mp4/index.mp4",
+      "source_id": "cbs4local",
+      "source_name": "El Paso News",
+      "source_priority": 173368,
+      "source_url": "https://cbs4local.com",
+      "source_icon": "https://i.newsdata.io/cbs4local.jpeg",
+      "sentiment": "neutral",
+      "sentiment_stats": {
+        "negative": 1.3,
+        "neutral": 96.48,
+        "positive": 2.22
+      },
+      "ai_tag": [
+        "natural disasters",
+        "accidents"
+      ],
+      "ai_region": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_org": "ONLY AVAILABLE IN CORPORATE PLANS",
+      "ai_summary": "ONLY AVAILABLE IN PAID PLANS",
+      "duplicate": false
+    }
+  ],
+  "nextPage": "1798764438080919815"
+}
